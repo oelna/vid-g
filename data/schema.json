@@ -1,0 +1,429 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "vid-g historical content collections v1",
+  "description": "Use each content collection definition for its JSON file; supporting manifests have a separate documented structure.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/gossip"
+    },
+    {
+      "$ref": "#/$defs/i_luv"
+    },
+    {
+      "$ref": "#/$defs/adw"
+    },
+    {
+      "$ref": "#/$defs/fsr"
+    },
+    {
+      "$ref": "#/$defs/sms"
+    }
+  ],
+  "$defs": {
+    "record": {
+      "type": "object",
+      "required": [
+        "id",
+        "variants",
+        "observations",
+        "preferred_variant_id",
+        "text",
+        "html",
+        "links",
+        "images",
+        "first_observed_capture",
+        "last_observed_capture"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "html": {
+          "type": "string"
+        },
+        "variants": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/variant"
+          }
+        },
+        "observations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/observation"
+          }
+        },
+        "published": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "first_observed_capture": {
+          "type": "string",
+          "pattern": "^[0-9]{14}$"
+        },
+        "last_observed_capture": {
+          "type": "string",
+          "pattern": "^[0-9]{14}$"
+        }
+      }
+    },
+    "date": {
+      "type": "object",
+      "required": [
+        "value",
+        "raw",
+        "precision",
+        "basis"
+      ],
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "raw": {
+          "type": "string"
+        },
+        "precision": {
+          "enum": [
+            "day",
+            "minute",
+            "second",
+            null
+          ]
+        },
+        "basis": {
+          "enum": [
+            "explicit",
+            "explicit_rss",
+            "year_inferred_from_capture",
+            "unresolved"
+          ]
+        },
+        "timezone": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "variant": {
+      "type": "object",
+      "required": [
+        "id",
+        "fields",
+        "text",
+        "html",
+        "links",
+        "images"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "fields": {
+          "type": "object"
+        },
+        "text": {
+          "type": "string"
+        },
+        "html": {
+          "type": "string"
+        },
+        "links": {
+          "type": "array"
+        },
+        "images": {
+          "type": "array"
+        }
+      }
+    },
+    "observation": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "variant_id",
+        "locator"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string"
+        },
+        "variant_id": {
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        }
+      }
+    },
+    "gossip": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/record"
+          },
+          {
+            "type": "object",
+            "required": [
+              "title",
+              "author",
+              "published",
+              "id"
+            ],
+            "properties": {
+              "title": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "author": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "published": {
+                "$ref": "#/$defs/date"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^gossip-"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "i_luv": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/record"
+          },
+          {
+            "type": "object",
+            "required": [
+              "title",
+              "author",
+              "published",
+              "id"
+            ],
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "author": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "published": {
+                "type": "null"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^i_luv-"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "adw": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/record"
+          },
+          {
+            "type": "object",
+            "required": [
+              "phrase",
+              "phrase_raw",
+              "submitted_by",
+              "explanation",
+              "year",
+              "week",
+              "award_years",
+              "published",
+              "id"
+            ],
+            "properties": {
+              "phrase": {
+                "type": "string"
+              },
+              "phrase_raw": {
+                "type": "string"
+              },
+              "submitted_by": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "explanation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "year": {
+                "type": "integer"
+              },
+              "week": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 53
+              },
+              "award_years": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              },
+              "published": {
+                "type": "null"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^adw-"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "fsr": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/record"
+          },
+          {
+            "type": "object",
+            "required": [
+              "run",
+              "sequence",
+              "entry_type",
+              "author",
+              "published",
+              "id"
+            ],
+            "properties": {
+              "run": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "sequence": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "entry_type": {
+                "enum": [
+                  "story",
+                  "opener_proposal"
+                ]
+              },
+              "author": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "published": {
+                "type": "null"
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^fsr-"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "sms": {
+      "type": "array",
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/record"
+          },
+          {
+            "type": "object",
+            "required": [
+              "author",
+              "person_id",
+              "avatar_url",
+              "published",
+              "completeness",
+              "rss_guids",
+              "id"
+            ],
+            "properties": {
+              "author": {
+                "type": "string"
+              },
+              "person_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "avatar_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "published": {
+                "$ref": "#/$defs/date"
+              },
+              "completeness": {
+                "enum": [
+                  "full",
+                  "feed_text",
+                  "excerpt"
+                ]
+              },
+              "rss_guids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^sms-"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

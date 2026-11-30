@@ -1,0 +1,13 @@
+Zugriff verweigert!
+Zugriff verweigert!
+Der Zugriff auf das angeforderte Verzeichnis ist nicht möglich.
+Entweder ist kein Index-Dokument vorhanden oder das Verzeichnis
+ist zugriffsgeschützt.
+Sofern Sie dies für eine Fehlfunktion des Servers halten,
+informieren Sie bitte den
+Webmaster
+hierüber.
+Error 403
+scramlings.de
+Mon Dec 9 20:50:26 2013
+Apache/2.2

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "generator": "scripts/build_archive.py",
+  "content_files": {
+    "gossip": {
+      "path": "gossip.json",
+      "count": 42,
+      "schema_ref": "schema.json#/$defs/gossip"
+    },
+    "adw": {
+      "path": "adw.json",
+      "count": 329,
+      "schema_ref": "schema.json#/$defs/adw"
+    },
+    "i_luv": {
+      "path": "i_luv.json",
+      "count": 22,
+      "schema_ref": "schema.json#/$defs/i_luv"
+    },
+    "fsr": {
+      "path": "fsr.json",
+      "count": 131,
+      "schema_ref": "schema.json#/$defs/fsr"
+    },
+    "sms": {
+      "path": "sms.json",
+      "count": 292,
+      "schema_ref": "schema.json#/$defs/sms"
+    }
+  },
+  "supporting_files": [
+    "people.json",
+    "fsr_runs.json",
+    "sources.json",
+    "captures.json"
+  ],
+  "original_root": "websites/",
+  "timestamp_policy": "Capture timestamps are observations, never publication dates. See README.md.",
+  "html_policy": "Archival unsanitized HTML; sanitize before website rendering."
+}

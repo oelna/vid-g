@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "source_files": 561,
+  "indexed_captures": 718,
+  "mapped_captures": 695,
+  "unique_file_contents": 257,
+  "page_kinds": {
+    "html": 113,
+    "rss": 9,
+    "frameset": 98,
+    "access_denied": 3,
+    "archive_error": 218
+  },
+  "records": {
+    "gossip": 42,
+    "adw": 329,
+    "i_luv": 22,
+    "fsr": 131,
+    "sms": 292
+  },
+  "sms_people": 15,
+  "fsr_story_entries_by_run": {
+    "2": 24,
+    "1": 41,
+    "3": 21,
+    "4": 26,
+    "5": 13
+  },
+  "fsr_opener_proposals": 6,
+  "missing_image_urls": 53,
+  "issues": {
+    "indexed_capture_missing": 23
+  }
+}

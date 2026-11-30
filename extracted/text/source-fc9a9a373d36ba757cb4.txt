@@ -1,0 +1,11 @@
+Internet Archive Wayback Machine
+Internet Archive's Wayback Machine
+Loading...
+http://www.vid-g.com/robots.txt | 0:04:42 Mar 30, 2011
+Got an HTTP 302 response at crawl time
+Redirecting to...
+http://oelna.de//robots.txt
+Impatient?
+The Wayback Machine is an initiative of the Internet Archive, a 501(c)(3) non-profit, building a digital library of Internet sites and other cultural artifacts in digital form.
+Other projects include Open Library & archive-it.org.
+Your use of the Wayback Machine is subject to the Internet Archive's Terms of Use.

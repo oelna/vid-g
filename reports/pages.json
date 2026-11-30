@@ -1,0 +1,3762 @@
+[
+  {
+    "source_id": "source-c9abbe7fd67043399132",
+    "title": "adwerk",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c9abbe7fd67043399132.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d7af27eaa1f3a11fc253",
+    "title": "adwerk",
+    "kind": "html",
+    "page_parameter": "artists",
+    "text_path": "extracted/text/source-d7af27eaa1f3a11fc253.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-6c695e909dfd2779f39b",
+    "title": "adwerk",
+    "kind": "html",
+    "page_parameter": "projects",
+    "text_path": "extracted/text/source-6c695e909dfd2779f39b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3a16b017e128fcf0c428",
+    "title": "adwerk",
+    "kind": "html",
+    "page_parameter": "contact",
+    "text_path": "extracted/text/source-3a16b017e128fcf0c428.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-0c9cdfe841a373fa5cd6",
+    "title": "adwerk",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-0c9cdfe841a373fa5cd6.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-740109080c2dd439ab34",
+    "title": "adwerk",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-740109080c2dd439ab34.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-419a789688952a5de242",
+    "title": "pythes.de | vid's personal page",
+    "kind": "html",
+    "page_parameter": "gfx",
+    "text_path": "extracted/text/source-419a789688952a5de242.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-061e629a033afeb3b163",
+    "title": "pythes.de | vid's personal page",
+    "kind": "html",
+    "page_parameter": "luv",
+    "text_path": "extracted/text/source-061e629a033afeb3b163.txt",
+    "extracted_counts": {
+      "i_luv": 7
+    }
+  },
+  {
+    "source_id": "source-04f0bd610b28ce1af4f6",
+    "title": "pythes.de | vid's personal page",
+    "kind": "html",
+    "page_parameter": "hme",
+    "text_path": "extracted/text/source-04f0bd610b28ce1af4f6.txt",
+    "extracted_counts": {
+      "gossip": 4,
+      "adw": 1,
+      "i_luv": 1
+    }
+  },
+  {
+    "source_id": "source-641b88a0349431c217f5",
+    "title": "pythes.de | vid's personal page",
+    "kind": "html",
+    "page_parameter": "msc",
+    "text_path": "extracted/text/source-641b88a0349431c217f5.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3dd7131d5e0b009ad4df",
+    "title": "pythes.de | vid's personal page",
+    "kind": "html",
+    "page_parameter": "rmn",
+    "text_path": "extracted/text/source-3dd7131d5e0b009ad4df.txt",
+    "extracted_counts": {
+      "fsr": 65
+    }
+  },
+  {
+    "source_id": "source-58ded38ae16d83b42802",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "rmn%22TARGET=_top",
+    "text_path": "extracted/text/source-58ded38ae16d83b42802.txt",
+    "extracted_counts": {
+      "gossip": 3,
+      "i_luv": 1,
+      "sms": 9
+    }
+  },
+  {
+    "source_id": "source-b8c82113de293256fbd9",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b8c82113de293256fbd9.txt",
+    "extracted_counts": {
+      "gossip": 2,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-24f48b19cb8c56aacd64",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-24f48b19cb8c56aacd64.txt",
+    "extracted_counts": {
+      "gossip": 1,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-3302baf67d516b705bc5",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "blx",
+    "text_path": "extracted/text/source-3302baf67d516b705bc5.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-13649d4dc648ba301ce6",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "gfx",
+    "text_path": "extracted/text/source-13649d4dc648ba301ce6.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-710517f9da1b0c4a2b3b",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sms",
+    "text_path": "extracted/text/source-710517f9da1b0c4a2b3b.txt",
+    "extracted_counts": {
+      "sms": 27
+    }
+  },
+  {
+    "source_id": "source-2533cca9510d4d6543a6",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "adw",
+    "text_path": "extracted/text/source-2533cca9510d4d6543a6.txt",
+    "extracted_counts": {
+      "adw": 152
+    }
+  },
+  {
+    "source_id": "source-0b316385822bff7bb7fb",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sph",
+    "text_path": "extracted/text/source-0b316385822bff7bb7fb.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-0aaaf4b3c469f2bcc03b",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr",
+    "text_path": "extracted/text/source-0aaaf4b3c469f2bcc03b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-faae340df03320cb6e6c",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "luv",
+    "text_path": "extracted/text/source-faae340df03320cb6e6c.txt",
+    "extracted_counts": {
+      "i_luv": 19
+    }
+  },
+  {
+    "source_id": "source-d611536a50cf72c516b5",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr3",
+    "text_path": "extracted/text/source-d611536a50cf72c516b5.txt",
+    "extracted_counts": {
+      "fsr": 21
+    }
+  },
+  {
+    "source_id": "source-a41b9ddc144ce5b97898",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr1",
+    "text_path": "extracted/text/source-a41b9ddc144ce5b97898.txt",
+    "extracted_counts": {
+      "fsr": 41
+    }
+  },
+  {
+    "source_id": "source-50fec2da0a88b78bb3d3",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "ttd",
+    "text_path": "extracted/text/source-50fec2da0a88b78bb3d3.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-11dc843d794de11b3d03",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr4",
+    "text_path": "extracted/text/source-11dc843d794de11b3d03.txt",
+    "extracted_counts": {
+      "fsr": 26
+    }
+  },
+  {
+    "source_id": "source-33f82f92d210a74852a8",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr2",
+    "text_path": "extracted/text/source-33f82f92d210a74852a8.txt",
+    "extracted_counts": {
+      "fsr": 24
+    }
+  },
+  {
+    "source_id": "source-c27f522c24be8ad4f4c2",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c27f522c24be8ad4f4c2.txt",
+    "extracted_counts": {
+      "gossip": 1,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-264a6d21c54f1c8f747b",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "gfx",
+    "text_path": "extracted/text/source-264a6d21c54f1c8f747b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-6fcf1b3fda94b83443a0",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sph",
+    "text_path": "extracted/text/source-6fcf1b3fda94b83443a0.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b8fbaf2bc62cc761863f",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "adw",
+    "text_path": "extracted/text/source-b8fbaf2bc62cc761863f.txt",
+    "extracted_counts": {
+      "adw": 159
+    }
+  },
+  {
+    "source_id": "source-76917ad61b4b68997517",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "luv",
+    "text_path": "extracted/text/source-76917ad61b4b68997517.txt",
+    "extracted_counts": {
+      "i_luv": 19
+    }
+  },
+  {
+    "source_id": "source-11cd42f650e7af7249e8",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr",
+    "text_path": "extracted/text/source-11cd42f650e7af7249e8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-18b06c40baaac23bca2c",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr5",
+    "text_path": "extracted/text/source-18b06c40baaac23bca2c.txt",
+    "extracted_counts": {
+      "fsr": 6
+    }
+  },
+  {
+    "source_id": "source-a13069e6ab1087f066db",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sms",
+    "text_path": "extracted/text/source-a13069e6ab1087f066db.txt",
+    "extracted_counts": {
+      "sms": 109
+    }
+  },
+  {
+    "source_id": "source-06534e4aac4d63d8bbe3",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "ttd",
+    "text_path": "extracted/text/source-06534e4aac4d63d8bbe3.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-657d00b2f5e019c617bb",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr1",
+    "text_path": "extracted/text/source-657d00b2f5e019c617bb.txt",
+    "extracted_counts": {
+      "fsr": 41
+    }
+  },
+  {
+    "source_id": "source-1afc9d08ff336249dc8e",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sms",
+    "text_path": "extracted/text/source-1afc9d08ff336249dc8e.txt",
+    "extracted_counts": {
+      "sms": 28
+    }
+  },
+  {
+    "source_id": "source-134598f274b3ab6cab2a",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "adw",
+    "text_path": "extracted/text/source-134598f274b3ab6cab2a.txt",
+    "extracted_counts": {
+      "adw": 181
+    }
+  },
+  {
+    "source_id": "source-c28127e176c7d2ec3861",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr",
+    "text_path": "extracted/text/source-c28127e176c7d2ec3861.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c1a7414952b8fdee0797",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr1",
+    "text_path": "extracted/text/source-c1a7414952b8fdee0797.txt",
+    "extracted_counts": {
+      "fsr": 41
+    }
+  },
+  {
+    "source_id": "source-ac5f4cda0aad93e51272",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sms",
+    "text_path": "extracted/text/source-ac5f4cda0aad93e51272.txt",
+    "extracted_counts": {
+      "sms": 23
+    }
+  },
+  {
+    "source_id": "source-2e52469a87f85756062a",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sph",
+    "text_path": "extracted/text/source-2e52469a87f85756062a.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3620b406697529b5bb64",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "gfx",
+    "text_path": "extracted/text/source-3620b406697529b5bb64.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a525d21e947a939dbadd",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr5",
+    "text_path": "extracted/text/source-a525d21e947a939dbadd.txt",
+    "extracted_counts": {
+      "fsr": 9
+    }
+  },
+  {
+    "source_id": "source-33af0a89e8ca7e6be272",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-33af0a89e8ca7e6be272.txt",
+    "extracted_counts": {
+      "gossip": 2,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-bdedffe6cdf6ddefdaf9",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr",
+    "text_path": "extracted/text/source-bdedffe6cdf6ddefdaf9.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-cb6f14064294358a0e0d",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "luv",
+    "text_path": "extracted/text/source-cb6f14064294358a0e0d.txt",
+    "extracted_counts": {
+      "i_luv": 19
+    }
+  },
+  {
+    "source_id": "source-e5598e209ab4aee15cab",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e5598e209ab4aee15cab.txt",
+    "extracted_counts": {
+      "gossip": 2,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-2f0496bf7e0d9d9af838",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2f0496bf7e0d9d9af838.txt",
+    "extracted_counts": {
+      "gossip": 3,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-c82b42e7a78425be912f",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c82b42e7a78425be912f.txt",
+    "extracted_counts": {
+      "gossip": 3,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-abd4556624124ba006d1",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "adw",
+    "text_path": "extracted/text/source-abd4556624124ba006d1.txt",
+    "extracted_counts": {
+      "adw": 299
+    }
+  },
+  {
+    "source_id": "source-0ed53e75c66f8fb4a52d",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr",
+    "text_path": "extracted/text/source-0ed53e75c66f8fb4a52d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-262c0b391d09267ff29f",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr5",
+    "text_path": "extracted/text/source-262c0b391d09267ff29f.txt",
+    "extracted_counts": {
+      "fsr": 13
+    }
+  },
+  {
+    "source_id": "source-60fd981fedcc0f5f9a0d",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "gfx",
+    "text_path": "extracted/text/source-60fd981fedcc0f5f9a0d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-8fa85815d3f626562fac",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "luv",
+    "text_path": "extracted/text/source-8fa85815d3f626562fac.txt",
+    "extracted_counts": {
+      "i_luv": 20
+    }
+  },
+  {
+    "source_id": "source-ea269b8c539d0845cf27",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sms",
+    "text_path": "extracted/text/source-ea269b8c539d0845cf27.txt",
+    "extracted_counts": {
+      "sms": 21
+    }
+  },
+  {
+    "source_id": "source-d6b648411b021d77b2ff",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sph",
+    "text_path": "extracted/text/source-d6b648411b021d77b2ff.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ebdd67c7f24e74ee0f41",
+    "title": "vid-g.com sms",
+    "kind": "rss",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-ebdd67c7f24e74ee0f41.txt",
+    "extracted_counts": {
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-1c45fd2bca561581a110",
+    "title": "vid-g.com sms (extended)",
+    "kind": "rss",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-1c45fd2bca561581a110.txt",
+    "extracted_counts": {
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-999d0611a065055239e9",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-999d0611a065055239e9.txt",
+    "extracted_counts": {
+      "gossip": 4,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-8a1694b8138d4ad77bf0",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-8a1694b8138d4ad77bf0.txt",
+    "extracted_counts": {
+      "gossip": 4,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-eba4d722839a043891c1",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-eba4d722839a043891c1.txt",
+    "extracted_counts": {
+      "gossip": 4,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-451132e3528b2bef318a",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-451132e3528b2bef318a.txt",
+    "extracted_counts": {
+      "gossip": 4,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-6186db6d9d5013704c08",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr",
+    "text_path": "extracted/text/source-6186db6d9d5013704c08.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-eaa5a5968bcd23fdc12c",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr5",
+    "text_path": "extracted/text/source-eaa5a5968bcd23fdc12c.txt",
+    "extracted_counts": {
+      "fsr": 13
+    }
+  },
+  {
+    "source_id": "source-88c4617bd93fc1aff03a",
+    "title": "vid-g.com sms",
+    "kind": "rss",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-88c4617bd93fc1aff03a.txt",
+    "extracted_counts": {
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-07dc791ca5947b650b2e",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "adw",
+    "text_path": "extracted/text/source-07dc791ca5947b650b2e.txt",
+    "extracted_counts": {
+      "adw": 308
+    }
+  },
+  {
+    "source_id": "source-f3b92a25c9ddaefa546f",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "gfx",
+    "text_path": "extracted/text/source-f3b92a25c9ddaefa546f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-827f398737f41dbd872f",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "luv",
+    "text_path": "extracted/text/source-827f398737f41dbd872f.txt",
+    "extracted_counts": {
+      "i_luv": 20
+    }
+  },
+  {
+    "source_id": "source-6bbfe7e7cee02ca18be8",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sms",
+    "text_path": "extracted/text/source-6bbfe7e7cee02ca18be8.txt",
+    "extracted_counts": {
+      "sms": 5
+    }
+  },
+  {
+    "source_id": "source-4821d09d818545b201f0",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sph",
+    "text_path": "extracted/text/source-4821d09d818545b201f0.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-18d65a7bc129e9c4631e",
+    "title": "vid-g.com sms (extended)",
+    "kind": "rss",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-18d65a7bc129e9c4631e.txt",
+    "extracted_counts": {
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-7fbbd02d86def025a481",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr",
+    "text_path": "extracted/text/source-7fbbd02d86def025a481.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-16d6e8fe8adae84c1ea6",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr5",
+    "text_path": "extracted/text/source-16d6e8fe8adae84c1ea6.txt",
+    "extracted_counts": {
+      "fsr": 13
+    }
+  },
+  {
+    "source_id": "source-73dd206c28edaa9c7fd8",
+    "title": "vid-g.com sms",
+    "kind": "rss",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-73dd206c28edaa9c7fd8.txt",
+    "extracted_counts": {
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-8dba3cad302b5cb3407f",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "adw",
+    "text_path": "extracted/text/source-8dba3cad302b5cb3407f.txt",
+    "extracted_counts": {
+      "adw": 308
+    }
+  },
+  {
+    "source_id": "source-5fefe1c9f5a2d1887e6b",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "gfx",
+    "text_path": "extracted/text/source-5fefe1c9f5a2d1887e6b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-6db37c1424585b83965d",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "luv",
+    "text_path": "extracted/text/source-6db37c1424585b83965d.txt",
+    "extracted_counts": {
+      "i_luv": 20
+    }
+  },
+  {
+    "source_id": "source-1c588c7256c4c6405e39",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sms",
+    "text_path": "extracted/text/source-1c588c7256c4c6405e39.txt",
+    "extracted_counts": {
+      "sms": 5
+    }
+  },
+  {
+    "source_id": "source-5c579e3b0837f0cb2270",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sph",
+    "text_path": "extracted/text/source-5c579e3b0837f0cb2270.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-5fba74bddd889f4977b9",
+    "title": "vid-g.com sms (extended)",
+    "kind": "rss",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-5fba74bddd889f4977b9.txt",
+    "extracted_counts": {
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-e589dee931811eb2c61b",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e589dee931811eb2c61b.txt",
+    "extracted_counts": {
+      "gossip": 4,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-cf9be5539bb647a7f5a7",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-cf9be5539bb647a7f5a7.txt",
+    "extracted_counts": {
+      "gossip": 4,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-7dffa370d8b129afc644",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7dffa370d8b129afc644.txt",
+    "extracted_counts": {
+      "gossip": 3,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-7575d47d08543c5881db",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7575d47d08543c5881db.txt",
+    "extracted_counts": {
+      "gossip": 3,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-9f76e78a4684b1347749",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "adw",
+    "text_path": "extracted/text/source-9f76e78a4684b1347749.txt",
+    "extracted_counts": {
+      "adw": 317
+    }
+  },
+  {
+    "source_id": "source-85cc50f260f0c8346626",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr",
+    "text_path": "extracted/text/source-85cc50f260f0c8346626.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e3fa9cf732448724a053",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr5",
+    "text_path": "extracted/text/source-e3fa9cf732448724a053.txt",
+    "extracted_counts": {
+      "fsr": 13
+    }
+  },
+  {
+    "source_id": "source-a19eb77503df5b35fabf",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "gfx",
+    "text_path": "extracted/text/source-a19eb77503df5b35fabf.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-13fa04e0d28875064565",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "luv",
+    "text_path": "extracted/text/source-13fa04e0d28875064565.txt",
+    "extracted_counts": {
+      "i_luv": 20
+    }
+  },
+  {
+    "source_id": "source-540c8615cf7b45ddcc15",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sms",
+    "text_path": "extracted/text/source-540c8615cf7b45ddcc15.txt",
+    "extracted_counts": {
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-1b428b5ae07424e2bb9b",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sph",
+    "text_path": "extracted/text/source-1b428b5ae07424e2bb9b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-080fd1e81f988afd07ad",
+    "title": "vid-g.com sms",
+    "kind": "rss",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-080fd1e81f988afd07ad.txt",
+    "extracted_counts": {
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-1b3a980e5de316c8f4b2",
+    "title": "vid-g.com sms (extended)",
+    "kind": "rss",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-1b3a980e5de316c8f4b2.txt",
+    "extracted_counts": {
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-d349586e48b945b14da0",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "blx",
+    "text_path": "extracted/text/source-d349586e48b945b14da0.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c7a46415e4dc7b1179af",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr1",
+    "text_path": "extracted/text/source-c7a46415e4dc7b1179af.txt",
+    "extracted_counts": {
+      "fsr": 41
+    }
+  },
+  {
+    "source_id": "source-6e284e72c915b0c3b695",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr2",
+    "text_path": "extracted/text/source-6e284e72c915b0c3b695.txt",
+    "extracted_counts": {
+      "fsr": 24
+    }
+  },
+  {
+    "source_id": "source-e5b8168c7c9275a301a4",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr3",
+    "text_path": "extracted/text/source-e5b8168c7c9275a301a4.txt",
+    "extracted_counts": {
+      "fsr": 21
+    }
+  },
+  {
+    "source_id": "source-ff6935d9d22cdf1199a5",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr4",
+    "text_path": "extracted/text/source-ff6935d9d22cdf1199a5.txt",
+    "extracted_counts": {
+      "fsr": 26
+    }
+  },
+  {
+    "source_id": "source-70e4c12bb8b00948a38f",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "ttd",
+    "text_path": "extracted/text/source-70e4c12bb8b00948a38f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3cdbcbbc39bf9458e652",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3cdbcbbc39bf9458e652.txt",
+    "extracted_counts": {
+      "gossip": 3,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-251293c3636d29cffc3f",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-251293c3636d29cffc3f.txt",
+    "extracted_counts": {
+      "gossip": 3,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-7f02a001740ad3cf5a00",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "adw",
+    "text_path": "extracted/text/source-7f02a001740ad3cf5a00.txt",
+    "extracted_counts": {
+      "adw": 326
+    }
+  },
+  {
+    "source_id": "source-d6be2bc7b8a4bdd8b1f1",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr",
+    "text_path": "extracted/text/source-d6be2bc7b8a4bdd8b1f1.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-13407318d698ff076444",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr5",
+    "text_path": "extracted/text/source-13407318d698ff076444.txt",
+    "extracted_counts": {
+      "fsr": 13
+    }
+  },
+  {
+    "source_id": "source-78929d6c57a4dd05fd22",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "gfx",
+    "text_path": "extracted/text/source-78929d6c57a4dd05fd22.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-be33011746e7fb5fcd8a",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "luv",
+    "text_path": "extracted/text/source-be33011746e7fb5fcd8a.txt",
+    "extracted_counts": {
+      "i_luv": 20
+    }
+  },
+  {
+    "source_id": "source-9a2181aaa4bd2a9557ad",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sms",
+    "text_path": "extracted/text/source-9a2181aaa4bd2a9557ad.txt",
+    "extracted_counts": {
+      "sms": 7
+    }
+  },
+  {
+    "source_id": "source-6aaf7c150834ed9c3ef1",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "sph",
+    "text_path": "extracted/text/source-6aaf7c150834ed9c3ef1.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-eabcedb4047f06bf22aa",
+    "title": "vid-g.com sms",
+    "kind": "rss",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-eabcedb4047f06bf22aa.txt",
+    "extracted_counts": {
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-94b7a444b240c505dbb8",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr1",
+    "text_path": "extracted/text/source-94b7a444b240c505dbb8.txt",
+    "extracted_counts": {
+      "fsr": 41
+    }
+  },
+  {
+    "source_id": "source-89c6829af0ea815efc89",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr2",
+    "text_path": "extracted/text/source-89c6829af0ea815efc89.txt",
+    "extracted_counts": {
+      "fsr": 24
+    }
+  },
+  {
+    "source_id": "source-6f5c27dd1fb3e7802a50",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr3",
+    "text_path": "extracted/text/source-6f5c27dd1fb3e7802a50.txt",
+    "extracted_counts": {
+      "fsr": 21
+    }
+  },
+  {
+    "source_id": "source-ef87077abb101298fa55",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "fsr4",
+    "text_path": "extracted/text/source-ef87077abb101298fa55.txt",
+    "extracted_counts": {
+      "fsr": 26
+    }
+  },
+  {
+    "source_id": "source-1b3f233b39fbc8381c8e",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "ttd",
+    "text_path": "extracted/text/source-1b3f233b39fbc8381c8e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-9156e4288b16d176a154",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "blx",
+    "text_path": "extracted/text/source-9156e4288b16d176a154.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2f7b62c398251f0eac58",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2f7b62c398251f0eac58.txt",
+    "extracted_counts": {
+      "gossip": 4,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-969de34f801eed35ffb7",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-969de34f801eed35ffb7.txt",
+    "extracted_counts": {
+      "gossip": 4,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-2f286603b8421c6f3523",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2f286603b8421c6f3523.txt",
+    "extracted_counts": {
+      "gossip": 3,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-4432cdaf810ab2122265",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-4432cdaf810ab2122265.txt",
+    "extracted_counts": {
+      "gossip": 3,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-a01bf0d7873cb2c7337e",
+    "title": "vid-g.com | vid's personal page",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a01bf0d7873cb2c7337e.txt",
+    "extracted_counts": {
+      "gossip": 7,
+      "adw": 1,
+      "i_luv": 1,
+      "sms": 6
+    }
+  },
+  {
+    "source_id": "source-749385fb561778fbfaa2",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-749385fb561778fbfaa2.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a74d0564f5f1575d0caa",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a74d0564f5f1575d0caa.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bf1ac2d0eeae99d54b09",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bf1ac2d0eeae99d54b09.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d7160589041c4c7355b0",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d7160589041c4c7355b0.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3566cea6e204ab77cd96",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3566cea6e204ab77cd96.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-f7a94041b983f71341dd",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-f7a94041b983f71341dd.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-4935ec5d694d5803f70e",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-4935ec5d694d5803f70e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-feffb61aa2d24c253f48",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-feffb61aa2d24c253f48.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-32d6b397c2e4327e128b",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-32d6b397c2e4327e128b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c01bc35fecb586f306aa",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c01bc35fecb586f306aa.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-23377acf16b33d17eb1e",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-23377acf16b33d17eb1e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bf77442ceceb59cb3309",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bf77442ceceb59cb3309.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a9b97865e8982d6bbb02",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a9b97865e8982d6bbb02.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2ec031b7ba7621ccb669",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2ec031b7ba7621ccb669.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-9c72a11faffb207ed14c",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-9c72a11faffb207ed14c.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-5aa7c32fd1f43cbb18bf",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-5aa7c32fd1f43cbb18bf.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-4626bd3a4977a42ee4e8",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-4626bd3a4977a42ee4e8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-663f50491e33c3d9515f",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-663f50491e33c3d9515f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-51fd20871f17ee506645",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-51fd20871f17ee506645.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-92d1d080251bd6fc6f82",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-92d1d080251bd6fc6f82.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d1d8cf3e839aa121889e",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d1d8cf3e839aa121889e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-32cb19cd43ffde09f4a1",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-32cb19cd43ffde09f4a1.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-1a954716e558b6e3b1eb",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-1a954716e558b6e3b1eb.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-74f6854ad1b05f2b460c",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-74f6854ad1b05f2b460c.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-841294ee71e62ed3483f",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-841294ee71e62ed3483f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-405c8f911e609cce0e25",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-405c8f911e609cce0e25.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-776409c62c3d96492d46",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-776409c62c3d96492d46.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c325904d43693daf3d12",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c325904d43693daf3d12.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-1d5fa9c63a0fdcee8172",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-1d5fa9c63a0fdcee8172.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-4d1c243e5217544e0bb0",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-4d1c243e5217544e0bb0.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d37e3a0b0eba98884202",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d37e3a0b0eba98884202.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2162a7481cb7e11bee21",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2162a7481cb7e11bee21.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ad9fcd0d817791cef875",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-ad9fcd0d817791cef875.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bdf3b4884fb67fe85aa2",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bdf3b4884fb67fe85aa2.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-0c73b2d6925040814102",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-0c73b2d6925040814102.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-91f12484ee8c558ff060",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-91f12484ee8c558ff060.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-5302a951dc4da2123247",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-5302a951dc4da2123247.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-f2c8dfb0ead72c3e79f0",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-f2c8dfb0ead72c3e79f0.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-77aee6ff0a971da7889d",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-77aee6ff0a971da7889d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-60fe23f0aa3e1a86abcc",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-60fe23f0aa3e1a86abcc.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-cca134edad7abe5c6654",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-cca134edad7abe5c6654.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-0defc22647d4c690fd71",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-0defc22647d4c690fd71.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-f659e93065a9a0685acb",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-f659e93065a9a0685acb.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b809c2ae927094445ee9",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b809c2ae927094445ee9.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-5a0284d89f21a2e9f807",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-5a0284d89f21a2e9f807.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-6bdfe2ca22e5cf16fa20",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-6bdfe2ca22e5cf16fa20.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-eaf372ebf9aa1ef68d31",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-eaf372ebf9aa1ef68d31.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-cb12a670f52320b15413",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-cb12a670f52320b15413.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e375bfeb2e0ac9d7c070",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e375bfeb2e0ac9d7c070.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-86aeb2d32c9e1f66b771",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-86aeb2d32c9e1f66b771.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-5be0a64cad7d388a2d11",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-5be0a64cad7d388a2d11.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b8e80ffd07654027ed9d",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b8e80ffd07654027ed9d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bf34bdb6ce6e8d510d1e",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bf34bdb6ce6e8d510d1e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-300120234df31453c5cf",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-300120234df31453c5cf.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-6ce52aeafbcaaf10d50a",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-6ce52aeafbcaaf10d50a.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-94de7e18475626c43d2d",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-94de7e18475626c43d2d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ba7e5e720e0a0b2887a4",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-ba7e5e720e0a0b2887a4.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bc28edcc2bea354f6244",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bc28edcc2bea354f6244.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2c65f1eeb9b50e5f5331",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2c65f1eeb9b50e5f5331.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-66897fd5d38065494e7d",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-66897fd5d38065494e7d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-69a74c836764a835ad62",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-69a74c836764a835ad62.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-f6c104e9a6dc43082ef9",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-f6c104e9a6dc43082ef9.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3029064782c988b784a4",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3029064782c988b784a4.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-45a5c52160ee11a8734e",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-45a5c52160ee11a8734e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-40f4c95f09911b72f4e8",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-40f4c95f09911b72f4e8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-273f8e03561f2eb492d5",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-273f8e03561f2eb492d5.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-52aee338339698722c7e",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-52aee338339698722c7e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-32b85b0a27b74d7ad9c4",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-32b85b0a27b74d7ad9c4.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b2e118468172662cc464",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b2e118468172662cc464.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3bff0c4d9cc5fcf8481b",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3bff0c4d9cc5fcf8481b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2f2340cdd9285a250551",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2f2340cdd9285a250551.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-cf261425b88449f1a700",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-cf261425b88449f1a700.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bedeb601ae4a34ea1400",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bedeb601ae4a34ea1400.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a32f579fbaa613da28c5",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a32f579fbaa613da28c5.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-821ee6ec729c9adf1be0",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-821ee6ec729c9adf1be0.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-597405e4593b7a872de9",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-597405e4593b7a872de9.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bad2d0920aec9d64094c",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bad2d0920aec9d64094c.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d0cf8e417aa39718fa16",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d0cf8e417aa39718fa16.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-26e67cca88eec20bb761",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-26e67cca88eec20bb761.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-f6205a00404a75e7c0a2",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-f6205a00404a75e7c0a2.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-5e30f5c0a0ef11ac96d7",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-5e30f5c0a0ef11ac96d7.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-cd2fcba205d87aa99657",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-cd2fcba205d87aa99657.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d3000e0d3166dda1020d",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d3000e0d3166dda1020d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-181ac1c62e79ca8ab02f",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-181ac1c62e79ca8ab02f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-987fcc6175548a34a2bd",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-987fcc6175548a34a2bd.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-8e4730c686bf5c7a7be9",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-8e4730c686bf5c7a7be9.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-56bef41665e98773d258",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-56bef41665e98773d258.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7f449052c81335507dd4",
+    "title": "Ausdruck der Woche",
+    "kind": "html",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7f449052c81335507dd4.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ab05c16938db952b42dc",
+    "title": "Zugriff verweigert!",
+    "kind": "access_denied",
+    "page_parameter": "adw",
+    "text_path": "extracted/text/source-ab05c16938db952b42dc.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e49780eb503ba34e4405",
+    "title": "Zugriff verweigert!",
+    "kind": "access_denied",
+    "page_parameter": "ajw",
+    "text_path": "extracted/text/source-e49780eb503ba34e4405.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-70260fd63dd5b207c498",
+    "title": "Zugriff verweigert!",
+    "kind": "access_denied",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-70260fd63dd5b207c498.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a36488e1b57be7528ed2",
+    "title": "Internet Archive Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a36488e1b57be7528ed2.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-4bf1976e4c0ef63b0e22",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-4bf1976e4c0ef63b0e22.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-02e07ef7ac3270fbebcd",
+    "title": "Internet Archive Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-02e07ef7ac3270fbebcd.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-6772c8a8368f7e901b71",
+    "title": "Internet Archive Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-6772c8a8368f7e901b71.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-df9382a17976d8c73dea",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-df9382a17976d8c73dea.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3789848be4c956174557",
+    "title": "Internet Archive Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3789848be4c956174557.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ddbf8457f0c9071501e6",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-ddbf8457f0c9071501e6.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-fc9a9a373d36ba757cb4",
+    "title": "Internet Archive Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-fc9a9a373d36ba757cb4.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-5634edc72af23e5af2b7",
+    "title": "Internet Archive Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-5634edc72af23e5af2b7.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-24b7f3bca493c3e8bd58",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-24b7f3bca493c3e8bd58.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bafd70dfc7c7a977d9ad",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bafd70dfc7c7a977d9ad.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-0dd31acd5e365f3cbdf4",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-0dd31acd5e365f3cbdf4.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-5633a04ab9371b395a92",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-5633a04ab9371b395a92.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-24a0bf759010ed85cf20",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-24a0bf759010ed85cf20.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3dfcf536ae5c9906ad0c",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3dfcf536ae5c9906ad0c.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-43c7e5dfe9ebb75f95ca",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-43c7e5dfe9ebb75f95ca.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d79366032d507e3efa64",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d79366032d507e3efa64.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-6340a402c8df8bd0319c",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-6340a402c8df8bd0319c.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-dc011d5a1c3942d17022",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-dc011d5a1c3942d17022.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b50430d3774a167576dd",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b50430d3774a167576dd.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-1776e3d953d32e9cbb2a",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-1776e3d953d32e9cbb2a.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a6f43f5998c3238696f1",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a6f43f5998c3238696f1.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e122031a65a487c0c6a0",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e122031a65a487c0c6a0.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-accb0a972ab17a79d875",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-accb0a972ab17a79d875.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-56bc35e4714012ac5acf",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-56bc35e4714012ac5acf.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7e4cdab8c8ce6110e87d",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7e4cdab8c8ce6110e87d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a01595f3753732aee205",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a01595f3753732aee205.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3e184d8c7470eb9dbe27",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3e184d8c7470eb9dbe27.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-6a3677179a7d0b272acb",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-6a3677179a7d0b272acb.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b04e4d96d8521f03e745",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b04e4d96d8521f03e745.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-55821421f4b43aed9273",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-55821421f4b43aed9273.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-5ca80689cf46529cf6b6",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-5ca80689cf46529cf6b6.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a4ccb0d364a078019913",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a4ccb0d364a078019913.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-266f294b352a8cb4414f",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-266f294b352a8cb4414f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-466cd04db71e7fa63b4b",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-466cd04db71e7fa63b4b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-8c9f99b4c7242bba4887",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-8c9f99b4c7242bba4887.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a585230e7b57340d8783",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a585230e7b57340d8783.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-547f05d69fe40e14cda6",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-547f05d69fe40e14cda6.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b9bdee2334edc913ad01",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b9bdee2334edc913ad01.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-4ebb5b57b7b82c3ce63b",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-4ebb5b57b7b82c3ce63b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-f4b8052b93203614a9c2",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-f4b8052b93203614a9c2.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e3f610b504f57267acbe",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e3f610b504f57267acbe.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-802db24f7fd1df5efbca",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-802db24f7fd1df5efbca.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a8d1a4c57f3d72da3765",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a8d1a4c57f3d72da3765.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b5f50e2ef5b9de07468b",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b5f50e2ef5b9de07468b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3973635345ef27899ed8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3973635345ef27899ed8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-849a8474c1f1240fefe8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-849a8474c1f1240fefe8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7bc8b1995bd461e3b12d",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7bc8b1995bd461e3b12d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-4b62fb02f325d666d198",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-4b62fb02f325d666d198.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a062728e1ca2dbbb33c9",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a062728e1ca2dbbb33c9.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e526d68dc60c98c7d516",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e526d68dc60c98c7d516.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7b6374918b90e88782eb",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7b6374918b90e88782eb.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7a1e55ff5f52139c0068",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7a1e55ff5f52139c0068.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-8ea3bb09915a1c0b7876",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-8ea3bb09915a1c0b7876.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c2cbbc2d33361d415c0f",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c2cbbc2d33361d415c0f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-544c05a054a9baedeb4e",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-544c05a054a9baedeb4e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-afc98152734fff2a27a0",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-afc98152734fff2a27a0.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3fff5f69d5217f6b7574",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3fff5f69d5217f6b7574.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-523afd639bf127b75c55",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-523afd639bf127b75c55.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b6c80e6ea691ac4c10dd",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b6c80e6ea691ac4c10dd.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-83d489403066c0ebf316",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-83d489403066c0ebf316.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e63c4db7b765506c108b",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e63c4db7b765506c108b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7d216f66004f8fb9e370",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7d216f66004f8fb9e370.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-9f4e254d980645bf2cc8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-9f4e254d980645bf2cc8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-edaffdace5e0eabab092",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-edaffdace5e0eabab092.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e9642a7dd7b137fccfe5",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e9642a7dd7b137fccfe5.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7473473602cb47152f72",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7473473602cb47152f72.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-251b05bb3ece515c20ab",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-251b05bb3ece515c20ab.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c74aeb5ebe97b3262f7f",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c74aeb5ebe97b3262f7f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-6728fa3d36c56f9005b1",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-6728fa3d36c56f9005b1.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-90c5caf7c9038529647b",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-90c5caf7c9038529647b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c61289191ea5bb86b4f1",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c61289191ea5bb86b4f1.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-68a074dd7db0927dfc1e",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-68a074dd7db0927dfc1e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-91802201e3b35cc2f9ee",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-91802201e3b35cc2f9ee.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c1b366b031ebf76a2047",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c1b366b031ebf76a2047.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-adf541fbdfd3354f0560",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-adf541fbdfd3354f0560.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-727712bf00d98f6f7c43",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-727712bf00d98f6f7c43.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-40a0cf68614cef86bb97",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-40a0cf68614cef86bb97.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-675255be2b2287f7678e",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-675255be2b2287f7678e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-0d3eb25815624b5fdb48",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-0d3eb25815624b5fdb48.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a2c67d2bcb82cf400ec1",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a2c67d2bcb82cf400ec1.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3109d611e8a4ea61e553",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3109d611e8a4ea61e553.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c9fd2f2d75c26cfe5292",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c9fd2f2d75c26cfe5292.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3f25529ab9ca5a575190",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3f25529ab9ca5a575190.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7a2e6862f10aadc0cf62",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7a2e6862f10aadc0cf62.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2a7fd6092224db101653",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2a7fd6092224db101653.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e91bda44d9b9cbaecbba",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e91bda44d9b9cbaecbba.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a6d9635ebf31ce81292b",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a6d9635ebf31ce81292b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2a5f89822ac1f56341e4",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2a5f89822ac1f56341e4.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b9708c0f06f2a7e66d79",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b9708c0f06f2a7e66d79.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b285f5d87f90cbf6f98c",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b285f5d87f90cbf6f98c.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ced36a3718e0a4743291",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-ced36a3718e0a4743291.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-349c3d82d289185fa3a7",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-349c3d82d289185fa3a7.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7f59dc3697ada2cad49a",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7f59dc3697ada2cad49a.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bc26d53d8db1bd87aeab",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bc26d53d8db1bd87aeab.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-4792d1d9be1b2c7ce38b",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-4792d1d9be1b2c7ce38b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bfc261da7090c5482689",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bfc261da7090c5482689.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-73f8c0781630f7d880b8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-73f8c0781630f7d880b8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-73153045c1993ed5ed90",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-73153045c1993ed5ed90.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-905d7177fbe8be7ab829",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-905d7177fbe8be7ab829.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e57bdd346f0b4096f05d",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e57bdd346f0b4096f05d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d1b6c60529f9f59900d4",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d1b6c60529f9f59900d4.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-10638894868da43867f4",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-10638894868da43867f4.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-855fae681f4ced9a4e51",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-855fae681f4ced9a4e51.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2a72a9aeb6ff4c7ae6ab",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2a72a9aeb6ff4c7ae6ab.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-8d481d13ecfca47024a3",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-8d481d13ecfca47024a3.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-91abdfb685937284d0d1",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-91abdfb685937284d0d1.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-45df34e5bab50da8183e",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-45df34e5bab50da8183e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-0bab6d7a9594c03a8425",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-0bab6d7a9594c03a8425.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-f6208f8b1c4ae69ccd33",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-f6208f8b1c4ae69ccd33.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-201eda126db081a18b89",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-201eda126db081a18b89.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-fd5058883b6a48449897",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-fd5058883b6a48449897.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-de5deede682d425f14e6",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-de5deede682d425f14e6.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-793dc36407e0c7275b44",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-793dc36407e0c7275b44.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-9617bd1429bfcb99ab94",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-9617bd1429bfcb99ab94.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ab21390adecee7e55058",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-ab21390adecee7e55058.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-79fe556c41a2946a278d",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-79fe556c41a2946a278d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-1013f47cc3c58b0f32af",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-1013f47cc3c58b0f32af.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-06e750a975b26b649af3",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-06e750a975b26b649af3.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ebf2a6bb3cf20c5842b8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-ebf2a6bb3cf20c5842b8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d1466379e2f9304c88ec",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d1466379e2f9304c88ec.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-db7c3a5c1696ab680ca8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-db7c3a5c1696ab680ca8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7b1e779262ecdd45974f",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7b1e779262ecdd45974f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7eb72e6852349c4b6915",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7eb72e6852349c4b6915.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-de4096028bfbc7027ebc",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-de4096028bfbc7027ebc.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2d7132d2dde72eaacc3b",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2d7132d2dde72eaacc3b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-dace5230faaf69204f11",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-dace5230faaf69204f11.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-826631314377a1fbb80a",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-826631314377a1fbb80a.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a712f3a56b783dab72f5",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a712f3a56b783dab72f5.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e8a814f515339ac4d94b",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e8a814f515339ac4d94b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d51cb98638fc6ee429b8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d51cb98638fc6ee429b8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-f26355dc1530dd988e1a",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-f26355dc1530dd988e1a.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-fae72100e38a304f7db9",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-fae72100e38a304f7db9.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-715333ed6284bc9e1a52",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-715333ed6284bc9e1a52.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-942e33473885a8b9e423",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-942e33473885a8b9e423.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b58280454b78e5aa17ab",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b58280454b78e5aa17ab.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-71c3b005d0d7e1f1f464",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-71c3b005d0d7e1f1f464.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e68e7250947e44f10adf",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e68e7250947e44f10adf.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bea4bc50d5de7f1a1867",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bea4bc50d5de7f1a1867.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b5f4b419304e78f74109",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b5f4b419304e78f74109.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e6c7b522604f7a2d4a50",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e6c7b522604f7a2d4a50.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-54f41b7fe8458c8114b9",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-54f41b7fe8458c8114b9.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e3e3aba07f0905bdca53",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e3e3aba07f0905bdca53.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d215e0f94189567a5ec8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d215e0f94189567a5ec8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2017ee2f3b0b636da855",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2017ee2f3b0b636da855.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c7151cc4494e27c07c3a",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c7151cc4494e27c07c3a.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-acdb70bb90507c8ca478",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-acdb70bb90507c8ca478.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c30e4562e0fcdbf7b0ac",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c30e4562e0fcdbf7b0ac.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-86ea1268115c7aa92ef6",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-86ea1268115c7aa92ef6.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3e1e28e71d972975dac8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3e1e28e71d972975dac8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d307fd4db7aee4f38376",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d307fd4db7aee4f38376.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-584c5d305b8030f6a107",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-584c5d305b8030f6a107.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-9ff35c7ac75dc0f72171",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-9ff35c7ac75dc0f72171.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-01e0a263db46b532bd06",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-01e0a263db46b532bd06.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-1f0736a64c050396f576",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-1f0736a64c050396f576.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-660854845213ae626130",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-660854845213ae626130.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-6deeba17c27e86b44582",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-6deeba17c27e86b44582.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-cc7d6120479e8d53018d",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-cc7d6120479e8d53018d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-18bee84fde9895b90933",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-18bee84fde9895b90933.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ac8685a8f0c4b6c85f2f",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-ac8685a8f0c4b6c85f2f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-a833cc1589bf243143c9",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-a833cc1589bf243143c9.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7e506291992f9304a687",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7e506291992f9304a687.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b9efb90adca6575c0b56",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b9efb90adca6575c0b56.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-79d0192c11eb4f17d339",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-79d0192c11eb4f17d339.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-29fb529a063cd09ff33f",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-29fb529a063cd09ff33f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-40bfb0a2dfa49c3bc993",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-40bfb0a2dfa49c3bc993.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-123e6bb981f7b4370367",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-123e6bb981f7b4370367.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d946672ed9ed25be33ae",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d946672ed9ed25be33ae.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-52b0b083aee22222d413",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-52b0b083aee22222d413.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2c8efc57ca73d3d8ad57",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2c8efc57ca73d3d8ad57.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-4025e8f00397c962b475",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-4025e8f00397c962b475.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2a84fe476f7c5a8d7f39",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2a84fe476f7c5a8d7f39.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-01d02af6fc4bb85262d4",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-01d02af6fc4bb85262d4.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b9dec0fadafc17dff44b",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b9dec0fadafc17dff44b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-1930f68f68ec02bcf80e",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-1930f68f68ec02bcf80e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-24d98546c829879b5abd",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-24d98546c829879b5abd.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-930f3e4fd45d314dc1b4",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-930f3e4fd45d314dc1b4.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-4fb7de42328c0bae5b7d",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-4fb7de42328c0bae5b7d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-25900ebef7ce7e1ab0e8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-25900ebef7ce7e1ab0e8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-baeebb7b96630e0f77d6",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-baeebb7b96630e0f77d6.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-e28a65a35cf7211e39b6",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-e28a65a35cf7211e39b6.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c33b5a8afcc6a20c7128",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c33b5a8afcc6a20c7128.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-de99542a676a6ee04fa5",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-de99542a676a6ee04fa5.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-626df22f0f625b540970",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-626df22f0f625b540970.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d113d4e99bdefdc34e51",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d113d4e99bdefdc34e51.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-153d15b30aff328fb25c",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-153d15b30aff328fb25c.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b549f490c7259966774c",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b549f490c7259966774c.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-c41bc24f48e92b122927",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-c41bc24f48e92b122927.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-79911118240fcb4d4c1d",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-79911118240fcb4d4c1d.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-8a54b3ef3c477a763cad",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-8a54b3ef3c477a763cad.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ba9fa7541f480647ccbf",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-ba9fa7541f480647ccbf.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-9045dbb7c16756af776f",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-9045dbb7c16756af776f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-10358686b04b31542f3f",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-10358686b04b31542f3f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-3b78f245640948a9f261",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-3b78f245640948a9f261.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-778e53a4565efc2f9093",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-778e53a4565efc2f9093.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2cfed7aece85eb4fc258",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2cfed7aece85eb4fc258.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-0af11d176ac4a5cccbb9",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-0af11d176ac4a5cccbb9.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-8e89510a878bfcdd685e",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-8e89510a878bfcdd685e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7781ec6861b7ddef6f12",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7781ec6861b7ddef6f12.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b99e24be23bf12694254",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b99e24be23bf12694254.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-58fdd45a01fc9cb37d3f",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-58fdd45a01fc9cb37d3f.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7d1203e4d2d2c3806196",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7d1203e4d2d2c3806196.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-13d84e58e832a30290b2",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-13d84e58e832a30290b2.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-5b52075e7c30c0560481",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-5b52075e7c30c0560481.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-733b504402ee17b5a4ca",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-733b504402ee17b5a4ca.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-dd286cb492228b996163",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-dd286cb492228b996163.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ba7c228e25a2769a508e",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-ba7c228e25a2769a508e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-5d1c30caa0b2782dd527",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-5d1c30caa0b2782dd527.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d6c72626a57159116fa8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d6c72626a57159116fa8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-f5dfc91616364d603418",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-f5dfc91616364d603418.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-7e7726bcc96014358fbe",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-7e7726bcc96014358fbe.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-71f92306d1405a0f5da8",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-71f92306d1405a0f5da8.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-fc5b95e239d64f55c407",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-fc5b95e239d64f55c407.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-11eb50a9c6f093d1a362",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-11eb50a9c6f093d1a362.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-8218a73cea2e37143f09",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-8218a73cea2e37143f09.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bbadf53853f5489b60fb",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bbadf53853f5489b60fb.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-947ae5733d7eebf0233c",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-947ae5733d7eebf0233c.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-640309dcfe9b7ddcbf35",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-640309dcfe9b7ddcbf35.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-67f1de0bf69feaf5034a",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-67f1de0bf69feaf5034a.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-bd7ed4b2139c1b8c8785",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-bd7ed4b2139c1b8c8785.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-ec68be761c3b84990f3e",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-ec68be761c3b84990f3e.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-950bf768baef8957effc",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-950bf768baef8957effc.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-4dce68ff3d2e8d1c2464",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-4dce68ff3d2e8d1c2464.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-d3fdf5b7e53ff3b2ea63",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-d3fdf5b7e53ff3b2ea63.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-627624086621dba2c40b",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-627624086621dba2c40b.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-b87afc9c1f1e3d84ced9",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-b87afc9c1f1e3d84ced9.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-41507b18e8c5710fabcf",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-41507b18e8c5710fabcf.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-2a958910cdf0c25ac632",
+    "title": "Wayback Machine",
+    "kind": "archive_error",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-2a958910cdf0c25ac632.txt",
+    "extracted_counts": {}
+  },
+  {
+    "source_id": "source-6c389d6de78290a538bc",
+    "title": "vid-g.com",
+    "kind": "frameset",
+    "page_parameter": "",
+    "text_path": "extracted/text/source-6c389d6de78290a538bc.txt",
+    "extracted_counts": {}
+  }
+]

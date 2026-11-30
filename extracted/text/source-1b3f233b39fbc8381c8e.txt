@@ -1,0 +1,21 @@
+vid-g.com | vid's personal page
+HOME
+ROMAN
+GRAFIK
+STUPH
+"Tame the Devil" demystified
+How the winter 2001/2002 pythes.de title picture "Tame The Devil" came into being.
+Software used: PaintShop Pro 7.
+I started with 2 digicam shots that I had taken on a car ride at night. I was much more fascinated by the colors than by the shapes, so I blurred both photos heavily.
+Then I pasted the second one into the first one using PSP's "hard light" layer blend mode.
+As you can easily recognize, the colors look much more intense in the second picture due to their stronger saturation. At that point, I thought it would look nice if I added some more structure. When I searched my collection, I found a picture of the snow-covered fence at the creek in front of our house. I applied a feedback effect on it so that the motive to became less obvious.
+Blending the "streetlights at night" part with the "fence" part was quite frustrating, because the streetlights picture has a lot of dark spots that simply "swallow up" the fence structure in most layer blend modes. So began to just randomly play around with different layer blend modes. In the end, PSP's "difference" mode turned out promising.
+Then I had the idea of adding my face to the picture.
+The chequerboard pattern in the background indicates that this part of the picture's layer is transparent.
+If you're interested: the softly fading edges can be easily created by using PSP's selection tool with a "feather" value of >5 and "antialias" enabled.
+Then I moved the original picture down left and played around with the layer blend modes until it looked like in the picture right at the bottom.
+After that, I pasted the "face" part into the "streetlights/fence" combination.
+And suddenly it all made sense. Still, the picture was too bright for my taste. I fixed that by adding an adjustment layer.
+And that's it. Here are the exact layer settings:
+Estd. 1982
+©2002-2008

@@ -1,0 +1,113 @@
+vid-g.com | vid's personal page
+HOME
+ROMAN
+GRAFIK
+STUPH
+Welcome to my personal website. Misc stuff here, in both German and English (mostly German, though). Take a look around.
+2008-10-10 09:58:03
+Voll der unkorrekte Ausdruck
+Ich freue mich, euch eine schöne Mitteilung machen
+zu können: Nach einiger Zeit, die ich in den Ferien
+im dichten Codedickicht verbracht habe, habe ich
+es endlich geschafft, den Fehler zu isolieren, der zu
+"zerbrochenen" Links im SMS geführt hat, wenn
+man dort mit Safari oder Chrome geposten
+hat.
+Es lag daran, dass die Links durch Regular
+Expressions ersetzt wurden -- und die RE, die ich
+benutzt hatte (ich hatte sie aus einem PHP-Forum
+kopiert), die war fehlerhaft. Ich habe die Link-
+Routine selbst komplett neu programmiert, und
+jetzt geht sie.
+Vielleicht ist hier der Punkt mal danke zu sagen an
+alle, die diesen blöden Fehler tapfer so lange
+ausgehalten haben, vor allem Arno. Seit dem
+Grundstudium ist es für mich leider nicht mehr so
+einfach, freie Zeit zu finden um an der Seite zu
+werkeln. Aber ich machs immer noch gerne, auch
+wenns leider nur noch in kleinen Schritten
+geht.
+Die neue Version mit dem korrigierten SMS lade ich
+bis spätestens Ende des Wochenendes hoch (also
+bitte die Link-Funktion noch nicht aus
+Safari/Chrome ausprobieren) -- ich habe nämlich
+noch eine kleine weitere Verbesserung eingebaut,
+muss die aber nochmal testen.
+[*vid.]
+2008-10-03 15:03:06
+WASP goes WAMP
+Einige freie Zeit in den letzten Tagen habe ich dazu genutzt, mir mal wieder eine Testumgebung für
+meine Webseite zu installieren. Da ich das schon länger nicht mehr gemacht hatte, war sämtliche
+Software, die ich das letzte Mal dazu benutzt hatte, inzwischen hoffnungslos veraltet (OmniHTTPd Webserver,
+PHP4).
+Also hab ich mir einen Tritt in den Hintern gegeben und -- nach einigen frustrierenden, da
+unbefriedigenden Versuchen mit verschiedenen Servern (MyServer, Xitami) -- einfach den
+Königsweg beschritten: Apache. Als stolzer (und leicht paranoider) WASP
+wollte ich mir aber nicht einfach ein vorkonfiguriertes WAMP installieren. Also musste ichs mir selbst basteln...
+Erstaunlich: So schlimm, wie
+ich mir die Installation von Hand vorgestellt hatte, war sie letztendlich gar nicht. Die Installer von Apache und
+mySQL sind inzwischen richtig benutzerfreundlich geworden, und mit dem Apache Monitor und den
+mySQL GUI Tools kommen mittlerweile bei beiden Produkten von Haus
+aus relativ komfortable Verwaltungsmöglichkeiten mit. Auch PHP5 ist gar nicht so übel wie ich das fälschlicherweise in Erinnerung hatte... Trotzdem gab es zwar insgesamt noch einige Stolpersteine bei der Konfiguration zu überwinden, aber nach einigen
+Stunden in diversen Webforen und in den untiefen einiger textbasierter Konfigurations- und Logdateien waren sie aus dem Weg geräumt -- und jetzt weiß ich für die
+Zukunft wenigstens bescheid. Und an das phallisch anmutende Icon von Apache, das sich in meinem Tray eingenistet hat, werde ich mich mit der Zeit schon auch noch gewöhnen... :)
+[*vid.]
+2008-09-30 13:50:25
+Perlen vor die...
+Man soll marktbeherrsche Unternehmen verteufeln,
+wenn es dazu an der Zeit ist -- ein Wort des Lobes
+sollte man aber auch wohl verlieren, wenn es
+angebracht ist. So habe ich mich gestern aufraffen
+können, einige schon vor längerem aussortierte
+Bücher bei Amazon zum Verkauf anzubieten --
+darunter kuriose "Perlen" wie ein altes NOTA-
+Latein-Lehrbuch oder die Geek-Sartire "Cosmo
+Pollite". Erstaunlicherweise sind gerade diese
+beiden Bücher schon von zwei suchenden Käufern
+vorgemerkt gewesen. Da außer mir kein Anbieter
+im Rennen war, bin ich heute morgen schon das
+erste von beiden los gewesen und habe damit einen
+Büchersucher glücklich und mein Konto etwas voller
+gemacht. Und ich habe einen Staubfänger weniger
+im Zimmer...
+[*vid.]
+Ausdruck der Woche (ADW). Einfach beiläufig im Gespräch fallen lassen, und schon bist du Teil einer hippen Avantgarde!
+AKTUELLER ADW
+"Dir fehlt das gewisse... ALLES!"
+Fl0
+43/2008
+ADW VORSCHLAGEN
+VERGANGENE ADW
+Rückblick im ADW ARCHIV
+Schaumseifenspender. Es gibt Erfindungen, die machen das Leben nicht notwendigerweise sehr viel einfacher, aber sehr viel schöner. Für mich zählen zu diesen Erfindungen Seifenspender, die nicht nur Flüssigseife abgeben (an sich schon eine geniale Errungenschaft), sondern diese auch gleich noch aufgeschäumen. Bequemer gehts echt kaum.
+Rückblick im I LUV ARCHIV
+Fortsetzungsroman (FSR). Alle Besucher schreiben gemeinsam an einer Geschichte. Sie fügen ihr nacheinander einzelne Teile hinzu und lassen dabei den letzten Satz offen, so dass der nächste Schreiber einen leichten Einstieg findet. Und der Geschichte eine hoffentlich unverhoffte Wendung geben kann...
+FSR 5: NEUESTER BEITRAG
+noch schrecklicher? So oder so, eine Frage die ein andern Mal geklärt werden würde. Zumal Leila auf einmal wie ranzige Butter von den [...]
+daniel
+FSR 5 Seite
+Romane 1-4 gibts auf der FSR-SEITE
+Short Message System (SMS). Feel free to leave whatever comes to your mind.
+RSS-Feed
+RSS-Feed (extended)
+LATESTNESS
+vid > hihi... LINK [OCT16 15:46]
+vid > das stimmt, herr kardinal'oaler... äh huber. das führt uns dann thematisch auch quasi wieder direkt zum thema adw-vergabepraxis. :) für die kack code conventions hab ich gestern verf#!kte 4 stunden gebraucht!!1 [OCT16 10:48]
+Kardinal Huber > Liebe - das beste Anreizsystem der Welt! [OCT15 15:09]
+vid > momentan (also z.b. gerade jetzt, also bzw. bevor ich hier auf die seite gegangen bin :) arbeite ich an einem anfängerpraktikum in software engineering. da ist diese woche dran, einen objektorientierten code, den ich letzte woche schreiben musste, nach den sun code conventions umzuformen. außerdem muss ich klassendiagramme zeichnen. dafür bekomme ich dann einen schein und dadurch werde ich zur prüfung zugelassen. wenn ich die bestehe, dann hilft mir das einen job zu finden, wofür ich dick asche bekomme. ziemlich gutes anreizsystem, oder? vielleicht sollte ich mal so ein anreizsystem hier einbauen. ich denke da spontan an einen paypal button. :) [OCT15 14:47]
+oelna > oh, ganz wunderbar und sehr
+informativ. wenn du aber jetzt
+statit losgeworden bist, wie
+werden dann deine statistiken in
+zukunft gefuehrt? und machst du
+noch andere neue features? ich
+mein, jetzt wo der apache mal
+aufgesetzt ist ... waer ja schade
+drum. [OCT15 12:10]
+vid > da hat wohl einer der gmx-redakteure den ard weltspiegel geschaut... LINK erstaunlich wie solche geschichten durch verschiedene medien gereicht werden... beim martin haben wir das phänomen ja auch schon beobachten können. ;) [OCT15 11:30]
+LAST WEEK
+Check the SMS Archive
+ADD YOUR MESSAGE
+Send me a private note.
+Version History
+©2002-2008

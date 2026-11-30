@@ -1,0 +1,221 @@
+[
+  {
+    "run": 1,
+    "metadata_observations": [
+      {
+        "source_id": "source-3dd7131d5e0b009ad4df",
+        "status": "completed_as_printed",
+        "start_date": "2001-10-20",
+        "end_date": "2001-11-07",
+        "raw": "ABGESCHLOSSEN. | 20'10'2001-07'11'2001"
+      }
+    ],
+    "entry_ids": [
+      "fsr-1bf2aa1cc41210d75a57",
+      "fsr-a3b26c62bb83d244c6d7",
+      "fsr-31a7a184a733b54632cb",
+      "fsr-727e06eb7e5dcfb384a1",
+      "fsr-d48fad96f865a514fd51",
+      "fsr-8d17381f1689f1b2889f",
+      "fsr-11da277d81ed8f18afe8",
+      "fsr-331d27ad6b487fff2c08",
+      "fsr-32d15274f2f6241ea4f3",
+      "fsr-d8f5b8cabed64b9ffe41",
+      "fsr-891e4088eeeffc88faa2",
+      "fsr-21f577e8e32601591763",
+      "fsr-dee818fe4370274cd323",
+      "fsr-e1155f7ad7fc86645718",
+      "fsr-b2d480e2d89a81989ea8",
+      "fsr-f2bca4ea5ad376455654",
+      "fsr-ba913904f0a7299e0c53",
+      "fsr-319e3de3bc7b84b4bd97",
+      "fsr-a42d4272f7323062ca64",
+      "fsr-78321a225f8c7eed7328",
+      "fsr-685263261d1ee8e2451d",
+      "fsr-95f294bd7359daddfd6e",
+      "fsr-524375c32e9414681ccf",
+      "fsr-e9069731cb3671e6b74b",
+      "fsr-5f22b628a9cf8d22a343",
+      "fsr-18a1f6f3e38224aa0fbf",
+      "fsr-9f285d8ba7a11784c59a",
+      "fsr-ce9824a0c217445c7a7e",
+      "fsr-05a092dd5bf6ac137a8b",
+      "fsr-d3aca75318c299dfccfb",
+      "fsr-585b3967d2d1e1a1b4f7",
+      "fsr-fed3c34f2a3f3334805f",
+      "fsr-8c88f3f71cd43325f2f7",
+      "fsr-d47d7faacbfd33771020",
+      "fsr-d746eb9fe6163df824e6",
+      "fsr-494791f8101595b5345c",
+      "fsr-0e9fc7e49b9f07cf2c11",
+      "fsr-003a6d00f5affaff79e9",
+      "fsr-1967cbd557f656b9198e",
+      "fsr-3552d27e977d6e9ca128",
+      "fsr-317d5590c69628372c73"
+    ],
+    "opener_proposal_ids": []
+  },
+  {
+    "run": 2,
+    "metadata_observations": [
+      {
+        "source_id": "source-3dd7131d5e0b009ad4df",
+        "status": "completed_as_printed",
+        "start_date": "2002-01-02",
+        "end_date": "2002-03-02",
+        "raw": "ABGESCHLOSSEN. | 02'01'2002-02'03'2002"
+      }
+    ],
+    "entry_ids": [
+      "fsr-866368c05bfb5fe52757",
+      "fsr-570d2c4ef6a28b497124",
+      "fsr-df56c90b0693a26c2ff7",
+      "fsr-1ef6b48d56c707d8a4bd",
+      "fsr-17463c484b08c6b7e4aa",
+      "fsr-07c4393562da8d440538",
+      "fsr-cc74572a861c738b619c",
+      "fsr-6f158964a94cbed34145",
+      "fsr-6e5d076986fab654a7c0",
+      "fsr-c0961763ca7c7cc4693a",
+      "fsr-b79d91ae393dd0a2b3e0",
+      "fsr-ff0e5f4cb216305432a5",
+      "fsr-33c377a24303510dfcb0",
+      "fsr-10fc72aab3c0a8f12dbe",
+      "fsr-d365a8b8c7f30a5b365c",
+      "fsr-5373a092d8c18ba61874",
+      "fsr-6daeb0b30aec8ead5580",
+      "fsr-514a6130451b943064e9",
+      "fsr-36c889b368894640c950",
+      "fsr-b89fddeec0a4384186f3",
+      "fsr-b684a0d04da710842ca9",
+      "fsr-ca72674ce6f33697668f",
+      "fsr-a08a3bd574a61e703b14",
+      "fsr-714a2d9065a64cf70d0a"
+    ],
+    "opener_proposal_ids": []
+  },
+  {
+    "run": 3,
+    "metadata_observations": [],
+    "entry_ids": [
+      "fsr-e44373ccf69746c3c694",
+      "fsr-9c7387c5a2461e911568",
+      "fsr-a8fae289ac99eef774a8",
+      "fsr-86345eec12564f2bac3b",
+      "fsr-1ba8b01f487a6d01f608",
+      "fsr-de035151ca809b89f75b",
+      "fsr-aa79a498a643b18bdc75",
+      "fsr-21635d79f299d710bfbc",
+      "fsr-05bdbf54ec076430c546",
+      "fsr-e42696d8ef0cb915080b",
+      "fsr-6110acf58076ad0f3e26",
+      "fsr-9927aff2fb11dcc5abc7",
+      "fsr-08877f056264d1e5fde2",
+      "fsr-46848109eadb9e463537",
+      "fsr-e4a7ba3ed2a814c1691e",
+      "fsr-08c7d53fb9587d188175",
+      "fsr-fe3c23317133efbd2505",
+      "fsr-47d31733757af6a30591",
+      "fsr-3b85b60d68219005ac9b",
+      "fsr-89af06b26f89e5cb6bb3",
+      "fsr-594e88cbe4f98f3bd934"
+    ],
+    "opener_proposal_ids": []
+  },
+  {
+    "run": 4,
+    "metadata_observations": [],
+    "entry_ids": [
+      "fsr-20b5190e5071e86f7cfb",
+      "fsr-c10688f8decbe556be57",
+      "fsr-d3971277d2567a4ab853",
+      "fsr-c483ae683b07e8e38890",
+      "fsr-cb5f1e72b55c789c69e3",
+      "fsr-6aa54c77aa0ae297b939",
+      "fsr-4294b2d53a3b46f6a4b4",
+      "fsr-58d01cff09658987f02c",
+      "fsr-a28fe496e4b7d7500d36",
+      "fsr-4a9d673aba8276a9a88b",
+      "fsr-da5af3b12aea62c063d1",
+      "fsr-490476c1d926fb7ff032",
+      "fsr-76d34058e1bd52c07474",
+      "fsr-71c7424e343174655424",
+      "fsr-99884a21ec8241415e4c",
+      "fsr-672dab2c0b8ba730d374",
+      "fsr-fb4a0f612c8aeacebe83",
+      "fsr-c1a12370ac76ffe388e4",
+      "fsr-d31389cd0397bf1393d7",
+      "fsr-18c933d80452cdc70de4",
+      "fsr-381f1682050d4349e389",
+      "fsr-b51615ac7a8076a60932",
+      "fsr-2b0445e9f4b24ceba6cb",
+      "fsr-cd5eebcb720e69f6433a",
+      "fsr-2ba72df39cc4621fff9f",
+      "fsr-393f3033a73f2808505b"
+    ],
+    "opener_proposal_ids": []
+  },
+  {
+    "run": 5,
+    "metadata_observations": [
+      {
+        "source_id": "source-18b06c40baaac23bca2c",
+        "schedule_text": "Fr 28.03.2005 - Sa 09.04.2005\nEntgegennahme von Vorschlägen für FSR5 Opener\nSo 10.04.2005\nUnbürokratische Festlegung des FSR5 Openers durch vid\nMo 11.04.2005\nOffizieller Start des FSR5",
+        "basis": "printed_schedule_not_entry_publication_dates"
+      },
+      {
+        "source_id": "source-a525d21e947a939dbadd",
+        "schedule_text": "Fr 28.03.2005 - Sa 09.04.2005\nEntgegennahme von Vorschlägen für FSR5 Opener\nSo 10.04.2005\nUnbürokratische Festlegung des FSR5 Openers durch vid\nMo 11.04.2005\nOffizieller Start des FSR5",
+        "basis": "printed_schedule_not_entry_publication_dates"
+      },
+      {
+        "source_id": "source-262c0b391d09267ff29f",
+        "schedule_text": "Fr 28.03.2005 - Sa 09.04.2005\nEntgegennahme von Vorschlägen für FSR5 Opener\nSo 10.04.2005\nUnbürokratische Festlegung des FSR5 Openers durch vid\nMo 11.04.2005\nOffizieller Start des FSR5",
+        "basis": "printed_schedule_not_entry_publication_dates"
+      },
+      {
+        "source_id": "source-eaa5a5968bcd23fdc12c",
+        "schedule_text": "Fr 28.03.2005 - Sa 09.04.2005\nEntgegennahme von Vorschlägen für FSR5 Opener\nSo 10.04.2005\nUnbürokratische Festlegung des FSR5 Openers durch vid\nMo 11.04.2005\nOffizieller Start des FSR5",
+        "basis": "printed_schedule_not_entry_publication_dates"
+      },
+      {
+        "source_id": "source-16d6e8fe8adae84c1ea6",
+        "schedule_text": "Fr 28.03.2005 - Sa 09.04.2005\nEntgegennahme von Vorschlägen für FSR5 Opener\nSo 10.04.2005\nUnbürokratische Festlegung des FSR5 Openers durch vid\nMo 11.04.2005\nOffizieller Start des FSR5",
+        "basis": "printed_schedule_not_entry_publication_dates"
+      },
+      {
+        "source_id": "source-e3fa9cf732448724a053",
+        "schedule_text": "Fr 28.03.2005 - Sa 09.04.2005\nEntgegennahme von Vorschlägen für FSR5 Opener\nSo 10.04.2005\nUnbürokratische Festlegung des FSR5 Openers durch vid\nMo 11.04.2005\nOffizieller Start des FSR5",
+        "basis": "printed_schedule_not_entry_publication_dates"
+      },
+      {
+        "source_id": "source-13407318d698ff076444",
+        "schedule_text": "Fr 28.03.2005 - Sa 09.04.2005\nEntgegennahme von Vorschlägen für FSR5 Opener\nSo 10.04.2005\nUnbürokratische Festlegung des FSR5 Openers durch vid\nMo 11.04.2005\nOffizieller Start des FSR5",
+        "basis": "printed_schedule_not_entry_publication_dates"
+      }
+    ],
+    "entry_ids": [
+      "fsr-8f821d634514698ae1a4",
+      "fsr-0a76cd5c26045d803653",
+      "fsr-e696c1fd22fe2326d08f",
+      "fsr-e7c8e3216af83896f37f",
+      "fsr-25b6d716cfdc94289cac",
+      "fsr-02c96493b00dd32afdf0",
+      "fsr-7db5e34fe1aa239a16ed",
+      "fsr-fc70ad41f3393f652a0e",
+      "fsr-d3e23263dfa4bcf82d06",
+      "fsr-9fceee3157878e0a9ce4",
+      "fsr-97f7aa06c702ed5882e7",
+      "fsr-7326bee7cd1a2230086c",
+      "fsr-ad2222788e1a6f752df9"
+    ],
+    "opener_proposal_ids": [
+      "fsr-4d6b859c989728f4ab09",
+      "fsr-279211f4a77d06f5e52b",
+      "fsr-28226768e82a5750b2b1",
+      "fsr-d6d778a4d29059c69646",
+      "fsr-a6530c0a6562044587fe",
+      "fsr-f901fd800f3d16beb4e0"
+    ]
+  }
+]

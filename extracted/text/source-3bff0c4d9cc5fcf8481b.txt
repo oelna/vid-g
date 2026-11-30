@@ -1,0 +1,9 @@
+vid-g.com
+<BODY BGCOLOR="#FFFFFF">
+<FONT SIZE="-2" FACE="Arial"><CENTER>
+vid-g.com<BR>
+Hier finden Sie Informationen zu den folgenden Themen:<BR>
+vid-g.com<BR>
+<A HREF="http://scramlings.de/acrid/robots.txt">weiter zur Startseite</A>
+</CENTER></FONT>
+</BODY>

@@ -1,0 +1,126 @@
+body
+	{
+		background-color:#DCD9D0;
+
+		font-family:verdana,sans-serif;
+		font-size:8pt;
+		color:#C4AB95;
+
+		margin:0px;
+
+		/* scrollbar design by subblue design, subblue.com */
+		scrollbar-face-color: #E6E4E0;
+		scrollbar-arrow-color: #544F46;
+		scrollbar-track-color: #F1F0ED;
+		
+		scrollbar-highlight-color: #FFFFFF; /* innere */
+		scrollbar-shadow-color: #E6E4E0;
+
+		scrollbar-3dlight-color: #DBD8D3; /* aeussere */
+		scrollbar-darkshadow-color: #AEA89C;
+	}
+
+td
+	{
+		font-family:verdana,sans-serif;
+		font-size:8pt;
+		color:#000000;
+	}
+
+a
+	{
+		color:#802030;
+
+		text-decoration:none;
+		font-weight:bold;
+		font-size:7pt;
+
+		text-transform:uppercase;
+	}
+
+/* values for the "main content box" */
+
+table.maincontentbox
+	{
+		background-color:#FFFFFF;
+		border-left:1px solid #802030;
+		border-right:1px solid #802030;
+	}
+
+/* values for the "big box" */
+
+table.bigbox
+	{
+		background-color:#FFFFFF;
+	}
+
+tr.bigbox-header
+	{
+		background-color:#802030;
+	}
+
+tr.bigbox-status
+	{
+		background-color:#DCD9D0;
+	}
+
+tr.bigbox-footer
+	{
+		background-color:#802030;
+	}
+
+/* values for the "small boxes" */
+
+div.smallbox
+	{
+		text-align:left;
+	}
+
+/* values for forms */
+
+input,textarea,select
+	{
+		font-family:verdana,sans-serif;
+		font-size:8pt;
+		color:#000000;
+		background-color:#FBF9F5;
+		border:0px solid #FFFFFF;
+		border-bottom:1px solid #802030;
+	}
+
+/* values for specials */
+
+p.linklist
+	{
+		margin-top:0px;
+		margin-bottom:10px;
+		margin-left:10px;
+	}
+
+div.titlegfxborder
+	{
+		margin-top:3px;
+		margin-bottom:4px;
+		margin-left:20px;
+		margin-right:20px;
+	}
+
+td.titlebox
+	{
+		background-color:#802030;
+		text-align:center;
+	}
+
+span.picturetitle
+	{
+		margin-bottom:0px;
+		font-weight:bold;
+	}
+
+span.smallfont
+	{
+		font-size:7pt;
+		font-weight:bold;
+		text-transform:uppercase;
+	}
+

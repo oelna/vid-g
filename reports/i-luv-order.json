@@ -1,0 +1,41 @@
+{
+  "base_source_id": "source-be33011746e7fb5fcd8a",
+  "direction": "Reverse archive display order, starting with Schaumseifenspender; not confirmed publication chronology.",
+  "legacy_placement": "Older-only entries inserted after their preceding neighbor in the older archive before reversing; relative placement is inferred.",
+  "legacy_insertions": [
+    {
+      "id": "i_luv-3293b4d072497b60f3be",
+      "source_id": "source-061e629a033afeb3b163",
+      "after_id_in_original_order": "i_luv-141cfc197e7101a2f5f5"
+    },
+    {
+      "id": "i_luv-1ea14deb65c9acf599c9",
+      "source_id": "source-061e629a033afeb3b163",
+      "after_id_in_original_order": "i_luv-50f9887a817d8e32164e"
+    }
+  ],
+  "entry_ids": [
+    "i_luv-e44ec917fc3ffd701bb3",
+    "i_luv-0d30a6d0f2c516effb14",
+    "i_luv-09cfec89778d52af97f0",
+    "i_luv-149289eb78da48bb2b4d",
+    "i_luv-07099cb2f4eccf69ea14",
+    "i_luv-6edf978053425d8df149",
+    "i_luv-50eaa9f018689d20b7a9",
+    "i_luv-6f5737469b5698f16e4c",
+    "i_luv-7ae4495c83dd7323b71c",
+    "i_luv-4a5a059e16a9ac97d1c9",
+    "i_luv-1568a2b3783413fcbd07",
+    "i_luv-9e6e8bcdfa962998f90d",
+    "i_luv-37a0c6866b666622f159",
+    "i_luv-887c9d56e951abefe2e9",
+    "i_luv-320485f6743e277ac875",
+    "i_luv-ff8e7e2b18ec346f9020",
+    "i_luv-1ea14deb65c9acf599c9",
+    "i_luv-50f9887a817d8e32164e",
+    "i_luv-3293b4d072497b60f3be",
+    "i_luv-141cfc197e7101a2f5f5",
+    "i_luv-c3c4aa4646d40fa9d61c",
+    "i_luv-eb64a7cc550fa48acee1"
+  ]
+}

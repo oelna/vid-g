@@ -9,7 +9,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
 import hashlib
-from html import unescape
+from html import escape, unescape
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -93,6 +93,55 @@ def plain(raw):
 	raw = re.sub(r'<(?:br\b[^>]*|/p|/div|/li|/tr|/h[1-6])\s*>', lambda m: m[0] + '\n', raw, flags=re.I)
 	value = Tree(raw).root.text()
 	return '\n'.join(norm(line) for line in value.splitlines() if norm(line))
+
+
+def sms_text(raw):
+	"""Restore linked LINK placeholders to their original URLs, then decode text."""
+	tree=Tree(raw)
+	for anchor in reversed(list(tree.root.all('a'))):
+		if norm(anchor.text())=='LINK' and anchor.attrs.get('href'):
+			raw=raw[:anchor.start]+escape(anchor.attrs['href'])+raw[anchor.outer_end:]
+	return plain(raw)
+
+
+def link_offsets(raw, text):
+	"""Locate original anchors in normalized text; offsets use JS UTF-16 units."""
+	marked = re.sub(r'<(?:br\b[^>]*|/p|/div|/li|/tr|/h[1-6])\s*>', lambda m: m[0] + '\n', raw, flags=re.I)
+	tree = Tree(marked)
+	anchors = [a for a in tree.root.all('a') if a.attrs.get('href')]
+	owners = {id(a): i for i, a in enumerate(anchors)}
+	chars = []; labels = []
+	def collect(node, owner=None):
+		if node.tag in {'script', 'style'}: return
+		owner = owners.get(id(node), owner)
+		for child in node.children:
+			if isinstance(child, Node): collect(child, owner)
+			else:
+				chars.extend(child); labels.extend([owner] * len(child))
+	collect(tree.root)
+	value = ''.join(chars)
+	output = []; positions = defaultdict(list); cursor = 0
+	# Match plain(): split lines, collapse whitespace and drop empty lines.
+	for line in value.splitlines(keepends=True):
+		words = list(re.finditer(r'\S+', line))
+		if words and output: output.append('\n')
+		for i, word in enumerate(words):
+			if i: output.append(' ')
+			for j in range(word.start(), word.end()):
+				owner = labels[cursor+j]
+				if owner is not None: positions[owner].append(len(output))
+				output.append(line[j])
+		cursor += len(line)
+	if ''.join(output) != text: raise ValueError('Link offset normalization differs from exported text')
+	result = []
+	for i, anchor in enumerate(anchors):
+		if not positions[i]:
+			result.append({'start':None,'length':0})
+			continue
+		start, end = positions[i][0], positions[i][-1]+1
+		if norm(text[start:end]) != norm(anchor.text()): raise ValueError('Link span differs from anchor text')
+		result.append({'start':len(text[:start].encode('utf-16-le'))//2,'length':len(text[start:end].encode('utf-16-le'))//2})
+	return result
 
 
 def decode(raw):
@@ -448,8 +497,35 @@ class Builder:
 		for source,raw in pages:
 			if '<rss ' in raw[:500]: self.rss(source,raw)
 		self.finish()
+	def luv_order(self, records, source_map):
+		# Reconcile archive display order, preferring the latest page's ordering.
+		pages=sorted((p for p in self.pages if p['kind']=='html' and p['page_parameter']=='luv'),key=lambda p:(source_map[p['source_id']]['capture_timestamp'],p['source_id']),reverse=True)
+		ordered=[];insertions=[];base_source=None
+		for page in pages:
+			sid=page['source_id']
+			positions=sorted((int(re.search(r'img\[(\d+)\]',o['locator'])[1]),r['id']) for r in records.values() for o in r['observations'] if o['source_id']==sid)
+			ids=list(dict.fromkeys(rid for _,rid in positions))
+			if not ids: continue
+			if not ordered:
+				ordered=ids; base_source=sid; continue
+			previous=None
+			for rid in ids:
+				if rid not in ordered:
+					index=ordered.index(previous)+1 if previous else 0
+					ordered.insert(index,rid)
+					insertions.append({'id':rid,'source_id':sid,'after_id_in_original_order':previous})
+				previous=rid
+		missing=set(records)-set(ordered)
+		if missing: raise ValueError(f'I LUV entries missing from archive pages: {sorted(missing)}')
+		ordered.reverse()
+		self.write('reports/i-luv-order.json',{'base_source_id':base_source,'direction':'Reverse archive display order, starting with Schaumseifenspender; not confirmed publication chronology.','legacy_placement':'Older-only entries inserted after their preceding neighbor in the older archive before reversing; relative placement is inferred.','legacy_insertions':insertions,'entry_ids':ordered})
+		return ordered
 	def finish(self):
 		source_map={s['id']:s for s in self.sources}
+		export_counts={}
+		alias_people=defaultdict(set)
+		for person in self.identities.values():
+			for alias in person['aliases']: alias_people[alias.casefold()].add(person['id'])
 		# Earlier ADW lists omit week numbers. Merge only an exact phrase/year
 		# with a single dated counterpart, retaining both source observations.
 		for r in list(self.records['adw'].values()):
@@ -473,11 +549,41 @@ class Builder:
 					for img in v['images']: img['asset_source_ids']=self.assets.get(canonical(img['url']),[])
 				if kind=='sms': r['identity_status']='avatar_group' if r['person_id'] else 'unresolved'
 			key=(lambda r:(r['year'],r['week'] or 99,r['phrase'])) if kind=='adw' else (lambda r:(r['run'],r['entry_type']!='story',r['sequence'])) if kind=='fsr' else (lambda r:((r.get('published') or {}).get('value') or '9999',r['id']))
-			self.write(f'data/{kind}.json',sorted(records.values(),key=key))
-		for p in self.identities.values():
-			p['aliases'].sort();p['source_ids'].sort();p['asset_source_ids']=self.assets.get(p['avatar_url'],[])
-			p['post_ids']=sorted(r['id'] for r in self.records['sms'].values() if r['person_id']==p['id'])
-		self.write('data/people.json',sorted(self.identities.values(),key=lambda p:p['id']))
+			output=sorted(records.values(),key=key)
+			if kind=='gossip':
+				compact=[]
+				for r in output:
+					item={'id':r['id'],'title':r['title'],'author':r['author'],'published':{k:r['published'][k] for k in ('value','raw')} if r['published'] else None,'text':r['text']}
+					if r['links']:
+						spans=link_offsets(r['html'],r['text'])
+						item['links']=[{**{k:link[k] for k in ('text','href','url')},**span} for link,span in zip(r['links'],spans,strict=True)]
+					images=[{'src':Path(urlsplit(img['src']).path).name,'alt':img['alt']} for img in r['images'] if Path(urlsplit(img['src']).path).name.lower()!='link.gif']
+					if images: item['images']=images
+					compact.append(item)
+				output=compact
+			if kind=='i_luv':
+				output=[{'id':rid,'title':records[rid]['title'],'author':'vid','order':i,'text':records[rid]['text'],'images':[{'src':Path(urlsplit(img['src']).path).name,'alt':img['alt']} for img in records[rid]['images']]} for i,rid in enumerate(self.luv_order(records,source_map),1)]
+			if kind=='adw':
+				output=[{'id':r['id'],'submitted_by':r['submitted_by'],'week':r['week'],'year':r['year'],'explanation':r['explanation'],'published':r['published'],'award_years':r['award_years'],'text':r['phrase']} for r in output]
+			if kind=='fsr':
+				fields=('id','run','sequence','author','text')
+				self.write('data/fsr_proposals.json',[{k:r[k] for k in fields} for r in output if r['entry_type']=='opener_proposal'])
+				output=[{k:r[k] for k in fields} for r in output if r['entry_type']=='story']
+			if kind=='sms':
+				output=[]
+				for r in sorted(records.values(),key=key):
+					matches=alias_people[r['author'].casefold()]
+					person_id=r['person_id'] or (next(iter(matches)) if len(matches)==1 else None)
+					output.append({'id':r['id'],'author':r['author'],'person_id':person_id,'published':r['published']['value'],'text':sms_text(r['html'])})
+			self.write(f'data/{kind}.json',output)
+			export_counts[kind]=len(output)
+		people=[]
+		for p in sorted(self.identities.values(),key=lambda p:p['id']):
+			# Count each deduplicated SMS once, regardless of capture frequency.
+			counts=Counter(r['author'] for r in self.records['sms'].values() if r['person_id']==p['id'])
+			name=min(p['aliases'],key=lambda alias:(-counts[alias],alias.casefold(),alias))
+			people.append({'id':p['id'],'name':name,'avatar_url':Path(urlsplit(p['avatar_url']).path).name,'aliases':sorted(p['aliases'])})
+		self.write('data/people.json',people)
 		self.write('data/fsr_runs.json',[{'run':i,'metadata_observations':self.runs[i],'entry_ids':[r['id'] for r in sorted(self.records['fsr'].values(),key=lambda r:r['sequence']) if r['run']==i and r['entry_type']=='story'],'opener_proposal_ids':[r['id'] for r in sorted(self.records['fsr'].values(),key=lambda r:r['sequence']) if r['run']==i and r['entry_type']=='opener_proposal']} for i in range(1,6)])
 		self.write('data/sources.json',self.sources);self.write('data/captures.json',self.captures)
 		for p in self.pages: p['extracted_counts']={k:self.counts[(p['source_id'],k)] for k in self.records if self.counts[(p['source_id'],k)]}
@@ -492,9 +598,9 @@ class Builder:
 		duplicates=defaultdict(list)
 		for s in self.sources: duplicates[s['sha256']].append(s['id'])
 		self.write('reports/duplicate-files.json',[{'sha256':h,'source_ids':ids} for h,ids in duplicates.items() if len(ids)>1])
-		stats={'schema_version':'1.0.0','source_files':len(self.sources),'indexed_captures':len(self.captures),'mapped_captures':sum(bool(c['local_path']) for c in self.captures),'unique_file_contents':len(duplicates),'page_kinds':dict(Counter(p['kind'] for p in self.pages)),'records':{k:len(v) for k,v in self.records.items()},'sms_people':len(self.identities),'fsr_story_entries_by_run':dict(Counter(str(r['run']) for r in self.records['fsr'].values() if r['entry_type']=='story')),'fsr_opener_proposals':sum(r['entry_type']=='opener_proposal' for r in self.records['fsr'].values()),'missing_image_urls':len(missing),'issues':dict(Counter(i['kind'] for i in self.issues))}
+		stats={'schema_version':'1.0.0','source_files':len(self.sources),'indexed_captures':len(self.captures),'mapped_captures':sum(bool(c['local_path']) for c in self.captures),'unique_file_contents':len(duplicates),'page_kinds':dict(Counter(p['kind'] for p in self.pages)),'records':export_counts,'sms_people':len(self.identities),'fsr_story_entries_by_run':dict(Counter(str(r['run']) for r in self.records['fsr'].values() if r['entry_type']=='story')),'fsr_opener_proposals':sum(r['entry_type']=='opener_proposal' for r in self.records['fsr'].values()),'missing_image_urls':len(missing),'issues':dict(Counter(i['kind'] for i in self.issues))}
 		self.write('reports/statistics.json',stats);print(json.dumps(stats,ensure_ascii=False,indent=2))
-		self.write('data/manifest.json',{'schema_version':'1.0.0','generator':'scripts/build_archive.py','content_files':{k:{'path':f'{k}.json','count':len(v),'schema_ref':f'schema.json#/$defs/{k}'} for k,v in self.records.items()},'supporting_files':['people.json','fsr_runs.json','sources.json','captures.json'],'original_root':'websites/','timestamp_policy':'Capture timestamps are observations, never publication dates. See README.md.','html_policy':'Archival unsanitized HTML; sanitize before website rendering.'})
+		self.write('data/manifest.json',{'schema_version':'1.0.0','generator':'scripts/build_archive.py','content_files':{k:{'path':f'{k}.json','count':export_counts[k],'schema_ref':f'schema.json#/$defs/{k}'} for k in self.records},'supporting_files':['people.json','fsr_runs.json','fsr_proposals.json','sources.json','captures.json'],'original_root':'websites/','timestamp_policy':'Capture timestamps are observations, never publication dates. See README.md.','html_policy':'Archival unsanitized HTML; sanitize before website rendering.'})
 
 if __name__=='__main__':
 	parser=argparse.ArgumentParser();parser.add_argument('--root',type=Path,default=ROOT)

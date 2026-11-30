@@ -19,7 +19,7 @@
     },
     "fsr": {
       "path": "fsr.json",
-      "count": 131,
+      "count": 125,
       "schema_ref": "schema.json#/$defs/fsr"
     },
     "sms": {
@@ -31,6 +31,7 @@
   "supporting_files": [
     "people.json",
     "fsr_runs.json",
+    "fsr_proposals.json",
     "sources.json",
     "captures.json"
   ],

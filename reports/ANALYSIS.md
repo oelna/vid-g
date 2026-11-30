@@ -1,5 +1,7 @@
 # Initial archive analysis — 2026-11-30
 
+**Format update:** `people.json`, `sms.json`, `adw.json`, and `fsr.json` now use the requested simplified structures. FSR contains 125 story entries; six alternative openings are stored separately in `fsr_proposals.json`. ADW stores the expression in `text` and omits HTML, variants, and per-entry provenance. SMS text contains original URLs in place of linked “LINK” labels. Unique case-insensitive alias matching connects seven previously unlinked messages, leaving six unlinked. Detailed per-message metadata described in this initial analysis is no longer exported in `sms.json`; the raw downloads remain available.
+
 The downloaded material supports a useful structured archive of all five requested content types. It is a collection of scattered snapshots, not a complete database export. The original downloads were left unchanged.
 
 ## What is available
@@ -16,7 +18,7 @@ Early `vid-g.com` pages frame `http://scramlings.de/acrid/`. The substantive his
 | --- | ---: | --- |
 | Gossip | 42 | Printed dates from 2002-06-16 to 2009-09-21; titles where present, signatures, text, links, images, and embedded markup |
 | ADW | 329 | Entries labeled 2001–2009; 285 have weeks, 44 have only a year; submitters, explanations, and annual-award labels where present |
-| I LUV | 22 | Modern archive, homepage cards, and the 2002 layout; historical variants retained, including a substantially different early “Nachtfahrt” |
+| I LUV | 22 | Modern archive, homepage cards, and the 2002 layout; simplified export retains the selected full text, with reverse archive display order and two inferred legacy positions |
 | FSR story | 125 | Runs 1–5 with ordered contributions and printed author names |
 | FSR proposals | 6 | Alternative openings submitted for run 5, separate from the selected story |
 | SMS | 292 | Dates from 2003-01-21 to 2009-12-14, combining homepage snippets, all nine weekly archive captures, and all nine RSS feeds |
@@ -50,4 +52,4 @@ The JSON is ready to support an initial modern frontend: category views, a seque
 
 ## Verification
 
-Nine automated checks pass, covering original source hashes, all index rows, record/variant/source references, SMS chronology and aliases, legacy ADW rows and awards, FSR ordering and opener proposals, page extraction fixtures, RSS coverage, historical I LUV variants, and year rollover. A separate inventory check found no mismatch between printed HTML SMS timestamps and extracted message observations. Rebuilding twice produces identical derived JSON and text output.
+Eleven automated checks pass, covering original source hashes, all index rows, record IDs, manifest counts, and source references, SMS chronology and aliases, legacy ADW rows and awards, FSR ordering and opener proposals, page extraction fixtures, RSS coverage, I LUV order and simplified fields, exact gossip link offsets, and year rollover. A separate inventory check found no mismatch between printed HTML SMS timestamps and extracted message observations. Rebuilding twice produces identical derived JSON and text output.

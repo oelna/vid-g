@@ -425,14 +425,15 @@ The two downloaded archives in `websites/` have now been inventoried and process
 - 561 downloaded resource files, 257 unique byte contents, and 718 preserved capture-index rows.
 - 695 index rows map to local files; 23 indexed captures have no corresponding file.
 - HTML inspection identifies 218 Wayback error bodies, 98 framesets, and three access-denied responses, retained in provenance but excluded from content records.
-- `data/gossip.json`: 42 posts.
+- `data/gossip.json`: 42 posts sorted by explicit publication date, with id, title, author, published (value/raw), plain text, optional links (text/href/url/start/length), and optional filename/alt images. Link offsets use zero-based UTF-16 units derived from original anchors; links without visible text have start null and length zero. Empty link/image arrays are omitted.
 - `data/adw.json`: 329 expressions, including 44 with unknown weeks and preserved annual-award annotations.
-- `data/i_luv.json`: 22 posts with historical variants.
-- `data/fsr.json`: 125 sequential contributions across runs 1–5 plus six separately labeled run-5 opening proposals.
+- `data/i_luv.json`: 22 posts with id, title, author (`vid`), order, plain text, and filename/alt images. Reverse archive display order starts with Schaumseifenspender; two older-only entries have inferred placement recorded in `reports/i-luv-order.json`.
+- `data/fsr.json`: 125 sequential story contributions across runs 1–5 using only id, run, sequence, author, and text. Six run-5 opening proposals are stored separately in `data/fsr_proposals.json`.
 - `data/sms.json`: 292 messages sorted by displayed date/time, combining homepage, weekly archive, and RSS evidence.
 - `data/people.json`: 15 inferred avatar-URL identity groups; generic avatars and pictureless messages are not used to merge identities.
 - `data/sources.json` and `data/captures.json`: checksum inventory and lossless preservation of the supplied index rows.
 - `data/manifest.json`, `data/schema.json`, and `data/README.md`: entry points and data contract.
+- `assets/`: 83 files reconstructed from the latest locally available captures in `grafik/` (73), `download/` (6), and `adwerk/` (4). Rebuild with `python3 scripts/build_assets.py`; provenance is in `reports/assets.json`. Original downloads remain untouched, and query-page filenames remain distinct.
 - `reports/ANALYSIS.md`: findings, historical inconsistencies, and limitations. Machine-readable reports cover page extraction, duplicates, unavailable images, and missing indexed captures.
 
 Rebuild with `python3 scripts/build_archive.py`; validate with `python3 scripts/validate_archive.py`. Python 3.11+ is sufficient; there are no external dependencies. Source HTML is preserved as unsanitized archival content and must be sanitized before rendering in a new website. The next phase can build on this data without requiring a historical-layout replica.

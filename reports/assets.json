@@ -1,0 +1,926 @@
+{
+  "selection": "Latest locally available capture timestamp per relative path across both sites; ties use source path.",
+  "query_pages": "Downloader __q filenames retain separate URL-query captures; original URLs are recorded per file.",
+  "counts": {
+    "adwerk": 4,
+    "download": 6,
+    "grafik": 73
+  },
+  "total_files": 83,
+  "total_bytes": 13383168,
+  "files": [
+    {
+      "path": "assets/adwerk/index.php",
+      "source_path": "websites/scramlings.de/20011222023441/acrid/adwerk/index.php",
+      "capture_timestamp": "20011222023441",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/adwerk/index.php"
+      ],
+      "bytes": 2005,
+      "sha256": "0ce33e31a3996f99c2aa379cd839fb5fdc233badfe5cc88669c078540873ead3",
+      "available_captures": 3
+    },
+    {
+      "path": "assets/adwerk/index__q039bd58bdf3f.php",
+      "source_path": "websites/scramlings.de/20010708134948/acrid/adwerk/index__q039bd58bdf3f.php",
+      "capture_timestamp": "20010708134948",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/adwerk/index.php?page=projects"
+      ],
+      "bytes": 1458,
+      "sha256": "14416096c1124d11a04b4582b4b623671e22f73ae698705eff6e5bb28f6715fa",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/adwerk/index__q3f4a6fdf42c6.php",
+      "source_path": "websites/scramlings.de/20010708133819/acrid/adwerk/index__q3f4a6fdf42c6.php",
+      "capture_timestamp": "20010708133819",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/adwerk/index.php?page=artists"
+      ],
+      "bytes": 2005,
+      "sha256": "0ce33e31a3996f99c2aa379cd839fb5fdc233badfe5cc88669c078540873ead3",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/adwerk/index__qed1c6662d2ed.php",
+      "source_path": "websites/scramlings.de/20010708134948/acrid/adwerk/index__qed1c6662d2ed.php",
+      "capture_timestamp": "20010708134948",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/adwerk/index.php?page=contact"
+      ],
+      "bytes": 2582,
+      "sha256": "c73be442bce1feff7ba6e7653c8a1bb27e54406846762a9ea0182764188c2e6b",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/download/bx2/berlinx2-outtakes.mp3",
+      "source_path": "websites/scramlings.de/20051112015408/acrid/download/bx2/berlinx2-outtakes.mp3",
+      "capture_timestamp": "20051112015408",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/download/bx2/berlinx2-outtakes.mp3"
+      ],
+      "bytes": 3076724,
+      "sha256": "872891cf4e6f7dcd4ea1b3622f8dc571b0721ddba84a28f6840c868d49a5de87",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/download/bx2/berlinx2.mp3",
+      "source_path": "websites/scramlings.de/20051112014006/acrid/download/bx2/berlinx2.mp3",
+      "capture_timestamp": "20051112014006",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/download/bx2/berlinx2.mp3"
+      ],
+      "bytes": 5649472,
+      "sha256": "90e4ed8404e4682841f5357cd15efdf07cce453348b63d2ce3aa1a5ff6fef286",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/download/chf/max-christi_himmelfahrt.jpg",
+      "source_path": "websites/scramlings.de/20051112015752/acrid/download/chf/max-christi_himmelfahrt.jpg",
+      "capture_timestamp": "20051112015752",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/download/chf/max-christi_himmelfahrt.jpg"
+      ],
+      "bytes": 387394,
+      "sha256": "1ae71b0f0f39840eed8dcadd638e827dd00a0fef924f46e06128b32925663818",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/download/rnz/ronz_0103w.pdf",
+      "source_path": "websites/scramlings.de/20051112012810/acrid/download/rnz/ronz_0103w.pdf",
+      "capture_timestamp": "20051112012810",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/download/rnz/ronz_0103w.pdf"
+      ],
+      "bytes": 1620753,
+      "sha256": "9c2a328d324b4e69a26366fc5a2d685e7e5cc56d6f1f53e33b7add733ff04e2a",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/download/rnz/ronz_0105w.pdf",
+      "source_path": "websites/scramlings.de/20051112013554/acrid/download/rnz/ronz_0105w.pdf",
+      "capture_timestamp": "20051112013554",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/download/rnz/ronz_0105w.pdf"
+      ],
+      "bytes": 184918,
+      "sha256": "9af2eccb6b8d7ecbab1d86279e2210145077e5f2abb1243f5f517895fca3ccf6",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/download/weltjugendtag.pdf",
+      "source_path": "websites/scramlings.de/20051105091042/acrid/download/weltjugendtag.pdf",
+      "capture_timestamp": "20051105091042",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/download/weltjugendtag.pdf"
+      ],
+      "bytes": 239823,
+      "sha256": "aae0eeb7b69ac27008d7362c660cc8b1ba96482bd5ca640a46716efe2eed06e4",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/aktuell/2004-03-03-01.jpg",
+      "source_path": "websites/scramlings.de/20040315040819/acrid/grafik/aktuell/2004-03-03-01.jpg",
+      "capture_timestamp": "20040315040819",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/aktuell/2004-03-03-01.jpg"
+      ],
+      "bytes": 8553,
+      "sha256": "f6ef767b269f8bee27ace2c6676f758061e4dc711982a2b8def389143cfd621d",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/alphabet/a.gif",
+      "source_path": "websites/scramlings.de/20040315040810/acrid/grafik/alphabet/a.gif",
+      "capture_timestamp": "20040315040810",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/alphabet/a.gif"
+      ],
+      "bytes": 137,
+      "sha256": "67e7f3caad1b97f9477a777530280518b89fa8921da76262573771b7d8bc72e1",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/alphabet/c.gif",
+      "source_path": "websites/scramlings.de/20040315040839/acrid/grafik/alphabet/c.gif",
+      "capture_timestamp": "20040315040839",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/alphabet/c.gif"
+      ],
+      "bytes": 146,
+      "sha256": "1a9ea9db54900d41340f17994563bdd203265a4e31faf8c4c0c0fa23e3959fa7",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/alphabet/d.gif",
+      "source_path": "websites/scramlings.de/20040315040838/acrid/grafik/alphabet/d.gif",
+      "capture_timestamp": "20040315040838",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/alphabet/d.gif"
+      ],
+      "bytes": 145,
+      "sha256": "cbbb770ae2ec98ce1fcaea445b5d8097a836b72c3a68c0fe834a72b67386d038",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/alphabet/f.gif",
+      "source_path": "websites/scramlings.de/20050212085532/acrid/grafik/alphabet/f.gif",
+      "capture_timestamp": "20050212085532",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/alphabet/f.gif"
+      ],
+      "bytes": 124,
+      "sha256": "45be0e9e7d7792306ce8f388e84e96cf20608b0ec0d4808be2635090301d7f3e",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/alphabet/g.gif",
+      "source_path": "websites/scramlings.de/20040315040818/acrid/grafik/alphabet/g.gif",
+      "capture_timestamp": "20040315040818",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/alphabet/g.gif"
+      ],
+      "bytes": 154,
+      "sha256": "be605e4b6e703c8e4056de111914b0a0717c448a96bdc4edc391db87181f8398",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/alphabet/i.gif",
+      "source_path": "websites/scramlings.de/20040315040840/acrid/grafik/alphabet/i.gif",
+      "capture_timestamp": "20040315040840",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/alphabet/i.gif"
+      ],
+      "bytes": 101,
+      "sha256": "55efcdf9ac1078db4e99781d5ba263652c7d3660ec457cc26c7591f4a9d1756c",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/alphabet/k.gif",
+      "source_path": "websites/scramlings.de/20050217210321/acrid/grafik/alphabet/k.gif",
+      "capture_timestamp": "20050217210321",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/alphabet/k.gif"
+      ],
+      "bytes": 144,
+      "sha256": "45fdaab7ba63a2e5f9b0e5880d4087cb20e49229c7b7deaa23dcd58da44c72f1",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/alphabet/m.gif",
+      "source_path": "websites/scramlings.de/20050913135019/acrid/grafik/alphabet/m.gif",
+      "capture_timestamp": "20050913135019",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/alphabet/m.gif"
+      ],
+      "bytes": 159,
+      "sha256": "ae8ee331679f99d0a8ed26d0b07c1d2ab2058a476284753523120ca76fef01a0",
+      "available_captures": 4
+    },
+    {
+      "path": "assets/grafik/alphabet/n.gif",
+      "source_path": "websites/scramlings.de/20050927115408/acrid/grafik/alphabet/n.gif",
+      "capture_timestamp": "20050927115408",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/alphabet/n.gif"
+      ],
+      "bytes": 144,
+      "sha256": "ff96b14245f9d1fe3e2bf33448d6a18d054ede9201eb98dc98931a03dc047f5d",
+      "available_captures": 5
+    },
+    {
+      "path": "assets/grafik/alphabet/o.gif",
+      "source_path": "websites/scramlings.de/20050909233654/acrid/grafik/alphabet/o.gif",
+      "capture_timestamp": "20050909233654",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/alphabet/o.gif"
+      ],
+      "bytes": 141,
+      "sha256": "1637d0c1f4a60728d52c3b14254882160f8d4bfaa023963780c3c97f92471f5a",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/alphabet/p.gif",
+      "source_path": "websites/scramlings.de/20050921222658/acrid/grafik/alphabet/p.gif",
+      "capture_timestamp": "20050921222658",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/alphabet/p.gif"
+      ],
+      "bytes": 138,
+      "sha256": "03079dc645a381d7b6f2fadc311bfbc485b81150807ccbcbf5265af19a4d7c2b",
+      "available_captures": 4
+    },
+    {
+      "path": "assets/grafik/alphabet/r.gif",
+      "source_path": "websites/scramlings.de/20050410124957/acrid/grafik/alphabet/r.gif",
+      "capture_timestamp": "20050410124957",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/alphabet/r.gif"
+      ],
+      "bytes": 139,
+      "sha256": "a2908d0ea89075c7d60b80f4c2ea429ad5576e7a8a11f592cf1b8be54155bb80",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/alphabet/s.gif",
+      "source_path": "websites/scramlings.de/20050908041947/acrid/grafik/alphabet/s.gif",
+      "capture_timestamp": "20050908041947",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/alphabet/s.gif"
+      ],
+      "bytes": 145,
+      "sha256": "629cd9a945f7cc5d8e298a6c481f3028d9667ecd14af52a4dd70ff968e1550dd",
+      "available_captures": 3
+    },
+    {
+      "path": "assets/grafik/alphabet/t.gif",
+      "source_path": "websites/scramlings.de/20040315040817/acrid/grafik/alphabet/t.gif",
+      "capture_timestamp": "20040315040817",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/alphabet/t.gif"
+      ],
+      "bytes": 117,
+      "sha256": "f9b8a559bd37b8dba1b4afdf879ec687892b32ed7073fb2f6aaafdb7f93cdbb3",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/alphabet/x.gif",
+      "source_path": "websites/scramlings.de/20050212090031/acrid/grafik/alphabet/x.gif",
+      "capture_timestamp": "20050212090031",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/alphabet/x.gif"
+      ],
+      "bytes": 138,
+      "sha256": "473ba3a975103de7573c6fe4d71a673b4dd29c65156cad365d44b744c44e2024",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/alphabet/z.gif",
+      "source_path": "websites/scramlings.de/20050217230943/acrid/grafik/alphabet/z.gif",
+      "capture_timestamp": "20050217230943",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/alphabet/z.gif"
+      ],
+      "bytes": 125,
+      "sha256": "ca7a5423f1397fa97990a2cb255c61b1a257ad09eb3f04846438165081b1a6a5",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/ausdruckderwoche.png",
+      "source_path": "websites/www.vid-g.com/20131209193750/grafik/ausdruckderwoche.png",
+      "capture_timestamp": "20131209193750",
+      "original_urls": [
+        "http://vid-g.com/grafik/ausdruckderwoche.png"
+      ],
+      "bytes": 8791,
+      "sha256": "0e1df2d25ed49a2af1e23a085def3edd99bc0bf15bba58d8fbd5d963f6997232",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/background_headline_20101227.jpg",
+      "source_path": "websites/www.vid-g.com/20131209195021/grafik/background_headline_20101227.jpg",
+      "capture_timestamp": "20131209195021",
+      "original_urls": [
+        "http://vid-g.com/grafik/background_headline_20101227.jpg"
+      ],
+      "bytes": 1129,
+      "sha256": "c8a979c4ef219d0d8424fffa63dd2c55ec7e0f90f5ebd9299f7cf527cbf11d37",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/background_stage_20101227.jpg",
+      "source_path": "websites/www.vid-g.com/20131209185908/grafik/background_stage_20101227.jpg",
+      "capture_timestamp": "20131209185908",
+      "original_urls": [
+        "http://vid-g.com/grafik/background_stage_20101227.jpg"
+      ],
+      "bytes": 4608,
+      "sha256": "3802b44bbdf304f3b531a9b7b27b8c76716aef1ef2d81d97d1debf0528535397",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/box-arrow_down.gif",
+      "source_path": "websites/scramlings.de/20040315040812/acrid/grafik/box-arrow_down.gif",
+      "capture_timestamp": "20040315040812",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/box-arrow_down.gif"
+      ],
+      "bytes": 100,
+      "sha256": "090ff7f224ef08ffae129d6886de19c4e065034cb3f80e3bf721cdfedea90988",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/box-arrow_down.png",
+      "source_path": "websites/www.vid-g.com/20131209192042/grafik/box-arrow_down.png",
+      "capture_timestamp": "20131209192042",
+      "original_urls": [
+        "http://vid-g.com/grafik/box-arrow_down.png"
+      ],
+      "bytes": 183,
+      "sha256": "648b2268e839ff2374edbd6efd7c6b5c960ef85ab19763570946dc7364d0a908",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/box-titles/ausdruck.gif",
+      "source_path": "websites/scramlings.de/20040315040838/acrid/grafik/box-titles/ausdruck.gif",
+      "capture_timestamp": "20040315040838",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/box-titles/ausdruck.gif"
+      ],
+      "bytes": 73,
+      "sha256": "53e62092a2a8fcb5847a3434be22183532a14361266d3bd2f0323f6d2cb68b70",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/box-titles/ausdruck.png",
+      "source_path": "websites/www.vid-g.com/20131209194444/grafik/box-titles/ausdruck.png",
+      "capture_timestamp": "20131209194444",
+      "original_urls": [
+        "http://vid-g.com/grafik/box-titles/ausdruck.png"
+      ],
+      "bytes": 192,
+      "sha256": "99fe665381eaefe33c180c46a22d1e6d82c948306414600366dc3d15e7f9e107",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/box-titles/einsender-opt.gif",
+      "source_path": "websites/scramlings.de/20040315040813/acrid/grafik/box-titles/einsender-opt.gif",
+      "capture_timestamp": "20040315040813",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/box-titles/einsender-opt.gif"
+      ],
+      "bytes": 86,
+      "sha256": "4ff01e620f484935f8f2e9de6a12060b954a77dff8ae3e0ec0df344177b83ca1",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/box-titles/einsender-opt.png",
+      "source_path": "websites/www.vid-g.com/20131209193906/grafik/box-titles/einsender-opt.png",
+      "capture_timestamp": "20131209193906",
+      "original_urls": [
+        "http://vid-g.com/grafik/box-titles/einsender-opt.png"
+      ],
+      "bytes": 202,
+      "sha256": "8d37af30d94cc91da025d562949c5bf5546bed27c9a2eb5f08cdc50fc7d815b5",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/box-titles/einsender.gif",
+      "source_path": "websites/scramlings.de/20040315040812/acrid/grafik/box-titles/einsender.gif",
+      "capture_timestamp": "20040315040812",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/box-titles/einsender.gif"
+      ],
+      "bytes": 76,
+      "sha256": "f91f879eec5bb566380bd4864e4903582e06b859f2499b32c7ac61bccbe17ddf",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/box-titles/email-opt.gif",
+      "source_path": "websites/scramlings.de/20040315040818/acrid/grafik/box-titles/email-opt.gif",
+      "capture_timestamp": "20040315040818",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/box-titles/email-opt.gif"
+      ],
+      "bytes": 69,
+      "sha256": "7baa4753697f27e7bef1eb2c424a24b723da364db1c7e78cb8f1aa5472efb19a",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/box-titles/erklaerung-opt.png",
+      "source_path": "websites/www.vid-g.com/20131209193628/grafik/box-titles/erklaerung-opt.png",
+      "capture_timestamp": "20131209193628",
+      "original_urls": [
+        "http://vid-g.com/grafik/box-titles/erklaerung-opt.png"
+      ],
+      "bytes": 202,
+      "sha256": "a590fd7f41c555ad9fbec2c9fc98ff6be5ab84e472b1759cf5fc36d519840564",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/box-titles/name-opt.gif",
+      "source_path": "websites/scramlings.de/20040315040840/acrid/grafik/box-titles/name-opt.gif",
+      "capture_timestamp": "20040315040840",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/box-titles/name-opt.gif"
+      ],
+      "bytes": 67,
+      "sha256": "a42a6929eb5f78f32eb02bf1ab2bad8413cc7b113edfabf70ab783ff6e7606ee",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/box-titles/pip-opt.gif",
+      "source_path": "websites/scramlings.de/20040315040823/acrid/grafik/box-titles/pip-opt.gif",
+      "capture_timestamp": "20040315040823",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/box-titles/pip-opt.gif"
+      ],
+      "bytes": 66,
+      "sha256": "f9a040f721b46966bc735e9fe376fea03c007eb3e938f0f3855bb6393a7b55b6",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/box-titles/woche.gif",
+      "source_path": "websites/scramlings.de/20040315040813/acrid/grafik/box-titles/woche.gif",
+      "capture_timestamp": "20040315040813",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/box-titles/woche.gif"
+      ],
+      "bytes": 62,
+      "sha256": "50ab85eab00cdcb5ce787f1a0ebf4484f4f40e416791f293214542b03eefafbe",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/der-vid.jpg",
+      "source_path": "websites/scramlings.de/20040315040838/acrid/grafik/der-vid.jpg",
+      "capture_timestamp": "20040315040838",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/der-vid.jpg"
+      ],
+      "bytes": 2342,
+      "sha256": "c747cd3d60bfff79531382fc7624f90eab50e6030debeaf4d3b840d73ee8a7a1",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/es_logo.gif",
+      "source_path": "websites/scramlings.de/20040315040814/acrid/grafik/es_logo.gif",
+      "capture_timestamp": "20040315040814",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/es_logo.gif"
+      ],
+      "bytes": 1664,
+      "sha256": "a2e8672c964adc2cd4002f2fa3c57df07538160ea9598237ebed1a430940c87f",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-arno.zip",
+      "source_path": "websites/scramlings.de/20051105091339/acrid/grafik/gallery/acrid-arno.zip",
+      "capture_timestamp": "20051105091339",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-arno.zip"
+      ],
+      "bytes": 58464,
+      "sha256": "f92a658b9f1dcaa158085d7f26d34baef01b2c79dcd9857ca807ddc5d679ddd6",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-blueprint.zip",
+      "source_path": "websites/scramlings.de/20051105091252/acrid/grafik/gallery/acrid-blueprint.zip",
+      "capture_timestamp": "20051105091252",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-blueprint.zip"
+      ],
+      "bytes": 40842,
+      "sha256": "ecbfb6e7741e1c1f97a7685239347441802e992cbbf74e91974684ff5078c8b1",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-decay.zip",
+      "source_path": "websites/scramlings.de/20051105091314/acrid/grafik/gallery/acrid-decay.zip",
+      "capture_timestamp": "20051105091314",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-decay.zip"
+      ],
+      "bytes": 55906,
+      "sha256": "aaf72dc8ef7904404d4725dbca5e18697066b9117e2b5e2148085bd2cf0b17b2",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-desperate.zip",
+      "source_path": "websites/scramlings.de/20051105091138/acrid/grafik/gallery/acrid-desperate.zip",
+      "capture_timestamp": "20051105091138",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-desperate.zip"
+      ],
+      "bytes": 1083222,
+      "sha256": "2c5d3a540b0ed14acb90395329be6c3b6f05a576e41f668532949e242fdf95fe",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-esther.zip",
+      "source_path": "websites/scramlings.de/20051105091644/acrid/grafik/gallery/acrid-esther.zip",
+      "capture_timestamp": "20051105091644",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-esther.zip"
+      ],
+      "bytes": 52528,
+      "sha256": "444942bbd21dc25399190bdcbb2bbc0c1ae97d987ed9a6a721b96d10e6315a8d",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-pia.zip",
+      "source_path": "websites/scramlings.de/20051105091620/acrid/grafik/gallery/acrid-pia.zip",
+      "capture_timestamp": "20051105091620",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-pia.zip"
+      ],
+      "bytes": 42617,
+      "sha256": "fea184babe89db769e0fc038fd3427fc7c84a18a3ebc95a971ea13f781c673b9",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-scege1.zip",
+      "source_path": "websites/scramlings.de/20051105091227/acrid/grafik/gallery/acrid-scege1.zip",
+      "capture_timestamp": "20051105091227",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-scege1.zip"
+      ],
+      "bytes": 193843,
+      "sha256": "5a408ae67c4c07da6133ab50e678f24f0d17ac089d34f57a7e6569c42e8e3c23",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-scege2.zip",
+      "source_path": "websites/scramlings.de/20051105091559/acrid/grafik/gallery/acrid-scege2.zip",
+      "capture_timestamp": "20051105091559",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-scege2.zip"
+      ],
+      "bytes": 143294,
+      "sha256": "91ab616b0ab66e6bbdb311b6284ac007066971bdf92644b11186dcb9e299357c",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-solitude.zip",
+      "source_path": "websites/scramlings.de/20051105091106/acrid/grafik/gallery/acrid-solitude.zip",
+      "capture_timestamp": "20051105091106",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-solitude.zip"
+      ],
+      "bytes": 37946,
+      "sha256": "f4fccafd5cd0bc54ada37de770b14e67fe93be0578a15130df0da160ff044853",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-thirry.zip",
+      "source_path": "websites/scramlings.de/20051105090946/acrid/grafik/gallery/acrid-thirry.zip",
+      "capture_timestamp": "20051105090946",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-thirry.zip"
+      ],
+      "bytes": 218783,
+      "sha256": "4007b8e74a3f93510af77b1e2bccb58ff00ad9208ac45b389fd0a5c9e1c5b928",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-threep.zip",
+      "source_path": "websites/scramlings.de/20051105091018/acrid/grafik/gallery/acrid-threep.zip",
+      "capture_timestamp": "20051105091018",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-threep.zip"
+      ],
+      "bytes": 56392,
+      "sha256": "b88e4af456ccf976a7a72350d6349a0494b019608a9ed932c9bb21a032b14550",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/acrid-vampires_suck.zip",
+      "source_path": "websites/scramlings.de/20051105091158/acrid/grafik/gallery/acrid-vampires_suck.zip",
+      "capture_timestamp": "20051105091158",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/acrid-vampires_suck.zip"
+      ],
+      "bytes": 137488,
+      "sha256": "c8ba19f2bd07cf3cb01e8bf69ae2479b7c5e34b7633c85ff6913a68e444f1199",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/gallery/preview/acrid-pia-p.jpg",
+      "source_path": "websites/scramlings.de/20050913150513/acrid/grafik/gallery/preview/acrid-pia-p.jpg",
+      "capture_timestamp": "20050913150513",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/preview/acrid-pia-p.jpg"
+      ],
+      "bytes": 3651,
+      "sha256": "1094cabc7e84f1b0f50190c6df87c2c8f6e0ae65428b62d7673a852b9b2d1ded",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/gallery/preview/acrid-solitude-p.jpg",
+      "source_path": "websites/scramlings.de/20050915233829/acrid/grafik/gallery/preview/acrid-solitude-p.jpg",
+      "capture_timestamp": "20050915233829",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/preview/acrid-solitude-p.jpg"
+      ],
+      "bytes": 4086,
+      "sha256": "f7b67c0787346b3b5086eb681d94ad57dd2523a6b89ec3cb01eeaa6065c45136",
+      "available_captures": 3
+    },
+    {
+      "path": "assets/grafik/gallery/preview/acrid-thirry-p.jpg",
+      "source_path": "websites/scramlings.de/20050930055305/acrid/grafik/gallery/preview/acrid-thirry-p.jpg",
+      "capture_timestamp": "20050930055305",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/preview/acrid-thirry-p.jpg"
+      ],
+      "bytes": 8350,
+      "sha256": "eddd769c8e946354e1c9e6402a38039508272e1b6354da24f69b2478f9fcc0c6",
+      "available_captures": 3
+    },
+    {
+      "path": "assets/grafik/gallery/preview/acrid-vampires_suck-p.jpg",
+      "source_path": "websites/scramlings.de/20050913031941/acrid/grafik/gallery/preview/acrid-vampires_suck-p.jpg",
+      "capture_timestamp": "20050913031941",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/gallery/preview/acrid-vampires_suck-p.jpg"
+      ],
+      "bytes": 4639,
+      "sha256": "0195cf995c108fd0727af73c920da3d1dca8377501ba7a34a5e1278b51e76f9c",
+      "available_captures": 3
+    },
+    {
+      "path": "assets/grafik/link-download.gif",
+      "source_path": "websites/scramlings.de/20050911123042/acrid/grafik/link-download.gif",
+      "capture_timestamp": "20050911123042",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/link-download.gif"
+      ],
+      "bytes": 91,
+      "sha256": "69ed6f2ffa3d90424381e11d29d30c198b9473c70d2d8aeca248063ccd31f2ae",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/link.gif",
+      "source_path": "websites/scramlings.de/20050914073507/acrid/grafik/link.gif",
+      "capture_timestamp": "20050914073507",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/link.gif"
+      ],
+      "bytes": 91,
+      "sha256": "8a2ae718ef69041eaa210fc415d3125d33d65cf56e7906c053a46a317f115a66",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/link.png",
+      "source_path": "websites/www.vid-g.com/20131209192026/grafik/link.png",
+      "capture_timestamp": "20131209192026",
+      "original_urls": [
+        "http://vid-g.com/grafik/link.png"
+      ],
+      "bytes": 182,
+      "sha256": "2d0cdd56259cd96406d71bcdead37849d94c27e259451c39458152959dd8017c",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/logo.gif",
+      "source_path": "websites/scramlings.de/20040315040808/acrid/grafik/logo.gif",
+      "capture_timestamp": "20040315040808",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/logo.gif"
+      ],
+      "bytes": 2863,
+      "sha256": "b6b3528ec6346d28d55d1a78b181600532348bf1c77573c0fcf9acf8e8a87510",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/luv/0001.jpg",
+      "source_path": "websites/scramlings.de/20050217233320/acrid/grafik/luv/0001.jpg",
+      "capture_timestamp": "20050217233320",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/luv/0001.jpg"
+      ],
+      "bytes": 6606,
+      "sha256": "7dfc0b7972043252a81c60a14cb2f5400358bdb83541da42c64bd1e32be81a7e",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/luv/0002.jpg",
+      "source_path": "websites/scramlings.de/20050217234610/acrid/grafik/luv/0002.jpg",
+      "capture_timestamp": "20050217234610",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/luv/0002.jpg"
+      ],
+      "bytes": 3213,
+      "sha256": "166b8f728a62ddff0195cb61773f53d8cc690b7311f5210ca0b919a1fbc4c4a5",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/luv/0003.jpg",
+      "source_path": "websites/scramlings.de/20050218002008/acrid/grafik/luv/0003.jpg",
+      "capture_timestamp": "20050218002008",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/luv/0003.jpg"
+      ],
+      "bytes": 2885,
+      "sha256": "78833d849cea614aa432b5cc4de4ec4a2f138e9dce6ec31b86b184af9c13c643",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/luv/0004.jpg",
+      "source_path": "websites/scramlings.de/20050218093747/acrid/grafik/luv/0004.jpg",
+      "capture_timestamp": "20050218093747",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/luv/0004.jpg"
+      ],
+      "bytes": 4941,
+      "sha256": "36287cc51bf29ad92073404653b0add3c3648f38c5fed405bfa749cae8864ee5",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/luv/0016.jpg",
+      "source_path": "websites/scramlings.de/20040315040816/acrid/grafik/luv/0016.jpg",
+      "capture_timestamp": "20040315040816",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/luv/0016.jpg"
+      ],
+      "bytes": 5250,
+      "sha256": "1085dee8aad1bb3aec1a11901121712eae4e61a2f62996e5838c8d48f42059da",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/navigation/grafik.gif",
+      "source_path": "websites/scramlings.de/20040315040809/acrid/grafik/navigation/grafik.gif",
+      "capture_timestamp": "20040315040809",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/navigation/grafik.gif"
+      ],
+      "bytes": 173,
+      "sha256": "e3bc6abe51db5d53683a143494b1d27e3b546d95e675215df3b7563590fe4630",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/navigation/home.gif",
+      "source_path": "websites/scramlings.de/20040315040809/acrid/grafik/navigation/home.gif",
+      "capture_timestamp": "20040315040809",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/navigation/home.gif"
+      ],
+      "bytes": 915,
+      "sha256": "0ebc5fd738c4bd37da66d55a5d66ec60624a2891e7cb75ef28fb87978af0ba01",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/randompic/008.jpg",
+      "source_path": "websites/scramlings.de/20040315040810/acrid/grafik/randompic/008.jpg",
+      "capture_timestamp": "20040315040810",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/randompic/008.jpg"
+      ],
+      "bytes": 5984,
+      "sha256": "af2d8199048a32acf67f66247ba169b33980dc01d8c2bd5307f6ea91e58a591c",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/sms/koaler.jpg",
+      "source_path": "websites/scramlings.de/20050911235450/acrid/grafik/sms/koaler.jpg",
+      "capture_timestamp": "20050911235450",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/sms/koaler.jpg"
+      ],
+      "bytes": 1034,
+      "sha256": "4bd35a84e3bd7a1a00941ceecd64f1f32601967cd34e97b22f1ee7eee785cef2",
+      "available_captures": 3
+    },
+    {
+      "path": "assets/grafik/sms/kwala.jpg",
+      "source_path": "websites/scramlings.de/20050922130919/acrid/grafik/sms/kwala.jpg",
+      "capture_timestamp": "20050922130919",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/sms/kwala.jpg"
+      ],
+      "bytes": 1154,
+      "sha256": "9cb4580caf642f05e026d196ea664c5d15ed53ac5896e435917cff9f4e40849f",
+      "available_captures": 3
+    },
+    {
+      "path": "assets/grafik/sms/max.jpg",
+      "source_path": "websites/scramlings.de/20050915104600/acrid/grafik/sms/max.jpg",
+      "capture_timestamp": "20050915104600",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/sms/max.jpg"
+      ],
+      "bytes": 972,
+      "sha256": "0e0e3e2bc346f27cf815db74112b18bbd920a617a125db850682a82383bc5bcf",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/sms/unknown.jpg",
+      "source_path": "websites/scramlings.de/20050913011802/acrid/grafik/sms/unknown.jpg",
+      "capture_timestamp": "20050913011802",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/sms/unknown.jpg"
+      ],
+      "bytes": 783,
+      "sha256": "b78b356ac3511f8d4cc8d1e82d3c3bb20c7506cfaf6d0f8203c81b2a2ae98ba3",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/sms/vid.jpg",
+      "source_path": "websites/scramlings.de/20040315040820/acrid/grafik/sms/vid.jpg",
+      "capture_timestamp": "20040315040820",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/sms/vid.jpg"
+      ],
+      "bytes": 1009,
+      "sha256": "27f814c3be24f8050436fdedacdd0fe794498ae69562d02b3b39f68330e043f3",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/sms-fineprint.gif",
+      "source_path": "websites/scramlings.de/20050920200852/acrid/grafik/sms-fineprint.gif",
+      "capture_timestamp": "20050920200852",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/sms-fineprint.gif"
+      ],
+      "bytes": 655,
+      "sha256": "46d076cccc9f6d655addfb517fa5b0e997a780e0c40f6de8f890fc428f9f69b5",
+      "available_captures": 3
+    },
+    {
+      "path": "assets/grafik/sph/fsr/fsr-title.jpg",
+      "source_path": "websites/scramlings.de/20050707070057/acrid/grafik/sph/fsr/fsr-title.jpg",
+      "capture_timestamp": "20050707070057",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/sph/fsr/fsr-title.jpg"
+      ],
+      "bytes": 2930,
+      "sha256": "ea21846d74ae290c92bf819445c252bc6899aed07cf6b6dac73840f7656a3dbd",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/subgroup.gif",
+      "source_path": "websites/scramlings.de/20050108073805/acrid/grafik/subgroup.gif",
+      "capture_timestamp": "20050108073805",
+      "original_urls": [
+        "http://scramlings.de:80/acrid/grafik/subgroup.gif"
+      ],
+      "bytes": 55,
+      "sha256": "cc81332e696472f3eadef92a5c0d76ead66df5fc195da760669b1cc3b431608e",
+      "available_captures": 2
+    },
+    {
+      "path": "assets/grafik/subgroup.png",
+      "source_path": "websites/www.vid-g.com/20131209191943/grafik/subgroup.png",
+      "capture_timestamp": "20131209191943",
+      "original_urls": [
+        "http://vid-g.com/grafik/subgroup.png"
+      ],
+      "bytes": 170,
+      "sha256": "9a6007485f37becca4ea452c82f1bd1697d4b163669dab5e7edae3f32c4fe489",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/vid-g.gif",
+      "source_path": "websites/scramlings.de/20040315040836/acrid/grafik/vid-g.gif",
+      "capture_timestamp": "20040315040836",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/vid-g.gif"
+      ],
+      "bytes": 1323,
+      "sha256": "5071e365be9cfe2e7f7c819a7920a5df2ac9eacb9b5228e7942a54cd551283d8",
+      "available_captures": 1
+    },
+    {
+      "path": "assets/grafik/void.gif",
+      "source_path": "websites/scramlings.de/20050707070135/acrid/grafik/void.gif",
+      "capture_timestamp": "20050707070135",
+      "original_urls": [
+        "http://scramlings.de/acrid/grafik/void.gif"
+      ],
+      "bytes": 42,
+      "sha256": "99c2917ee5b2a01459a923bdd1c676f15ee73b62b87f696e6735312d26f51e12",
+      "available_captures": 1
+    }
+  ]
+}

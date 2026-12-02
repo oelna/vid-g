@@ -1,0 +1,677 @@
+{
+  "pages": {
+    "adw.html": {
+      "source_id": "source-7f02a001740ad3cf5a00",
+      "local_path": "websites/scramlings.de/20080616060000/acrid/__q51e40585bec8/index.html",
+      "capture_timestamp": "20080616060000"
+    },
+    "blx.html": {
+      "source_id": "source-9156e4288b16d176a154",
+      "local_path": "websites/scramlings.de/20080623202800/acrid/__q8e48215dc150/index.html",
+      "capture_timestamp": "20080623202800"
+    },
+    "contax.html": {
+      "source_id": "source-a01bf0d7873cb2c7337e",
+      "local_path": "websites/scramlings.de/20091217094930/acrid/index.html",
+      "capture_timestamp": "20091217094930"
+    },
+    "fsr.html": {
+      "source_id": "source-d6be2bc7b8a4bdd8b1f1",
+      "local_path": "websites/scramlings.de/20080616060007/acrid/__q3288c73b3c97/index.html",
+      "capture_timestamp": "20080616060007"
+    },
+    "fsr1.html": {
+      "source_id": "source-94b7a444b240c505dbb8",
+      "local_path": "websites/scramlings.de/20080621122620/acrid/__qf4d3d380dd35/index.html",
+      "capture_timestamp": "20080621122620"
+    },
+    "fsr2.html": {
+      "source_id": "source-89c6829af0ea815efc89",
+      "local_path": "websites/scramlings.de/20080621122625/acrid/__qaa5574ddbf7c/index.html",
+      "capture_timestamp": "20080621122625"
+    },
+    "fsr3.html": {
+      "source_id": "source-6f5c27dd1fb3e7802a50",
+      "local_path": "websites/scramlings.de/20080621122629/acrid/__q3ef8f09c8e8d/index.html",
+      "capture_timestamp": "20080621122629"
+    },
+    "fsr4.html": {
+      "source_id": "source-ef87077abb101298fa55",
+      "local_path": "websites/scramlings.de/20080621122636/acrid/__q3195b66085ba/index.html",
+      "capture_timestamp": "20080621122636"
+    },
+    "fsr5.html": {
+      "source_id": "source-13407318d698ff076444",
+      "local_path": "websites/scramlings.de/20080616060012/acrid/__q5ba0f6b23f70/index.html",
+      "capture_timestamp": "20080616060012"
+    },
+    "gfx.html": {
+      "source_id": "source-78929d6c57a4dd05fd22",
+      "local_path": "websites/scramlings.de/20080616060017/acrid/__q9763015d5eb6/index.html",
+      "capture_timestamp": "20080616060017"
+    },
+    "gossip.html": {
+      "source_id": "source-a01bf0d7873cb2c7337e",
+      "local_path": "websites/scramlings.de/20091217094930/acrid/index.html",
+      "capture_timestamp": "20091217094930"
+    },
+    "index.html": {
+      "source_id": "source-a01bf0d7873cb2c7337e",
+      "local_path": "websites/scramlings.de/20091217094930/acrid/index.html",
+      "capture_timestamp": "20091217094930"
+    },
+    "luv.html": {
+      "source_id": "source-be33011746e7fb5fcd8a",
+      "local_path": "websites/scramlings.de/20080616060022/acrid/__q78e07308ffef/index.html",
+      "capture_timestamp": "20080616060022"
+    },
+    "sms.html": {
+      "source_id": "source-9a2181aaa4bd2a9557ad",
+      "local_path": "websites/scramlings.de/20080616060029/acrid/__qb477cad21cc1/index.html",
+      "capture_timestamp": "20080616060029"
+    },
+    "sph.html": {
+      "source_id": "source-6aaf7c150834ed9c3ef1",
+      "local_path": "websites/scramlings.de/20080616060038/acrid/__q909c915c1fc0/index.html",
+      "capture_timestamp": "20080616060038"
+    },
+    "ttd.html": {
+      "source_id": "source-1b3f233b39fbc8381c8e",
+      "local_path": "websites/scramlings.de/20080623200943/acrid/__q004b27ab5f14/index.html",
+      "capture_timestamp": "20080623200943"
+    },
+    "vsn.html": {
+      "source_id": "source-a01bf0d7873cb2c7337e",
+      "local_path": "websites/scramlings.de/20091217094930/acrid/index.html",
+      "capture_timestamp": "20091217094930"
+    }
+  },
+  "missing_resources": [
+    {
+      "kind": "download",
+      "page": "blx",
+      "resource": "download/blx/berlinx.mp3"
+    },
+    {
+      "kind": "download",
+      "page": "gossip-template",
+      "resource": "download/chau.zip"
+    },
+    {
+      "kind": "download",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-04-08-01-med.jpg"
+    },
+    {
+      "kind": "download",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-04-08-02-med.jpg"
+    },
+    {
+      "kind": "download",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-04-08-03-med.jpg"
+    },
+    {
+      "kind": "download",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-04-08-04.wmv"
+    },
+    {
+      "kind": "download",
+      "page": "sph",
+      "resource": "download/slg/slogan11.exe"
+    },
+    {
+      "kind": "image",
+      "page": "adw",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "adw",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "blx",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "blx",
+      "resource": "grafik/sph/blx/berlinx.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "blx",
+      "resource": "grafik/sph/blx/juliette.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "blx",
+      "resource": "grafik/sph/blx/rainer.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "blx",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "contax",
+      "resource": "grafik/background_20090604.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "contax",
+      "resource": "grafik/box-titles/message.gif"
+    },
+    {
+      "kind": "image",
+      "page": "contax",
+      "resource": "grafik/header2.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "contax",
+      "resource": "grafik/link_white.gif"
+    },
+    {
+      "kind": "image",
+      "page": "fsr",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "fsr",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "fsr1",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "fsr1",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "fsr2",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "fsr2",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "fsr3",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "fsr3",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "fsr4",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "fsr4",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "fsr5",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "fsr5",
+      "resource": "grafik/box-titles/beitrag.gif"
+    },
+    {
+      "kind": "image",
+      "page": "fsr5",
+      "resource": "grafik/fsr5.gif"
+    },
+    {
+      "kind": "image",
+      "page": "fsr5",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "gfx",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gfx",
+      "resource": "grafik/gallery/preview/acrid-arno-p.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gfx",
+      "resource": "grafik/gallery/preview/acrid-blueprint-p.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gfx",
+      "resource": "grafik/gallery/preview/acrid-decay-p.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gfx",
+      "resource": "grafik/gallery/preview/acrid-desperate-p.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gfx",
+      "resource": "grafik/gallery/preview/acrid-esther-p.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gfx",
+      "resource": "grafik/gallery/preview/acrid-scege1-p.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gfx",
+      "resource": "grafik/gallery/preview/acrid-scege2-p.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gfx",
+      "resource": "grafik/gallery/preview/acrid-threep-p.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gfx",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "gossip",
+      "resource": "grafik/background_20090604.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip",
+      "resource": "grafik/header2.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip",
+      "resource": "grafik/link_white.gif"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2003-01-29.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2004-03-22-01.png"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2004-03-26-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2005-02-08-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2005-03-31-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2005-08-31-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2005-11-22-01.png"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2005-12-06-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2007-10-03-01.png"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2007-10-07-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2007-10-07-02.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-01-04-01.png"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-01-13-01.png"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-01-22-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-04-03-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-04-08-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-04-08-02.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-04-08-03.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-04-08-04.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-05-06-01.png"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-05-06-02.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-05-06-03.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-09-30-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2008-10-03-01.png"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2009-03-16-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2009-06-04-01.png"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/aktuell/2009-06-24-01.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafik/luv.png"
+    },
+    {
+      "kind": "image",
+      "page": "gossip-template",
+      "resource": "grafiks/delta44.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "index",
+      "resource": "grafik/background_20090604.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "index",
+      "resource": "grafik/box-titles/erklaerung-opt.gif"
+    },
+    {
+      "kind": "image",
+      "page": "index",
+      "resource": "grafik/box-titles/message.gif"
+    },
+    {
+      "kind": "image",
+      "page": "index",
+      "resource": "grafik/box-titles/name.gif"
+    },
+    {
+      "kind": "image",
+      "page": "index",
+      "resource": "grafik/box-titles/pimp-opt.gif"
+    },
+    {
+      "kind": "image",
+      "page": "index",
+      "resource": "grafik/fsr5.gif"
+    },
+    {
+      "kind": "image",
+      "page": "index",
+      "resource": "grafik/header2.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "index",
+      "resource": "grafik/link_white.gif"
+    },
+    {
+      "kind": "image",
+      "page": "index",
+      "resource": "grafik/rss.gif"
+    },
+    {
+      "kind": "image",
+      "page": "index",
+      "resource": "grafik/sms-notice.png"
+    },
+    {
+      "kind": "image",
+      "page": "index",
+      "resource": "grafik/uniplans-usa.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "luv",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "luv",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "sms",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "sms",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/sph/blx/berlinx_small.gif"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/sph/bx2/bx2-100.png"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/sph/chf/max-christi_himmelfahrt-small.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/sph/rnz/ronz_cover_0103.png"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/sph/rnz/ronz_cover_0105.png"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/sph/rnz/ronz_logo.png"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/sph/slg/slogan11.gif"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/sph/ssd/ssd1.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/sph/ssd/ssd2.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/sph/ttd/rev-title.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "sph",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/background.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/sph/ttd/rev-1.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/sph/ttd/rev-2.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/sph/ttd/rev-3.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/sph/ttd/rev-4.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/sph/ttd/rev-5.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/sph/ttd/rev-6.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/sph/ttd/rev-7.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/sph/ttd/rev-8.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/sph/ttd/rev-9.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/sph/ttd/rev-settings.png"
+    },
+    {
+      "kind": "image",
+      "page": "ttd",
+      "resource": "grafik/umleitung.png"
+    },
+    {
+      "kind": "image",
+      "page": "vsn",
+      "resource": "grafik/background_20090604.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "vsn",
+      "resource": "grafik/header2.jpg"
+    },
+    {
+      "kind": "image",
+      "page": "vsn",
+      "resource": "grafik/link_white.gif"
+    }
+  ],
+  "notes": [
+    "Original 2009 home and 2008 section layouts retained, including tables and CSS.",
+    "Heading images replaced by Microgramma text; unavailable images have marked placeholders.",
+    "Forms disabled; legacy scripts and external decorative assets omitted.",
+    "Pagination and historical-content aggregation are additions."
+  ]
+}

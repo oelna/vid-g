@@ -1,6 +1,6 @@
 const DATA = new URL('../../data/', import.meta.url);
 const ROOT = new URL('../../', import.meta.url);
-const routes = new Set(['index', 'gossip', 'adw', 'luv', 'sms', 'contax', 'fsr', 'fsr1', 'fsr2', 'fsr3', 'fsr4', 'fsr5', 'gfx', 'sph', 'blx', 'ttd']);
+const routes = new Set(['index', 'gossip', 'adw', 'luv', 'sms', 'contax', 'fsr', 'fsr1', 'fsr2', 'fsr3', 'fsr4', 'fsr5', 'gfx', 'sph', 'blx', 'ttd', 'vsn']);
 const aliases = { hme: 'index', rmn: 'fsr', contact: 'contax' };
 const cache = new Map();
 let assets = new Set();
@@ -76,29 +76,6 @@ function images(parent, list = [], kind) {
 	if (missing) parent.append(node('p', 'missing-note', 'Bild nicht erhalten.'));
 }
 
-// Render slices of the unchanged string, so repeated labels keep their own URLs.
-// JSON offsets use UTF-16 code units, the same units as String.slice().
-function paragraphs(parent, text, links = []) {
-	const spans = links.filter(link => Number.isInteger(link.start) && link.start >= 0 && link.length > 0 && link.start + link.length <= text.length).sort((a, b) => a.start - b.start);
-	let lineStart = 0;
-	for (const line of text.split('\n')) {
-		const lineEnd = lineStart + line.length;
-		const p = node('p');
-		let cursor = lineStart;
-		for (const link of spans) {
-			const start = Math.max(lineStart, link.start);
-			const end = Math.min(lineEnd, link.start + link.length);
-			if (start >= end || start < cursor) continue;
-			p.append(document.createTextNode(text.slice(cursor, start)));
-			p.append(anchor(text.slice(start, end), link.url || link.href));
-			cursor = end;
-		}
-		p.append(document.createTextNode(text.slice(cursor, lineEnd)));
-		if (line.trim()) parent.append(p);
-		lineStart = lineEnd + 1;
-	}
-}
-
 function dateLabel(value) {
 	if (!value) return '';
 	// Retain the historical displayed clock time, without timezone conversion.
@@ -106,112 +83,186 @@ function dateLabel(value) {
 	return match ? `${match[3]}.${match[2]}.${match[1]}${match[4] ? ` · ${match[4]}` : ''}` : value;
 }
 
-function time(value) {
-	const element = node('time', 'entry-date', dateLabel(value));
-	element.dateTime = value;
+function styled(tag, style, text) {
+	const element = node(tag, '', text);
+	element.style.cssText = style;
 	return element;
 }
 
-function gossipEntry(entry) {
-	const article = node('article', 'gossip-entry');
-	article.id = entry.id;
-	const header = node('header', 'entry-header');
-	if (entry.published) header.append(time(entry.published.value));
-	if (entry.title) header.append(node('h3', 'entry-title', entry.title));
-	article.append(header);
-	images(article, entry.images, 'gossip');
-	const body = node('div', 'entry-text');
-	paragraphs(body, entry.text, entry.links);
-	article.append(body);
-	const extras = (entry.links || []).filter(link => link.start === null);
-	if (extras.length) {
-		const list = node('ul', 'attachment-links');
-		for (const link of extras) {
-			const li = node('li');
-			let label = 'Verknüpfter Inhalt';
-			try { label = decodeURIComponent(new URL(link.url).pathname.split('/').pop()) || label; } catch { /* use fallback */ }
-			li.append(anchor(label, link.url || link.href));
-			list.append(li);
-		}
-		article.append(list);
+function table(cellpadding = 0, cellspacing = 0) {
+	const element = node('table');
+	element.setAttribute('border', '0');
+	element.setAttribute('cellpadding', cellpadding);
+	element.setAttribute('cellspacing', cellspacing);
+	return element;
+}
+
+function breaks(parent, count = 1) {
+	for (let i = 0; i < count; i++) parent.append(node('br'));
+}
+
+function linkedText(parent, text, links = [], compactLinks = false) {
+	let cursor = 0;
+	for (const link of [...links].filter(link => Number.isInteger(link.start) && link.start >= 0 && link.length > 0 && link.start + link.length <= text.length).sort((a, b) => a.start - b.start)) {
+		if (link.start < cursor) continue;
+		parent.append(document.createTextNode(text.slice(cursor, link.start)));
+		const a = anchor(compactLinks ? 'LINK' : text.slice(link.start, link.start + link.length), link.url || link.href, 'text-link');
+		a.title = link.url || link.href;
+		parent.append(a);
+		cursor = link.start + link.length;
 	}
-	if (entry.author && !entry.text.trimEnd().endsWith(entry.author)) article.append(node('footer', 'byline', entry.author));
-	return article;
+	parent.append(document.createTextNode(text.slice(cursor)));
 }
 
-function adwEntry(entry) {
-	const article = node('article', 'adw-entry');
-	article.id = entry.id;
-	article.append(node('p', 'entry-date', entry.week ? `KW ${String(entry.week).padStart(2, '0')} / ${entry.year}` : `${entry.year} · Woche unbekannt`));
-	article.append(node('h3', 'adw-phrase', entry.text));
-	if (entry.explanation) paragraphs(article, entry.explanation);
-	const details = node('dl', 'adw-details');
-	details.append(node('dt', '', 'Eingesandt von'), node('dd', '', entry.submitted_by || 'Nicht überliefert'));
-	article.append(details);
-	if (entry.award_years.length) article.append(node('p', 'award', `Ausdruck des Jahres ${entry.award_years.join(', ')}`));
-	return article;
+function signature(entry) {
+	const text = JSON.stringify(entry);
+	let hash = 2166136261;
+	for (let i = 0; i < text.length; i++) hash = Math.imul(hash ^ text.charCodeAt(i), 16777619);
+	return String(hash >>> 0);
 }
 
-function luvEntry(entry) {
-	const article = node('article', 'luv-entry');
-	article.id = entry.id;
-	const media = node('div', 'luv-media');
-	images(media, entry.images, 'luv');
-	article.append(media);
-	const body = node('div', 'entry-text');
-	body.append(node('h3', 'entry-title', entry.title));
+function gossipEntry(entry) {
+	const result = node('div');
+	result.id = entry.id;
+	const date = styled('p', 'font-size:7pt;font-weight:bold;margin-bottom:0px;');
+	const stamp = node('time', '', entry.published.raw);
+	stamp.dateTime = entry.published.value;
+	date.append(stamp); result.append(date);
+	if (entry.title) result.append(styled('p', 'font-size:14pt;margin-top:0px;margin-bottom:5px;', entry.title));
+	const template = document.querySelector(`template[data-gossip="${entry.id}"]`);
+	if (template && template.dataset.signature === signature(entry)) {
+		result.append(template.content.cloneNode(true));
+	} else {
+		const body = styled('div', 'margin-top:0px;margin-bottom:15px;');
+		images(body, entry.images, 'gossip');
+		linkedText(body, entry.text, entry.links);
+		body.style.whiteSpace = 'pre-line';
+		result.append(body);
+		if (entry.author && !entry.text.trimEnd().endsWith(entry.author)) result.append(document.createTextNode(entry.author));
+	}
+	breaks(result, 3);
+	return result;
+}
+
+function label(text) {
+	const span = node('span');
+	const arrow = node('img'); arrow.src = local('assets/grafik/box-arrow_down.gif'); arrow.alt = '';
+	span.append(arrow);
+	const path = `assets/grafik/box-titles/${text}.gif`;
+	if (assets.has(path)) {
+		const img = node('img'); img.src = local(path); img.alt = text; span.append(img);
+	} else span.append(node('span', 'missing-label', text));
+	return span;
+}
+
+function adwEntry(entry, home) {
+	if (!home) {
+		const fragment = document.createDocumentFragment();
+		const row = node('tr'); row.id = entry.id; row.bgColor = '#FDF7F7';
+		for (const [i, value] of [entry.text, entry.submitted_by || '', entry.week || '', entry.year].entries()) {
+			const td = styled('td', 'color:#B21C1C;border-top:7px solid #FFFFFF;'); td.vAlign = 'top';
+			if (i === 0) td.append(node('b', '', value)); else td.textContent = value;
+			if (i > 1) td.align = 'right';
+			row.append(td);
+		}
+		fragment.append(row);
+		if (entry.explanation || entry.award_years.length) {
+			const explanation = node('tr'); explanation.bgColor = '#FDF7F7';
+			const td = styled('td', 'color:#B21C1C;font-size:7pt;padding-left:20px;padding-right:20px;', [entry.explanation, entry.award_years.length ? `Ausdruck des Jahres ${entry.award_years.join(', ')}` : null].filter(Boolean).join(' · '));
+			td.colSpan = 4; explanation.append(td); fragment.append(explanation);
+		}
+		return fragment;
+	}
+	const outer = table(10); outer.width = '90%'; outer.id = entry.id;
+	const cell = outer.insertRow().insertCell();
+	const inner = table(1); inner.width = '100%'; cell.append(inner);
+	let td = inner.insertRow().insertCell(); td.colSpan = 2; td.append(label('ausdruck'));
+	td = inner.insertRow().insertCell(); td.colSpan = 2; td.bgColor = '#F9EFF1'; td.align = 'center'; td.style.cssText = 'color:#AB1C2B;padding:7px;'; td.append(node('b', '', `"${entry.text}"`));
+	if (entry.explanation) {
+		td = inner.insertRow().insertCell(); td.colSpan = 2; td.style.paddingTop = '2px'; td.append(label('erklaerung'));
+		td = inner.insertRow().insertCell(); td.colSpan = 2; td.bgColor = '#F9EFF1'; td.style.cssText = 'color:#AB1C2B;font-size:7pt;padding-bottom:3px;'; td.textContent = entry.explanation;
+	}
+	const labels = inner.insertRow(); labels.insertCell().append(label('einsender')); labels.insertCell().append(label('woche'));
+	const values = inner.insertRow();
+	td = values.insertCell(); td.bgColor = '#F9EFF1'; td.style.cssText = 'color:#AB1C2B;text-transform:uppercase;font-weight:bold;font-size:7pt;padding-right:5px;'; td.textContent = entry.submitted_by || '';
+	td = values.insertCell(); td.bgColor = '#F9EFF1'; td.style.cssText = 'color:#AB1C2B;font-size:7pt;'; td.textContent = `${entry.week || '?'}/${entry.year}`;
+	return outer;
+}
+
+function luvEntry(entry, home) {
+	const result = node('div'); result.id = entry.id;
+	const media = node(home ? 'center' : 'td');
+	for (const item of entry.images) {
+		const path = imagePath(item.src, 'luv');
+		let img;
+		if (path) {
+			img = node('img'); img.src = local(path); img.alt = item.alt || ''; img.width = 100; img.height = 100;
+		} else {
+			img = styled('span', 'width:100px;height:100px;', 'Bild nicht erhalten'); img.className = 'missing-image'; img.title = item.src;
+		}
+		if (!home) img.style.marginRight = '20px';
+		media.append(img);
+	}
+	const body = node(home ? 'div' : 'td');
+	body.append(node('b', '', entry.title + '.'), document.createTextNode(' '));
 	const prefix = `${entry.title}.`;
-	paragraphs(body, entry.text.startsWith(prefix) ? entry.text.slice(prefix.length).trimStart() : entry.text);
-	article.append(body);
-	return article;
+	body.append(document.createTextNode(entry.text.startsWith(prefix) ? entry.text.slice(prefix.length).trimStart() : entry.text));
+	if (home) { result.append(media); breaks(result); result.append(body); }
+	else {
+		const layout = table(); const tr = layout.insertRow(); tr.append(media, body); result.append(layout); breaks(result, 2);
+	}
+	return result;
 }
 
-function smsEntry(entry) {
-	const article = node('article', 'sms-entry');
-	article.id = entry.id;
+function smsEntry(entry, home, index) {
+	const row = node('tr'); row.id = entry.id;
+	const background = index % 2 ? '#FFFFFF' : home ? '#F9EFF1' : '#FDF7F7';
+	const picture = node('td'); picture.bgColor = background; picture.vAlign = 'top';
 	const person = people.get(entry.person_id);
 	const avatarPath = person && imagePath(person.avatar_url, 'sms');
 	if (avatarPath) {
-		const img = node('img', 'avatar');
-		img.src = local(avatarPath); img.alt = ''; img.width = 36; img.height = 36; img.loading = 'lazy';
-		article.append(img);
+		const img = styled('img', 'margin-top:8px;margin-bottom:8px;'); img.src = local(avatarPath); img.alt = ''; picture.append(img);
 	} else {
-		const avatar = node('span', 'avatar avatar-fallback', (person?.name || entry.author || '?').slice(0, 1).toUpperCase());
-		avatar.setAttribute('aria-hidden', 'true');
-		article.append(avatar);
+		const unknown = styled('img', 'margin-top:8px;margin-bottom:8px;'); unknown.src = local('assets/grafik/sms/unknown.jpg'); unknown.alt = ''; unknown.title = 'Kein erhaltenes Profilbild'; picture.append(unknown);
 	}
-	const body = node('div', 'sms-body');
-	const header = node('header', 'sms-meta');
-	const author = node('strong', 'sms-author', entry.author);
+	const body = styled('td', `padding:9px;padding-top:4px;color:${index % 2 ? '#000000' : home ? '#AB1C2B' : '#B21C1C'};`);
+	body.bgColor = background; body.vAlign = 'middle';
+	const p = styled('p', 'margin:0px;text-indent:5px;');
+	const author = node('span', 'smallfont', `${entry.author} >`);
 	if (person) author.title = `Auch bekannt als: ${person.aliases.join(', ')}`;
-	header.append(author, time(entry.published));
-	body.append(header);
+	p.append(author, document.createTextNode(' '));
 	const links = [...entry.text.matchAll(/https?:\/\/[^\s<>]+/g)].map(match => {
 		const url = match[0].replace(/[.,;!?)\]]+$/, '');
 		return { start: match.index, length: url.length, url };
 	});
-	paragraphs(body, entry.text, links);
-	article.append(body);
-	return article;
+	linkedText(p, entry.text, links, true);
+	const date = entry.published.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}:\d{2})/);
+	const months = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+	const stamp = styled('time', 'font-size:7pt;', date ? ` [${months[Number(date[2])-1]}${date[3]} ${date[4]}]` : entry.published);
+	stamp.dateTime = entry.published; stamp.title = dateLabel(entry.published);
+	p.append(stamp); body.append(p); row.append(picture, body);
+	return row;
 }
 
-function storyEntry(entry) {
-	const article = node('article', 'story-entry');
-	article.id = entry.id;
-	article.append(node('h3', 'story-author', `${String(entry.sequence).padStart(2, '0')} / ${entry.author || 'Unbekannt'}`));
-	paragraphs(article, entry.text);
-	return article;
-}
-
-function runEntry(entry) {
-	const descriptions = { 1: 'Groteske Anekdote aus dem Leben einer Volksmusik-Moderatorin.', 2: 'Eine Ent-weih-nachtsgeschichte mit Messern und Leichen.', 3: 'Ein mittelloser Autor des dritten Jahrtausends schreibt eine Rittergeschichte.', 4: 'Wo Pulp Fiction noch mit Blut geizte …', 5: 'Der fünfte Durchgang. Eine Geschichte mit offenem Ausgang.' };
-	const article = node('article', 'run-entry');
-	const title = node('h2', 'entry-title');
-	const a = node('a', '', `FSR #${entry.run}`); a.href = local(`fsr${entry.run}.html`); title.append(a);
-	article.append(title, node('p', '', descriptions[entry.run]), node('p', 'entry-date', `${entry.entry_ids.length} Beiträge`));
-	const dated = entry.metadata_observations.find(item => item.start_date && item.end_date);
-	if (dated) article.append(node('p', 'muted', `${dateLabel(dated.start_date)} – ${dateLabel(dated.end_date)}`));
-	return article;
+function storyEntry(entry, home, index) {
+	const template = document.querySelector(`template[data-story="${entry.id}"]`);
+	if (template && template.dataset.signature === signature(entry)) {
+		const fragment = template.content.cloneNode(true);
+		if (fragment.firstElementChild) fragment.firstElementChild.id = entry.id;
+		return fragment;
+	}
+	const result = entry.run >= 4 ? node('tr') : node('div'); result.id = entry.id;
+	let body = result;
+	if (entry.run >= 4) {
+		body = styled('td', entry.run === 5 ? `padding:20px;color:${index % 2 ? '#000000' : '#B21C1C'};` : 'padding:0px;');
+		if (entry.run === 5) body.bgColor = index % 2 ? '#FFFFFF' : '#FDF7F7';
+		result.append(body);
+	}
+	const p = styled('p', entry.run >= 4 ? 'margin:0px;white-space:pre-line;' : 'margin-top:7px;margin-bottom:0px;white-space:pre-line;', entry.text);
+	body.append(p);
+	if (entry.run === 1) p.append(document.createTextNode(' '), node('i', '', `(${entry.author || '?'})`));
+	else body.append(styled('p', 'text-align:right;margin-top:3px;margin-bottom:0px;font-size:7pt;font-weight:bold;', entry.author || '?'));
+	return result;
 }
 
 const definitions = {
@@ -221,7 +272,6 @@ const definitions = {
 	sms: { file: 'sms', render: smsEntry, sort: (a, b) => b.published.localeCompare(a.published) },
 	fsr: { file: 'fsr', render: storyEntry, sort: (a, b) => a.sequence - b.sequence },
 	proposals: { file: 'fsr_proposals', render: storyEntry, sort: (a, b) => a.sequence - b.sequence },
-	runs: { file: 'fsr_runs', render: runEntry, sort: (a, b) => b.run - a.run },
 };
 
 async function setupFeed(container) {
@@ -234,7 +284,10 @@ async function setupFeed(container) {
 		const size = Number(container.dataset.size) || 10;
 		const pages = Math.max(1, Math.ceil(entries.length / size));
 		const param = `${kind}_page`;
-		const list = node('ol', `entry-list ${kind}-list`);
+		const home = document.body.dataset.page === 'index';
+		const tabular = kind === 'sms' || (kind === 'adw' && !home) || (['fsr', 'proposals'].includes(kind) && Number(container.dataset.run) >= 4);
+		const list = tabular ? table(kind === 'sms' ? 2 : 1) : node('div');
+		if (['fsr', 'proposals'].includes(kind) && tabular) { list.removeAttribute('cellpadding'); list.removeAttribute('cellspacing'); }
 		const pager = node('nav', 'pagination'); pager.setAttribute('aria-label', `${kind.toUpperCase()} Seiten`);
 		const prev = node('button', '', '← prev'); prev.type = 'button'; prev.setAttribute('aria-label', 'Vorherige Seite');
 		const next = node('button', '', 'next →'); next.type = 'button'; next.setAttribute('aria-label', 'Nächste Seite');
@@ -247,11 +300,20 @@ async function setupFeed(container) {
 			const requested = Number(new URL(location.href).searchParams.get(param));
 			current = Number.isSafeInteger(requested) ? Math.min(pages, Math.max(1, requested)) : 1;
 			list.replaceChildren();
-			list.start = (current - 1) * size + 1;
-			for (const entry of entries.slice((current - 1) * size, current * size)) {
-				const li = node('li'); li.append(definition.render(entry)); list.append(li);
+			let year;
+			const parent = tabular ? list.createTBody() : list;
+			for (const [index, entry] of entries.slice((current - 1) * size, current * size).entries()) {
+				if (kind === 'adw' && !home && year !== entry.year) {
+					year = entry.year;
+					const title = parent.insertRow().insertCell(); title.colSpan = 4;
+					title.append(styled('p', 'text-align:center;margin:7px;font-weight:bold;', `${year}...`));
+					const labels = parent.insertRow();
+					const first = labels.insertCell(); first.append(label('ausdruck')); breaks(first); first.append(label('erklaerung'));
+					labels.insertCell().append(label('einsender')); labels.insertCell(); labels.insertCell();
+				}
+				parent.append(definition.render(entry, home, index));
 			}
-			if (!entries.length) list.append(node('li', 'notice', 'Keine Beiträge vorhanden.'));
+			if (!entries.length) list.append(node('p', '', 'Keine Beiträge vorhanden.'));
 			status.textContent = `${current} / ${pages}`;
 			status.title = `${entries.length} Einträge insgesamt`;
 			prev.disabled = current === 1; next.disabled = current === pages;
@@ -263,8 +325,7 @@ async function setupFeed(container) {
 			if (page === 1) url.searchParams.delete(param); else url.searchParams.set(param, page);
 			history.pushState({}, '', url);
 			render();
-			const heading = container.closest('section')?.querySelector('h1, h2') || container.closest('details')?.querySelector('summary');
-			if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); heading.scrollIntoView({ block: 'start' }); }
+			container.scrollIntoView({ block: 'start' });
 		}
 		prev.addEventListener('click', () => move(-1)); next.addEventListener('click', () => move(1));
 		controllers.push(render); render();

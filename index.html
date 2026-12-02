@@ -3,44 +3,715 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="vid’s personal page – Gossip, Ausdruck der Woche, I LUV und die Fortsetzungsromane im Archiv.">
-	<title>Home · vid-g.com</title>
+	<title>INDEX · vid-g.com</title>
+	<!-- Original stylesheet: websites/scramlings.de/20091217094930/acrid/index.html -->
+	<style>
+body
+			{
+				background-color:#FFFFFF;
+				background-image:none;
+
+				font-family:verdana,sans-serif;
+				font-size:8pt;
+
+				margin:0px;
+
+				/* scrollbar design by subblue design, subblue.com */
+				scrollbar-face-color: #DEE3E7;
+				scrollbar-arrow-color: #006699;
+				scrollbar-track-color: #EFEFEF;
+
+				scrollbar-highlight-color: #FFFFFF; /* innere */
+				scrollbar-shadow-color: #DEE3E7;
+
+				scrollbar-3dlight-color: #D1D7DC; /* aeussere */
+				scrollbar-darkshadow-color: #98AAB1;
+			}
+
+		td
+			{
+				font-family:verdana,sans-serif;
+				font-size:8pt;
+				color:#000000;
+			}
+
+		a
+			{
+				color:#AB1C2B;
+
+				text-decoration:none;
+				font-weight:bold;
+				font-size:7pt;
+
+				text-transform:uppercase;
+			}
+
+		/* values for the "main content box" */
+
+		table.maincontentbox
+			{
+				background-color:#FFFFFF;
+			}
+
+		/* values for the "big box" */
+
+		tr.bigbox-header
+			{
+				background-color:#AB1C2B;
+			}
+
+		tr.bigbox-status
+			{
+				background-color:#F9EFF1;
+			}
+
+		tr.bigbox-footer
+			{
+				background-color:#AB1C2B;
+			}
+
+		/* values for the "small boxes" */
+
+		div.smallbox
+			{
+				text-align:left;
+			}
+
+		/* values for forms */
+
+		input,textarea,select
+			{
+				font-family:verdana,sans-serif;
+				font-size:8pt;
+				color:#000000;
+				background-color:#F9EFF1;
+				border:0px solid #FFFFFF;
+				border-bottom:1px solid #AB1C2B;
+			}
+
+		/* values for specials */
+
+		p.linklist
+			{
+				margin-top:0px;
+				margin-bottom:10px;
+				margin-left:10px;
+			}
+
+		div.titlegfxborder
+			{
+				margin-top:3px;
+				margin-bottom:4px;
+				margin-left:20px;
+				margin-right:20px;
+			}
+
+		td.titlebox
+			{
+				background-color:#AB1C2B;
+				text-align:center;
+			}
+
+		span.picturetitle
+			{
+				margin-bottom:0px;
+				font-weight:bold;
+			}
+
+		span.smallfont
+			{
+				font-size:7pt;
+				font-weight:bold;
+				text-transform:uppercase;
+			}
+	</style>
 	<link rel="stylesheet" href="assets/site/style.css">
-	<link rel="preload" href="assets/fonts/MicrogrammaEFOP-BoldExt.woff2" as="font" type="font/woff2" crossorigin>
 	<script type="module" src="assets/site/app.js"></script>
 </head>
 <body data-page="index">
-	<a class="skip-link" href="#content">Zum Inhalt</a>
-	<div class="site-shell">
-		<header class="site-header">
-			<p class="site-kicker">vid’s personal page <span>· Estd. 1982</span></p>
-			<a class="wordmark" href="index.html" aria-label="vid-g.com – Startseite">vid-g.com<span aria-hidden="true">_</span></a>
-			<nav class="main-nav" aria-label="Hauptnavigation"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="fsr.html">Roman</a></li><li><a href="gfx.html">Grafik</a></li><li><a href="sph.html">Stuph</a></li></ul></nav>
-			<nav class="archive-nav" aria-label="Archive"><ul><li><a href="gossip.html">Gossip</a></li><li><a href="adw.html">ADW</a></li><li><a href="luv.html">I LUV</a></li><li><a href="sms.html">SMS</a></li><li><a href="contax.html">Kontakt</a></li></ul></nav>
-			<div class="site-status"><span>Persönliches. Gemeinschaftliches. Gesammeltes.</span><span>Das Archiv</span></div>
-		</header>
-		<main id="content" class="home-layout" tabindex="-1">
-<div class="main-column"><section class="welcome" aria-labelledby="welcome-title"><img src="assets/grafik/der-vid.jpg" width="53" height="100" alt="vid"><div><h1 id="welcome-title">Welcome.</h1><p lang="en">Welcome to my personal website. Misc stuff here, in both German and English (mostly German, though). Take a look around.</p></div></section><section class="panel" aria-labelledby="gossip-title"><header class="section-heading"><h2 id="gossip-title">Gossip</h2></header><div class="feed" data-feed="gossip" data-size="4" aria-busy="true">
-	<p class="load-status" role="status">Beiträge werden geladen …</p>
-</div><p class="archive-link"><a href="gossip.html">Zum Gossip-Archiv</a></p></section></div><aside class="side-column" aria-label="Community und kleine Dinge"><section class="panel" aria-labelledby="adw-title"><header class="section-heading"><h2 id="adw-title">ADW</h2></header><p>Ausdruck der Woche. Einfach beiläufig im Gespräch fallen lassen, und schon bist du Teil einer hippen Avantgarde!</p><div class="feed" data-feed="adw" data-size="1" aria-busy="true">
-	<p class="load-status" role="status">Beiträge werden geladen …</p>
-</div><p class="archive-link"><a href="adw.html">ADW-Archiv</a></p><form class="archive-form" aria-describedby="adw-form-note">
-	<p class="form-note" id="adw-form-note">Archivansicht · Das Formular ist derzeit deaktiviert.</p>
-	<fieldset disabled><legend>Ausdruck vorschlagen</legend><label for="adw-phrase">Ausdruck<input id="adw-phrase" name="phrase" type="text" disabled></label><label for="adw-explanation">Erklärung (optional)<input id="adw-explanation" name="explanation" type="text" disabled></label><label for="adw-name">Einsender (optional)<input id="adw-name" name="name" type="text" disabled></label><button type="button" disabled>Senden</button></fieldset>
-</form></section><section class="panel" aria-labelledby="i-luv-title"><header class="section-heading"><h2 id="i-luv-title">I LUV</h2></header><div class="feed" data-feed="luv" data-size="1" aria-busy="true">
-	<p class="load-status" role="status">Beiträge werden geladen …</p>
-</div><p class="archive-link"><a href="luv.html">I LUV Archiv</a></p></section><section class="panel" aria-labelledby="fsr-title"><header class="section-heading"><h2 id="fsr-title">FSR</h2></header><p>Eine Geschichte. Viele Stimmen. Fünf Fortsetzungsromane, gemeinsam geschrieben.</p><nav class="run-nav" aria-label="Fortsetzungsromane"><ul><li><a href="fsr1.html">FSR #1</a></li><li><a href="fsr2.html">FSR #2</a></li><li><a href="fsr3.html">FSR #3</a></li><li><a href="fsr4.html">FSR #4</a></li><li><a href="fsr5.html">FSR #5</a></li></ul></nav><p><a href="fsr.html">Zur Roman-Seite</a></p></section><section class="panel" aria-labelledby="sms-title"><header class="section-heading"><h2 id="sms-title">SMS</h2></header><p class="section-intro">Nachrichten an alle, die hier vorbeischauen.</p><div class="feed" data-feed="sms" data-size="5" aria-busy="true">
-	<p class="load-status" role="status">Beiträge werden geladen …</p>
-</div><p class="archive-link"><a href="sms.html">SMS-Archiv</a></p><form class="archive-form" aria-describedby="sms-form-note">
-	<p class="form-note" id="sms-form-note">Archivansicht · Das Formular ist derzeit deaktiviert.</p>
-	<fieldset disabled><legend>SMS schreiben</legend><label for="sms-message">Nachricht<textarea id="sms-message" name="message" rows="3" disabled></textarea></label><label for="sms-name">Name<input id="sms-name" name="name" type="text" disabled></label><label for="sms-pimp">Pimp-Code (optional)<input id="sms-pimp" name="pimp" type="password" disabled></label><button type="button" disabled>Senden</button></fieldset>
-</form></section><section class="panel" aria-labelledby="contax-title"><header class="section-heading"><h2 id="contax-title">Contax</h2></header><form class="archive-form" aria-describedby="contax-form-note">
-	<p class="form-note" id="contax-form-note">Archivansicht · Das Formular ist derzeit deaktiviert.</p>
-	<fieldset disabled><legend>Nachricht an vid</legend><label for="contax-message">Nachricht<textarea id="contax-message" name="message" rows="3" disabled></textarea></label><label for="contax-name">Name (optional)<input id="contax-name" name="name" type="text" disabled></label><label for="contax-email">E-Mail (optional)<input id="contax-email" name="email" type="email" disabled></label><button type="button" disabled>Senden</button></fieldset>
-</form></section></aside>
-		</main>
-		<noscript><p class="notice">Bitte aktiviere JavaScript, um die archivierten Beiträge zu lesen. Die Navigation und Downloads funktionieren auch ohne JavaScript.</p></noscript>
-		<footer class="site-footer"><span>Estd. 1982 · David Grünbeck</span><a href="index.html">Home</a><a href="contax.html">Kontakt</a><a href="#content">Nach oben ↑</a></footer>
-	</div>
+
+
+
+
+	<center>
+
+	<br>
+
+	<table width="650" cellpadding="0" cellspacing="0" class="maincontentbox">
+	<tr>
+		<td valign="middle" align="center">
+
+			<br><br>
+
+			<table width="550" cellpadding="0" cellspacing="0" border="0" class="bigbox">
+			<tr>
+				<td valign="middle" align="center">
+					<span class="missing-image" role="img" aria-label="Bild nicht erhalten: header2" title="Bild nicht erhalten: grafik/header2.jpg" style="">header2</span><br><br>
+					<img src="assets/grafik/link.gif" alt=""><a href="index.html">HOME</a>&nbsp;&nbsp;
+					<img src="assets/grafik/link.gif" alt=""><a href="fsr.html">ROMAN</a>&nbsp;&nbsp;
+					<img src="assets/grafik/link.gif" alt=""><a href="gfx.html">GRAFIK</a>&nbsp;&nbsp;
+					<img src="assets/grafik/link.gif" alt=""><a href="sph.html">STUPH</a><br><br><br>
+				</td>
+			</tr>
+			<tr class="bigbox_main">
+				<td colspan="2" valign="top" align="center" style="text-align:center;">
+					<br><br><br>
+
+					<center> <!-- for netscape -->
+					<table width="85%" border="0" cellpadding="0" cellspacing="0">
+					<tr>
+						<td align="center">
+							<!-- content includes -->
+							<table width="100%" border="0" cellpadding="0" cellspacing="0">
+<tr>
+	<td width="50%" valign="top" align="center" style="padding-right:20px;"> <!-- left column -->
+
+		<!-- ## welcome ## -->
+
+		<div class="smallbox">
+
+			<table border="0">
+			<tr>
+				<td style="padding-right:15px;" valign="middle">
+					<img src="assets/grafik/der-vid.jpg" alt="">
+				</td>
+				<td valign="middle">
+					Welcome to my personal website. Misc stuff here, in both German and English (mostly German, though). Take a look around.<br><br>
+				</td>
+			</tr>
+			</table>
+
+		</div>
+
+		<br><br><br>
+
+
+		<!-- ## gossip -->
+
+		<table><tr><td class="titlebox"><div class="titlegfxborder"><h2>GOSSIP</h2></div></td></tr></table><br>
+
+		<div class="smallbox"><div data-feed="gossip" data-size="7" aria-busy="true"><p role="status">Beiträge werden geladen …</p><noscript>Bitte JavaScript aktivieren, um das Archiv zu lesen.</noscript></div><br><img src="assets/grafik/link.gif" alt=""><a href="gossip.html">Gossip Archiv</a></div>
+
+		<br><br>
+
+	</td>
+	<td width="50%" valign="top" align="center" style="padding-left:20px;"> <!-- right column -->
+
+		<!-- ## adw ## -->
+
+		<table><tr><td class="titlebox"><div class="titlegfxborder"><h2>ADW</h2></div></td></tr></table><br>
+
+		<div class="smallbox">
+
+			Ausdruck der Woche (ADW). Einfach beil&auml;ufig im Gespr&auml;ch fallen lassen, und schon bist du Teil einer hippen Avantgarde!<br><br>
+
+
+			<img src="assets/grafik/subgroup.gif" alt=""><span class="smallfont">AKTUELLER ADW</span><br>
+
+			<!-- <br> -->
+			<div data-feed="adw" data-size="1" aria-busy="true"><p role="status">Beiträge werden geladen …</p><noscript>Bitte JavaScript aktivieren, um das Archiv zu lesen.</noscript></div>
+
+			<br>
+
+			<img src="assets/grafik/subgroup.gif" alt=""><span class="smallfont">ADW VORSCHLAGEN</span><br>
+
+			<!-- <br> -->
+			<table cellpadding="10" border="0" width="90%" style="border:0px dotted #BBBBBB;">
+			<tr><td>
+
+				<form style="margin:0px;" aria-label="Historisches Formular – derzeit deaktiviert">
+					<input type="hidden" name="from_adw" value="1" disabled aria-label="from_adw">
+					<table border="0" cellpadding="1" cellspacing="0">
+					<tr>
+						<td valign="middle" align="left" colspan="2">
+							<img src="assets/grafik/box-arrow_down.gif" alt=""><img src="assets/grafik/box-titles/ausdruck.gif" alt="ausdruck"><br>
+							<input type="text" size="25" name="adw_adw" maxlength="120" disabled aria-label="adw_adw">
+						</td>
+					</tr>
+					<tr>
+						<td valign="middle" align="left" colspan="2">
+							<img src="assets/grafik/box-arrow_down.gif" alt=""><span class="missing-label" title="Originalgrafik nicht erhalten">erklaerung (optional)</span><br>
+							<input type="text" size="25" name="adw_comment" maxlength="255" disabled aria-label="adw_comment">
+						</td>
+					</tr>
+					<tr>
+						<td valign="middle" align="left">
+							<img src="assets/grafik/box-arrow_down.gif" alt=""><img src="assets/grafik/box-titles/einsender-opt.gif" alt="einsender (optional)"><br>
+							<input type="text" size="17" name="adw_sender" maxlength="30" disabled aria-label="adw_sender">
+						</td>
+						<td valign="bottom" align="right">
+							<input type="submit" value=" OK " style="font-size:7pt; font-weight:bold; padding:1px; color:#47433B; background-color:#E6E4E0; border-left:1px solid #F3F2EF; border-top:1px solid #F3F2EF; border-bottom:1px solid #AEA89C; border-right:1px solid #AEA89C;" disabled aria-label="Formularfeld">						</td>
+					</tr>
+					</table>
+				</form>
+
+			</td></tr></table>
+
+			<br>
+
+			<img src="assets/grafik/subgroup.gif" alt=""><span class="smallfont">VERGANGENE ADW</span><br>
+			R&uuml;ckblick im <img src="assets/grafik/link.gif" alt=""><a href="adw.html">ADW ARCHIV</a>
+
+		</div>
+
+		<br><br><br>
+
+		<!-- ## luv ## -->
+
+		<table><tr><td class="titlebox"><div class="titlegfxborder"><h2>I LUV</h2></div></td></tr></table><br>
+
+		<div class="smallbox"><div data-feed="luv" data-size="1" aria-busy="true"><p role="status">Beiträge werden geladen …</p><noscript>Bitte JavaScript aktivieren, um das Archiv zu lesen.</noscript></div><br><br>Rückblick im <img src="assets/grafik/link.gif" alt=""><a href="luv.html">I LUV ARCHIV</a></div>
+
+		<br><br><br>
+
+		<!-- ## uniplans ## -->
+
+		<table><tr><td class="titlebox"><div class="titlegfxborder"><h2>UNIPLANS</h2></div></td></tr></table><br>
+
+		<div class="smallbox">
+
+			<center><a href="http://www.vid-g.com/uniplans/"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: uniplans-usa" title="Bild nicht erhalten: grafik/uniplans-usa.jpg" style="">uniplans-usa</span></a></center>
+
+		</div>
+
+		<br><br><br>
+
+		<!-- ## fsr ## -->
+
+		<table><tr><td class="titlebox"><div class="titlegfxborder"><h2>FSR</h2></div></td></tr></table><br>
+
+		<div class="smallbox">
+
+			<center><img src="assets/grafik/sph/fsr/fsr-title.jpg" alt=""></center><br>
+			Fortsetzungsroman (FSR). Alle Besucher schreiben gemeinsam an einer Geschichte. Sie f&uuml;gen ihr nacheinander einzelne Teile hinzu und lassen dabei den letzten Satz offen, so dass der n&auml;chste Schreiber einen leichten Einstieg findet. Und der Geschichte eine hoffentlich unverhoffte Wendung geben kann...<br><br>
+
+			<img src="assets/grafik/subgroup.gif" alt=""><span class="smallfont">FSR 5: NEUESTER BEITRAG</span><br><br>
+
+			<table cellpadding="2" border="0">
+			<tr>
+				<td><a href="fsr5.html"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: fsr5" title="Bild nicht erhalten: grafik/fsr5.gif" style="">fsr5</span></a></td>
+				<td valign="top">
+					noch schrecklicher? So oder so, eine Frage die ein andern Mal gekl&auml;rt werden w&uuml;rde. Zumal Leila auf einmal wie ranzige Butter von den [...]<br><p style="margin:0px; font-family:verdana,sans-serif; font-size:7pt; font-weight:bold; text-transform:uppercase; text-align:right;">daniel</p><br>
+					<img src="assets/grafik/link.gif" alt=""><a href="fsr5.html">FSR 5 Seite</a>
+				</td>
+			</tr>
+			</table>
+
+			Romane 1-4 gibts auf der <img src="assets/grafik/link.gif" alt=""><a href="fsr.html">FSR-SEITE</a>
+
+		</div>
+
+		<br><br>
+
+		<!-- ## sms -->
+
+		<table><tr><td class="titlebox"><div class="titlegfxborder"><h2>SMS</h2></div></td></tr></table><br>
+
+		<div class="smallbox">
+
+		Short Message System (SMS). Feel free to leave whatever comes to your mind.<br><br>
+
+		<table border="0" cellpadding="0" cellspacing="0">
+		<tr><td valign="middle"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: rss" title="Bild nicht erhalten: grafik/rss.gif" style="">rss</span>&nbsp;</td><td valign="middle"><img src="assets/grafik/link.gif" alt=""><a href="http://scramlings.de/acrid/rss.php">RSS-Feed</a></td></tr>
+		<tr><td valign="middle"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: rss" title="Bild nicht erhalten: grafik/rss.gif" style="">rss</span>&nbsp;</td><td valign="middle"><img src="assets/grafik/link.gif" alt=""><a href="http://scramlings.de/acrid/rss.php?format=extended">RSS-Feed (extended)</a></td></tr>
+		</table><br>
+
+
+		<img src="assets/grafik/subgroup.gif" alt=""><span class="smallfont">LATESTNESS</span><br><br>
+
+		<div data-feed="sms" data-size="6" aria-busy="true"><p role="status">Beiträge werden geladen …</p><noscript>Bitte JavaScript aktivieren, um das Archiv zu lesen.</noscript></div>
+
+		<br>
+		<img src="assets/grafik/subgroup.gif" alt=""><span class="smallfont">LAST WEEK</span><br>
+		Check the <img src="assets/grafik/link.gif" alt=""><a href="sms.html">SMS Archive</a><br><br>
+
+		<br>
+		<img src="assets/grafik/subgroup.gif" alt=""><span class="smallfont">ADD YOUR MESSAGE</span><br><br>
+
+		<center>
+		<form style="margin:0px;" aria-label="Historisches Formular – derzeit deaktiviert">
+			<input type="hidden" name="from_sms" value="1" disabled aria-label="from_sms">
+
+			<table border="0" cellpadding="0">
+			<tr>
+				<td colspan="3">
+					<img src="assets/grafik/box-arrow_down.gif" alt=""><span class="missing-label" title="Originalgrafik nicht erhalten">message</span><br>
+					<textarea name="c1x3wv9b" cols="27" rows="3" wrap="physical" disabled aria-label="c1x3wv9b"></textarea>
+				</td>
+			</tr>
+			<tr>
+				<td>
+					<img src="assets/grafik/box-arrow_down.gif" alt=""><span class="missing-label" title="Originalgrafik nicht erhalten">name</span><br>
+					<input type="text" name="b49o8xdc" size="13" maxlength="30" disabled aria-label="b49o8xdc">
+				</td>
+				<td>
+					<img src="assets/grafik/box-arrow_down.gif" alt=""><span class="missing-label" title="Originalgrafik nicht erhalten">pimp (optional)</span><br>
+					<input type="password" name="oe31z49k" size="5" maxlength="30" disabled aria-label="oe31z49k">
+				</td>
+				<td valign="bottom" align="right">
+					<input type="submit" value=" OK " style="font-size:7pt; font-weight:bold; padding:1px; color:#47433B; background-color:#E6E4E0; border-left:1px solid #F3F2EF; border-top:1px solid #F3F2EF; border-bottom:1px solid #AEA89C; border-right:1px solid #AEA89C;" disabled aria-label="Formularfeld">				</td>
+			</tr>
+			</table>
+		</form>
+		</center>
+
+		<br>
+	<span class="missing-image" role="img" aria-label="Bild nicht erhalten: sms-notice" title="Bild nicht erhalten: grafik/sms-notice.png" style="">sms-notice</span>
+	<img src="assets/grafik/sms-fineprint.gif" alt=""><br><br>
+
+		</div>
+
+		<br><br>
+
+		<!-- ## contax ## -->
+
+		<table><tr><td class="titlebox"><div class="titlegfxborder"><h2>CONTAX</h2></div></td></tr></table><br>
+
+		<div class="smallbox">
+			<p style="margin:0px;">Send me a private note.</p><br>
+
+			<center>
+				<form style="margin-top:5px;" aria-label="Historisches Formular – derzeit deaktiviert">
+					<input type="hidden" name="from_contax" value="1" disabled aria-label="from_contax">
+
+					<table border="0" cellpadding="1" cellspacing="0">
+					<tr>
+						<td colspan="3">
+							<img src="assets/grafik/box-arrow_down.gif" alt=""><span class="missing-label" title="Originalgrafik nicht erhalten">message</span><br>
+							<textarea name="message" cols="30" rows="4" wrap="physical" disabled aria-label="message"></textarea>
+						</td>
+					</tr>
+					<tr>
+						<td valign="bottom">
+							<img src="assets/grafik/box-arrow_down.gif" alt=""><img src="assets/grafik/box-titles/name-opt.gif" alt="name (optional)"><br>
+							<input type="text" name="name" size="11" maxlength="30" disabled aria-label="name">
+						</td>
+						<td valign="bottom">
+							<img src="assets/grafik/box-arrow_down.gif" alt=""><img src="assets/grafik/box-titles/email-opt.gif" alt="email (optional)"><br>
+							<input type="text" name="email" size="11" maxlength="30" disabled aria-label="email">
+						</td>
+						<td align="right" valign="bottom">
+							<input type="submit" value=" OK " style="font-size:7pt; font-weight:bold; padding:1px; color:#47433B; background-color:#E6E4E0; border-left:1px solid #F3F2EF; border-top:1px solid #F3F2EF; border-bottom:1px solid #AEA89C; border-right:1px solid #AEA89C;" disabled aria-label="Formularfeld">						</td>
+					</tr>
+					</table>
+				</form>
+			</center>
+		</div>
+
+		<br><br>
+
+	</td>
+</tr>
+</table>
+						</td>
+					</tr>
+					</table>
+					</center>
+
+					<br><br><br><br>
+				</td>
+			</tr>
+			<tr class="bigbox-footer">
+				<td colspan="2" align="center">
+
+					<table width="90%" cellpadding="0" cellspacing="0">
+					<tr>
+
+						<td valign="middle" align="left">
+						<p style="color:#FFFFFF; margin:5px;"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: link_white" title="Bild nicht erhalten: grafik/link_white.gif" style="">link_white</span><a href="vsn.html" style="color:#FFFFFF">Version History</a></p>
+						</td>
+						<td valign="middle" align="right">
+							<p style="color:#FFFFFF; margin:5px;">&copy;2002-2009</p>
+						</td>
+					</tr>
+					</table>
+
+				</td>
+			</tr>
+			</table>
+
+			<br><br>
+
+		</td>
+	</tr>
+	</table>
+
+	<br>
+
+	</center>
+
+<template data-gossip="gossip-f27995b5249c4930b61d" data-signature="2097283755">Ratet mal... Meine Festplatte ist wieder aus der Reparatur zurück! Hammer: WD haben eingesehen, dass sie Bockmist gebaut haben und haben mir eine komplett neue Platte gegeben. ;)<br><br>Allerdings bin ich momentan auch noch heftig am Schaffen: Es dauert ja doch immer eine ganze Weile, bis das System wieder so eingerichtet ist, dass man sich heimisch fühlt...<br><br>24 bit Auflösung, 96 kHz Abtastrate, 109dB Dynamikumfang, digitaler 36-Bit-Mixer, hochgradig rauscharm und praktisch frequenzlinear: Das waren definitiv <b>nicht</b> Merkmale, die meine alte SoundBlaster Live ausgezeichnet haben.<br><br>Nachdem die aber nun endgültig den Löffel abgegeben hat, hab ich mir eine neue Audiokarte mit exakt den oben genannten Werten zugelegt: Die <a href="http://www.m-audio.de/delta44.htm">M-Audio Delta 44</a>.<br><br><br><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: delta44" title="Bild nicht erhalten: grafiks/delta44.jpg" style="">delta44</span></center><br><br>Erfreulicherweise klingen die technischen Daten nicht mal halb so gut wie der Output der Karte selbst... (Der Input natürlich auch. Das wird vor allem dann interessant, wenn ich Musik mache und den Output meiner Synths zum HD-Recording in den Computer bekommen muss!) Auf dem Bild sieht man übrigens die Breakout-Box, in der unter anderem die Wandler sitzen. Die eigentliche PCI-Karte ist in meinen Augen so gut wie leer. =)<br><br>Wird sich zeigen, was ich alles Schönes mit der Delta anstellen werde. Und wie es hier auf der Seite weitergehen wird. Ich vermute, dass in den nächsten Tagen erst mal wieder ein neuer AdW kommt -- immerhin schickt ihr ja noch immer fleissig ein. (Danke!)<br><br>[*vid.]<br><br></template>
+<template data-gossip="gossip-655e43f9b7092398624d" data-signature="319593782"><br>Heute frisch: "I LUV".<br><br>[*vid.]<br><br><br></template>
+<template data-gossip="gossip-5a06ffbad637e94c8657" data-signature="1890200179"><br>Heute frisch: Ausdruck der Woche.<br><br>[*vid.]<br><br><br></template>
+<template data-gossip="gossip-1c6d12981ac98f73ad03" data-signature="33438204"><br>Und hier die Tourdaten der nächsten 2 Wochen:<br><br>10.07. Phonetics Praktische Prüfung [A]<br>11.07. Phonetics Klausur [A]<br>17.07. LitWisII Klausur [G]<br>18.07. Mittelenglisch Klausur [A]<br>19.07. Erzählliteratur Klausur [A]<br>23.07. Diachronie Klausur [G]<br><br>Bin <b>ich</b> froh, wenn ich das hinter mir hab.<br><br>Denn dann hab ich nur noch 1 Hausarbeit über Droste-Hülshoff zu schreiben... :'-}<br><br>[*vid.]<br><br><br></template>
+<template data-gossip="gossip-678489374ceeaebe2159" data-signature="675615834"><p style="margin-top:0px; margin-bottom:15px;">Hoho, es gibt ein neues 'I LUV' -- war &uuml;berf&auml;llig. Eine Entschuldigung hab ich aber auch: War schwierig, daf&uuml;r ein Bild zu bekommen... Nachdem ich beim letzten Umzug leider von meinem Balkon Abschied nehmen musste und unser neues Haus keinen hat. :(
+<br><br>
+Paar kleine Reinh&ouml;rtips am Rande:
+<br><br>
+fragma - say that you're here (riva remix)
+<br><br>
+kelli ali - infernal high love (riva remix)
+<br><br>
+girls aloud - sound of the underground
+<br><br>
+Sig2Dat-Links gibts diesmal leider nicht -- nachdem ich in den Suchresultaten f&uuml;r "Sig2Dat" von Google so be&auml;ngstigend weit nach oben gerutscht bin, dass ich auch den doofesten Webfahndern ins Auge stechen sollte. ;) Lest euch mal den Artikel <img src="assets/grafik/link.gif" alt=""><a href="http://www.spiegel.de/netzwelt/netzkultur/0,1518,225290,00.html">P2P: INDUSTRIE JAGT KAZAA-NUTZER</a> im Spiegel Online durch.</p>[*vid.]</template>
+<template data-gossip="gossip-d103e97ed3dcbe468c8b" data-signature="2670185440"><p style="margin-top:0px; margin-bottom:15px;">Seit gestern abend ist die Abus Seite <img src="assets/grafik/link.gif" alt=""><a href="http://www.neschatt.de/">NESCHATT.DE</a> online. Das momentane Platzhalterbild is &uuml;brigens von Arno und mir, falls es jemand juckt. Auf jeden Fall schonmal bookmarken! (favorisieren?)</p>[*vid.]</template>
+<template data-gossip="gossip-0da01586054184bc7758" data-signature="1790184553"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2003-01-29" title="Bild nicht erhalten: grafik/aktuell/2003-01-29.jpg" style="">2003-01-29</span></center><br>Kinners, die Officekatze ist einfach zu arg.</p>[*vid.]</template>
+<template data-gossip="gossip-815b006b851fc4590480" data-signature="2923782000"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2004-03-22-01" title="Bild nicht erhalten: grafik/aktuell/2004-03-22-01.png" style="">2004-03-22-01</span></center><br>
+Am Samstag war bekannterweise <img src="assets/grafik/link.gif" alt=""><a href="http://www.meier-online.de/MLN2004/">Lange Nacht der Museen</a> in Mannheim. Erfreulicherweise lief es dieses Jahr erstaunlich zivil ab, nachdem wir die Sache diesmal eher unambitioniert und entspannt angingen und uns mehr treiben lie&szlig;en anstatt vorab einen straffen Abendplan zu erstellen.<br><br>
+Und 4 gl&uuml;ckliche H&auml;ndchen bei der Auswahl der Attraktionen hatten wir auch: Verpackungsmuseum, Heidelberger Schloss (auf dem die Pest nachgestellt wurde), Wasserturm (dort waren wir bei den letzten 20, die die krasse Freakshow im Keller sehen durften), Nahverkehrsmuseum (&uuml;berraschenderweise ein sauinteressanter Geheimtipp; wer kennt noch die Mannheimer Schwebebahn?) und nat&uuml;rlich die Fahrt mit dem historischen OEG-Wagen, f&uuml;r den die MVV ihre hei&szlig;esten Schnecken als Zubegleiterinnen ausgegraben hatte.<br><br>
+Trotz so viel Sex und Kultur kam auch der Sport nicht zu kurz: Als ob die Tour vom Bismarckplatz zum Heidelberger Schloss und wieder zur&uuml;ck nicht genug gewesen w&auml;re, wei&szlig; ich nun auch, dass die letzte Museumsbahn um 3 Uhr f&auml;hrt und man vom Berliner Platz in Ludwigshafen nach Mannheim-Lindenhof etwa eine dreiviertel Stunde zu Fu&szlig; braucht...<br><br>
+Fazit: Daumen hoch.</p>[*vid.]</template>
+<template data-gossip="gossip-50e509067eea39aada06" data-signature="4067661265"><p style="margin-top:0px; margin-bottom:15px;"><center><a aria-disabled="true" title="Datei nicht im lokalen Archiv erhalten"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2004-03-26-01" title="Bild nicht erhalten: grafik/aktuell/2004-03-26-01.jpg" style="">2004-03-26-01</span></a></center><br></p>[*vid.]</template>
+<template data-gossip="gossip-40cf26b04f5fc56ec641" data-signature="956768721"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2005-02-08-01" title="Bild nicht erhalten: grafik/aktuell/2005-02-08-01.jpg" style="">2005-02-08-01</span></center><br>Nachdem ich letzten Samstag in der Stra&szlig;enbahn beinahe eine &auml;ltere Dame, nein, sagen wir besser: eine alte Schachtel zu ihrem ganz hervorragenden Nuttenkost&uuml;m begl&uuml;ckw&uuml;nscht h&auml;tte (ich hoffe <i>inst&auml;ndig</i> f&uuml;r sie, dass es eine Verkleidung war), bin ich heute nichtsahnend nach Heidelberg gefahren, um dort brav meinen Kurs an der Uni zu besuchen... Tja, h&auml;tte ich doch nur auf Chrissi geh&ouml;rt, der heute fr&uuml;h noch irgend etwas von "Dienstag" und "Faschingsumzug" in seinen koaler style Bart gemurmelt hatte!<br><br>
+Denn am Hauptbahnhof war erstmal Ende Gel&auml;nde. Das, was n&auml;mlich sp&auml;rlich noch an &Ouml;PNV verkehrte, war bis zum Brechen (Doppelsinn!) &uuml;berf&uuml;llt Jecken und Narren, so dass ich zun&auml;chst einmal einige Busse und Bahnen ins Land bzw. in Richtung Innenstadt ziehen lassen musste. Als ich mich dann endlich in irgendeine Bahn bequem zwischen die stinkenden und schwitzenden Leiber gepresst hatte, wurde mir bereits zwei Haltestellen sp&auml;ter vom Fahrer freundlich mitgeteilt: "Endstation. Alle raus!" Denn: Unsere lustigen pappnasigen Kollegen hatten sich kurzerhand einfallen lassen, den <i>gesamten</i> Bismarckplatz f&uuml;r ihren d&auml;mlichen Umzug sperren zu lassen! DANKE!<br><br>
+Deshalb durfte ich von der Poststra&szlig;e in die Altstadt laufen und essen konnte ich vor dem Seminar nat&uuml;rlich auch nichts mehr, weil so gut wie alle Gesch&auml;fte geschlossen hatten! Ist ja schlie&szlig;lich Faschingsdienstag! DANKE!<br><br>
+Auf dem R&uuml;ckweg durfte ich mich dann zun&auml;chst in der Hauptstra&szlig;e von den Faschingsdeppen mit Kamellen bewerfen lassen, um dann einen riesigen Umweg direkt <i>durch</i> den Umzug und &uuml;ber den Neckar zur Br&uuml;ckenstra&szlig;e machen. Als dann meine OEG mit 4 Minuten Versp&auml;tung ankam, war sie... dreimal d&uuml;rft ihr raten... bis zum Brechen &uuml;berf&uuml;llt mit Jecken und Narren! Und deshalb hat sie in Gro&szlig;sachsen auch 7 Minuten Versp&auml;tung gehabt, weswegen ich meinen Anschluss verpasst habe und 40 Minuten auf den n&auml;chsten Bus warten durfte! Der freundliche Mann von der Betriebsst&ouml;rungs-Hotline der MVV hat mich glaube ich noch von meiner Leserbrief-Aktion wiedererkannt... Und war deshalb sehr bem&uuml;ht, mir gleich ein Taxi zu organisieren. Doch es war leider keins mehr verf&uuml;gbar... Denn heute ist ja bekanntlich FASCHING! DANKE!<br><br>
+Warum ist eigentlich noch kein Terrorist auf die Idee gekommen, eine schmutzige Bombe in einen Faschingsumzug zu werfen?!</p>[*vid.]</template>
+<template data-gossip="gossip-d6350d22b176bfdba2e5" data-signature="2377734770"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2005-03-31-01" title="Bild nicht erhalten: grafik/aktuell/2005-03-31-01.jpg" style="">2005-03-31-01</span></center><br>
+Kurz vor Semesterferienende hat mich in einer Nacht- und Nebelaktion noch einmal der Fernwehkoller &uuml;berfallen -- und ich habe spontan beschlossen kurz wegzufahren. Deshalb mache ich mich morgen fr&uuml;h los und fahr f&uuml;r einige Tage in den Wilden Osten unserer Republik. Mal wieder. Diesmal allerdings nicht an die Ostsee, sondern nach Dresden. Soll ja recht ansehnlich sein, munkelt man. Nachdem dort 2002 die Stra&szlig;en so sch&ouml;n durchgesp&uuml;lt wurden...
+<br><br>
+Bevor ich allerdings die Hufe sattle und die Pferde schwinge, noch folgender Hinweis:<br><br>
+<span style="color:#FF0000">Vorschl&auml;ge f&uuml;r den FSR 5 Opener bitte <i>auf der FSR 5 Seite</i> direkt ins daf&uuml;r vorgesehe Formular eingeben! (Formular findet sich am unteren Seitenende.)</span><br><br>
+<img src="assets/grafik/link.gif" alt=""><a href="fsr5.html">FSR 5 Seite</a></p>[*vid.]</template>
+<template data-gossip="gossip-812fdf3151f05761c69c" data-signature="1729740957"><p style="margin-top:0px; margin-bottom:15px;"><center><a href="assets/download/weltjugendtag.pdf"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2005-08-31-01" title="Bild nicht erhalten: grafik/aktuell/2005-08-31-01.jpg" style="">2005-08-31-01</span></a></center><br>
+Marcus hat einige nette Erfahrungen gemacht beim Besuch des Weltjugendtags in Koeln, die er gerne mit euch <img src="assets/grafik/link.gif" alt=""><a href="assets/download/weltjugendtag.pdf">teilen moechte</a>...</p>[*vid.]</template>
+<template data-gossip="gossip-1d567a9466e4b8a3961f" data-signature="3133759944"><p style="margin-top:0px; margin-bottom:15px;">Studenten aller Herren Laender, ich moechte euch nur kurz auf eine Datenbank aufmerksam machen, deren Name mir zwar von der Uni Mannheim her bereits bekannt war, deren Segen mir allerdings erst eben im Zuge einer Recherche fuer ein Referat bewusst geworden ist: <img src="assets/grafik/link.gif" alt=""><a href="http://web.lexis-nexis.com/universe/">Lexis-Nexis</a>.<br><br>
+Lexis-Nexis bietet (unter anderem) die Moeglichkeit, Meldungen (auch aeltere, archivierte!) aller wichtigen internationalen und nationalen Tageszeitungen nach Begriffen zu durchsuchen und im Volltext kostenlos zu lesen (sofern man an einem Campus-Computer sitzt oder in ein Campus-Netzwerk eingeloggt ist).<br><br>
+An wichtigen deutschen Informationsquellen finden sich zum Beispiel AP Deutschland, SPIEGEL, FAZ, Frankfurter Rundschau, Sueddeutsche, taz, Die Welt, NZZ, Stern, Financial Times ... und, ganz wichtig, natuerlich auch AUTO BILD, Bunte, "Fleischwirtschaft" und "gv-praxis"!<br><br>
+(Ich hab "gv-praxis" noch nie am Kiosk gesehen, aber wenn es das ist, was ich mir darunter vorstelle, dann hat das einen guten Grund!)</p>[*vid.]</template>
+<template data-gossip="gossip-cd890c601c2bde3ae06b" data-signature="507454176"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2005-11-22-01" title="Bild nicht erhalten: grafik/aktuell/2005-11-22-01.png" style="">2005-11-22-01</span></center><br>
+Wie es der Zufall, eine kraeftige Finanzspritze meiner Eltern und unverschaemtes Glueck bei der Suche nach guenstigen Flugpreisen so wollen, werde ich Weihnachten mit euch Nasen in Deutschland verbringen koennen. :) Zwischen 14.12. und 6.1. wird der vid wieder in Deutschland weilen!<br><br>Ich weiss nicht genau warum, aber aus irgendeinem ominoesen Grund war bei der Wahl <i>eines</i> gewissen An- und Abflugdatums so kurz vor Weihnachten und Jahreswechsel noch ein Sparpreis verfuegbar. Diesen Wink des Schicksals mit dem Zaunpfahl konnte ich einfach nicht ignorieren...</p>[*vid.]</template>
+<template data-gossip="gossip-04917abd37d856d026db" data-signature="1518945943"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2005-12-06-01" title="Bild nicht erhalten: grafik/aktuell/2005-12-06-01.jpg" style="">2005-12-06-01</span></center><br>
+Vielleicht nicht mehr die heisseste Neuigkeit aus amerikanischer Sicht, da sich die Sache schon im November ereignet hat, aber trotzdem: Das hier sollte sich einfach jeder einmal zu Gemuete gefuehrt haben.<br><br>
+Es handelt sich um einen Ausschnitt aus der Ami-Serie "Trading Spouses"; das Konzept wird in Deutschland von RTL2 unter dem Titel "Frauentausch" vermarktet. In <img src="assets/grafik/link.gif" alt=""><a href="http://www.break.com/articles/tradingspouses2.html">besagtem Ausschnitt</a> kehrt Christin ("God Warrior") Marguerite Perrin aus einer New-Age-angehauchten Gastfamilie zurueck, und ihr Urteil faellt nicht dirket gnaedig aus...<br><br>
+Inzwischen hat sich ein kleiner <img src="assets/grafik/link.gif" alt=""><a href="http://cgi.ebay.com/ws/eBayISAPI.dll?ViewItem&amp;item=6225867209&amp;rd=1&amp;sspagename=STRK%3AMEWA%3AIT&amp;rd=1">Kult</a> um Perrin gebildet und sie hat sogar schon einen <img src="assets/grafik/link.gif" alt=""><a href="http://en.wikipedia.org/wiki/Marguerite_Perrin">Eintrag</a> auf Wikipedia. Alles was mir dazu noch einfaellt ist: "Maschendrahtzaun"...</p>[*vid.]</template>
+<template data-gossip="gossip-8bf4fa9bbde0b2750192" data-signature="4142101031"><p style="margin-top:0px; margin-bottom:15px;"><center><a href="http://www.titanic-magazin.de/uni-spezial.html"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2007-10-03-01" title="Bild nicht erhalten: grafik/aktuell/2007-10-03-01.png" style="">2007-10-03-01</span></a></center><br>
+Die TITANIC hat zur Zeit, pardon, zurzeit ein lesenswertes, recht kurzweiliges <img src="assets/grafik/link.gif" alt=""><a href="http://www.titanic-magazin.de/uni-spezial.html">Uni-Spezial</a> im Angebot.</p>[*vid.]<br><br><br>
+		</div>
+
+		<br><br>
+
+	</td>
+	<td width="50%" valign="top" align="center" style="padding-left:20px;"></template>
+<template data-gossip="gossip-e5a611ff393b8273eb2b" data-signature="3901820093"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2007-10-07-01" title="Bild nicht erhalten: grafik/aktuell/2007-10-07-01.jpg" style="">2007-10-07-01</span></center><br>
+
+Verdammt, ich hasse die Pixaner. Und ich dachte schon, Ratatouille k&ouml;nnte m&ouml;glicherweise ihr erster Flop werden. Der Trailer hatte mich jedenfalls relativ kalt gelassen. Jetzt muss ich gestehen, dass ich gestern ger&uuml;hrt quasselnd wie ein kleiner Junge aus dem Kino gestolpert und jetzt kurz davor bin, mir die DVD-Ausgabe vorzubestellen.<br><br>
+
+Nicht nur, dass Story und Gags mal wieder unglaublich gut sind. Nein, auch die Grafik sieht <i>schon wieder</i> ne Ecke geiler aus als bei den Filmen davor - an den Bewegungen beispielsweise ist kein St&uuml;ck mehr h&ouml;lzern, Fell und Haare wirken flauschig weich, Paris sieht aus wie abgefilmt, und die gesamte 3D-Entwicklung zum Thema Wasser (wahrscheinlich noch aus "Findet Nemo") wird in einer h&ouml;chstens ein- bis zweimin&uuml;tigen Actionsequenz im Abwasserkanal einfach mal so als Nebeneffekt verfeuert.<br><br>
+
+Eine gesunde Mischung aus Neid und Hass - ein bisschen wie damals in der Schule bei den Klassenstrebern - kann man angesichts dieser Tatsachen schon fast entwickeln auf die Damen und Herren aus Emeryville.<br><br>
+
+Vor allem wenn man bedenkt, dass der neue Trailer f&uuml;r den Nachfolger <img src="assets/grafik/link.gif" alt=""><a href="http://www.youtube.com/watch?v=5e16U8UsT4I">WALL-E</a>, auf den mich Arno vor einigen Tagen aufmerksam gemacht hat, auch schon wieder Gro&szlig;es hoffen l&auml;sst.<br><br>
+
+Ein netter Marketing-Gag, den sich Pixar daf&uuml;r hat einfallen lassen, ist &uuml;brigens die Webseite des (fiktiven) "Herstellers" von WALL-E, <img src="assets/grafik/link.gif" alt=""><a href="http://www.buynlarge.com/">buynlarge.com</a>. Die ist allerdings derart detailverliebt und tiefgr&uuml;ndig aufgemacht, dass man schon mehrfach hinschauen muss, um zu entdecken, dass es sich hierbei um einen Jux handelt - zum Beispiel auf das Copyright-Datum "2057" am Fu&szlig; der Seite. Sehr lesenswert ist &uuml;brigens auch die "Privacy Policy"...</p>[*vid.]</template>
+<template data-gossip="gossip-bcd749e8b356d5b4b28c" data-signature="2941071603"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2007-10-07-02" title="Bild nicht erhalten: grafik/aktuell/2007-10-07-02.jpg" style="">2007-10-07-02</span></center><br>
+Ich habe ein neues Steckenpferd, und das ist nicht die Neuverbreitung <img src="assets/grafik/link.gif" alt=""><a href="http://lexikon.meyers.de/meyers/Steckenpferd">veralteter Metaphern</a> (das mache ich n&auml;mlich schon l&auml;nger), sondern das Thema <img src="assets/grafik/link.gif" alt=""><a href="http://de.wikipedia.org/wiki/Digitales_Kino"> Digitalprojektion</a> in Kinos. Was hier klingt wie ein Thema, mit dem sich nur Cineasten-Nerds besch&auml;ftigen, ist in Wirklichkeit ein Thema, das Technik-Nerds im Allgemeinen angeht.<br><br>
+
+Mein Interesse fu&szlig;t auf einem Kinobesuch in einem unbedeutenden Multiplex in einer gesichtslosen Mall in einer gesichtslosen Stadt (Fort Wayne, IN) w&auml;hrend meines USA-Aufenthalts 2005/6. Damals war mir das Bild auf der Leinwand dort &auml;u&szlig;erst positiv aufgefallen im Vergleich zu den anderen Kinos, in denen ich bis dahin gewesen war - deutlich sch&auml;rfer, heller, etwas sattere Farben, sehr angenehm. Was ich damals abgetan hatte als Effekt einer frisch hergestellten jungfr&auml;ulichen Filmrolle, war, so hab ich jetzt rausgefunden, in Wirklichkeit nichts Geringeres als das Resultat eines Generationenwechsels im Projektorraum. So scheinen Filme in zunehmend mehr Kinos von Festplatte zu kommen als von ner Filmrolle. Mehr dazu verr&auml;t der Wikipedia-Artikel.<br><br>
+
+Nat&uuml;rlich hab ich - nicht zuletzt dank Lernprokrastination - mal etwas recherchiert, um mich &uuml;ber Digitalkinos hier in der Gegend kundig zu machen. Offensichtlich gibt es da bei den Kinobetreibern eine Art Kulturkampf hinter den Kulissen, dessen Motive ich selbst noch nicht recht durchstiegen hab. Ist ein bisschen wie Vinyl vs. CD, mit noch einigen BWL- und VWL-Aspekten obendrauf. Auf jeden Fall scheinen deswegen viele gro&szlig;e Kinoketten in Deutschland zurzeit noch den Umstieg zu scheuen und eher <img src="assets/grafik/link.gif" alt=""><a href="http://www.dlp.com/cinema/search_results.aspx?country=84">kleine Klitschen-Kinos</a> auf Digitalprojektion zu setzen.<br><br>
+
+Trotzdem gibts auch einige gr&ouml;&szlig;ere Kinos, die hier in der Gegend umger&uuml;stet haben. Davon kommen f&uuml;r ein angemessen cineastisches Erlebnis, d.h. Kinos mit gro&szlig;er Leinwand und mit gutem Tonsystem, eigentlich nur zwei in Frage: Die <img src="assets/grafik/link.gif" alt=""><a href="http://www.innenstadtkinos.de/dlp_box.htm">Innenstadtkinos</a> in Stuttgart und - erstaunlicherweise - ein Kino in der Pfalz, das <img src="assets/grafik/link.gif" alt=""><a href="http://www.universum-kinocenter.de/unser-kino/kinosaele-technik.html">Universum</a> in Landau.<br><br>
+
+In letzteres habe ich mich gestern mal probeweise f&uuml;r eine Digitalprojektion von Ratatouille (s.u.) gewagt, und ich muss sagen: Wenn man erst einmal die mentale Scheu vor dem Gedanken &uuml;berwunden hat, dass die Pfalz eine Vorreiterrolle bei der Modernisierung von Kinos spielen k&ouml;nnte, muss man eingestehen, dass das Kinoerlebnis dort so manchen Besuch im Cineplex, Cinemaxx oder Kinopolis &uuml;bertroffen hat - nicht zuletzt dank des wundersch&ouml;nen, glasklaren Bildes, das mich wieder an die guten Zeiten in Fort Wayne erinnert hat.
+</p>[*vid.]</template>
+<template data-gossip="gossip-b09257255e7ff5b5f6fe" data-signature="3403694846"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-01-04-01" title="Bild nicht erhalten: grafik/aktuell/2008-01-04-01.png" style="">2008-01-04-01</span></center><br>
+Mit sofortiger Wirkung ist hiermit die Wahl zum Ausdruck des Jahres 2007 er&ouml;ffnet. Abgestimmt werden kann bis Sonntag, 13.01.2008 um 12:00 Uhr (mittags) per AdJ-Wahl-Formular (wie jedes Jahr). Zu dem gelangt ihr (wie jedes Jahr), indem ihr den AdJ-Link &uuml;ber dem aktuellen AdW anklickt. Um eine Kampfabstimmung zu vermeiden, bekommt jeder wieder (wie jedes Jahr) eine individuelle W&auml;hlernummer, die ihr von mir (wie jedes Jahr) durch formlose Anfrage per E-Mail bekommt. Viel Spa&szlig; (wie jedes Jahr) bei der Abstimmung!</p>[*vid.]</template>
+<template data-gossip="gossip-836b1bf72472a642efa8" data-signature="3002253116"><p style="margin-top:0px; margin-bottom:15px;"><center><a href="http://scramlings.de/acrid/?page=ajw"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-01-13-01" title="Bild nicht erhalten: grafik/aktuell/2008-01-13-01.png" style="">2008-01-13-01</span></a></center><br>
+Liebe Leute, das Ergebnis der AdJ-Wahl 2007 steht fest! Ich finde, wir haben einmal mehr einen durchaus w&uuml;rdigen Gewinner -- auch wenn er diesmal nicht von Daniel kommt. Aber so erspart sich Daniel wenigstens das Getuschel um die Entstehungsumst&auml;nde eines AdJ-Hattrick... ;)<br><br>
+Auf jeden Fall hat der diesj&auml;hrige AdJ wieder alles, worauf es ankommt: Sprachwitz, Originalit&auml;t und Unverbrauchtheit (nd. Freshness); und er hat, zumindest in meinem Wortschatz, 2007 einen festen Platz und regelm&auml;&szlig;ige Anwendung gefunden (nd. einen hohen Usability-Faktor bewiesen). Ich glaube mit dieser Einsch&auml;tzung stehe ich nicht allein auf weiter Flur.<br><br>
+Den AdJ 2007 und alle Restplatzierten findet ihr auf der <img src="assets/grafik/link.gif" alt=""><a href="http://scramlings.de/acrid/?page=ajw">AdJ 2007 Ergebnisseite</a>. Danke &uuml;brigens auch noch f&uuml;r die erfreuliche Wahlbeteiligung von 100% (jeder, der eine W&auml;hlernummerbekommen hat, hat dieses Jahr auch abgestimmt)!</p>[*vid.]</template>
+<template data-gossip="gossip-54f7e2ee51438eb067ff" data-signature="9683515"><p style="margin-top:0px; margin-bottom:15px;"><center><a href="http://www.swr3.de/startpage/player.php?id=/swr3/ondemand/latenight/sonstiges/sonstiges_badisch.ml&amp;width=500&amp;height=375"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-01-22-01" title="Bild nicht erhalten: grafik/aktuell/2008-01-22-01.jpg" style="">2008-01-22-01</span></a></center><br>
+</p>[*vid.]</template>
+<template data-gossip="gossip-b8f4241091b0229cddb5" data-signature="137259946"><p style="margin-top:0px; margin-bottom:15px;">Nachdem sonst viele, inklusive mir, kr&auml;ftig (und v&ouml;llig zu recht) am Herziehen sind &uuml;ber das deutsche Wetter im Winter, muss ich f&uuml;r unser liebes Winterwetter dieses Jahr eine gro&szlig;e dicke Lanze brechen. Klirrende K&auml;lte und Raureif (der fast wie Schnee aussah) zu Weihnachten und seit Anfang/Mitte Januar immer wieder Tage &uuml;berdauernde Phasen, in denen man einen astreinen azurblauen Himmel und g&uuml;ldne Sonnenstrahlen genie&szlig;en kann - mehr kann man eigentlich kaum verlangen von einem Wetter. Diese Depriphase der vergangenen Jahre, in denen es immer so grau aussah und aus heiterem Himmel dicke Krokodilstr&auml;nen weinte, scheint echt vorbei zu sein. Dieses Jahr finde ich es fast so freundlich und angenehm wie seinen (entfernten) Verwandten, das Winterwetter aus Charleston, das ich 2006 kennen- und lieben lernen durfte. Und das will schon was hei&szlig;en, denn das war schon eine ziemlich intensive Liebe...</p>[*vid.]</template>
+<template data-gossip="gossip-f3dffbb2b43364feccb9" data-signature="2708466209"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-04-03-01" title="Bild nicht erhalten: grafik/aktuell/2008-04-03-01.jpg" style="">2008-04-03-01</span></center><br>
+Am Montagabend habe ich zwei Stunden meines Lebens verschwendet, um die Katzefraa im ZDF anzuschauen (Catwoman). Wobei ich mir nicht ganz sicher bin, ob das "sch" im Verb nicht vielleicht gestrichen werden sollte. Denn das Gute wei&szlig; man leider erst zu sch&auml;tzen, indem man das Schlechte kennt. So l&auml;uft das nunmal leider mit den Dichotomien. Fragt mal die <img src="assets/grafik/link.gif" alt=""><a href="http://en.wikipedia.org/wiki/Manichaeism">Manich&auml;er</a>.
+<br><br>
+Deswegen muss es wohl auch genau so in der Musik laufen. Nachdem ich beispielsweise die ersten Morcheeba-Alben "Who can you trust?" und "Big Calm" klasse, die Nachfolgealben "Fragments of Freedom", "Charango" und "The Antidote" hingegen uns&auml;glich fand, kann ich mich jetzt &uuml;ber das im Februar ver&ouml;ffentlichte "Dive Deep", das ich am Dienstag im Saturn entdeckt hab, wieder richtig freuen. Besonders "Enjoy the Ride" und "Blue Chair" haben es mir so richtig angetan, wie etwas, das es einem so richtig angetan hat.
+<br><br>
+Sobald die CD bei irgendeinem H&auml;ndler auf 10 Euro f&auml;llt, werde ich zugreifen. Das ist meine pers&ouml;nliche Schmerzgrenze, habe ich festgestellt, unter der ich ein echtes, oldschooliges Album auf CD kaufen kann -- wenn es ein stimmiges Gesamtkonzept und viele nette Lieder drauf hat. Dann hat man n&auml;mlich auch ein nettes Inlay zum Ankucken und Nachlesen von Sachen; man kanns mehrere Jahrzehnte lang aufbewahren, wenn man <img src="assets/grafik/link.gif" alt=""><a href="http://en.wikipedia.org/wiki/CD_rot">Gl&uuml;ck</a> hat, selbst wenn Festplatte und/oder Backup mal aufgeben; und es enth&auml;lt feines unkomprimiertes Audiomaterial.
+<br><br>
+Ein stimmiges Gesamtkonzept und ein nettes Inlay wird bestimmt auch das n&auml;chste Keane-Album wieder haben, hoffe ich zumindest. Zumindest sind die <img src="assets/grafik/link.gif" alt=""><a href="http://www.youtube.com/watch?v=uHUfWbaa-aY">Schnipsel</a> <img src="assets/grafik/link.gif" alt=""><a href="http://www.youtube.com/watch?v=_Mw7FoxBwSQ">Schnipsel</a>, die die letzten Wochen von den Studioaufnahmen im Netz ver&ouml;ffentlicht wurden, sehr interessant und vielversprechend. Vor allem den <img src="assets/grafik/link.gif" alt=""><a href="http://www.youtube.com/watch?v=QYNmprTODgY">Schnipsel vom 1. April</a> mit den lustigen 80er-Synthies mag ich gerne. :o) Auch wenn der britische Akzent doch irgendwie... Ne. Ihr wisst schon: .,.</p>[*vid.]<br><br><br>
+		</div>
+
+		<br><br>
+
+	</td>
+	<td width="50%" valign="top" align="center" style="padding-left:20px;"></template>
+<template data-gossip="gossip-18762f62e47ba4348ec5" data-signature="2926440377"><p style="margin-top:0px; margin-bottom:15px;">Erstaunlich, dass die Nacht der langen Museen (f&uuml;r mich) nach etlichen Jahren noch immer gut funktioniert. Man m&uuml;sste meinen, irgendwann h&auml;tte man alles gesehen, aber irgendwie kommen diese Kreativleute immer wieder auf neue Ideen. Wie zum Beispiel dieses <img src="assets/grafik/link.gif" alt=""><a href="http://serendipity-project.de/">Serendipity-Project</a> von Eva Feldmann oder die <img src="assets/grafik/link.gif" alt=""><a href="http://www.speise-karte.com/">Speise-Karte</a> von Arno Richter bei der HS... Oder das klasse aufgezogene Projekt <img src="assets/grafik/link.gif" alt=""><a href="http://www.gestaltung.hs-mannheim.de/~haushoch/">Hau's Hoch</a>, das ich allein schon wegen des genialen Wortspiels lieb gewonnen hab.<br><br>
+
+Hammer des Abends war f&uuml;r mich allerdings unerwarterweise etwas, das ich im Programmheft schnell &uuml;berbl&auml;ttert hatte. Chris meinte, wir sollten doch wenigstens nur kurz bei der Staatsphilharmonie RLP in Lulle reinschauen. Ich hatte ein bisschen Angst, denn ich dachte sie spielen irgendetwas im Stile eines "Fr&uuml;hlingsfests der Klassikmusik" oder so, auf jeden Fall aber mit <img src="assets/grafik/link.gif" alt=""><a href="http://www.youtube.com/watch?v=_M8mB6l7lj0">Radetzky-Marsch</a>, etc...<br><br>
+
+Tja, so kann man sich t&auml;uschen: Statt Radetzky gabs Prokofjew um die Ohren, und zwar dessen 5. Sinfonie; und die ist vor allem eins: Bombastisch. Und laut. Also eigentlich zweis. Besonders verdattert waren die Leute (inklusive mir), als kurz vor Beginn ein Orchestermensch meinte, es w&auml;r ja eine Probe, und da d&uuml;rften wir Besucher uns ruhig auch zwischen die Musiker setzen und uns mit denen unterhalten, die h&auml;tten da nix gegen -- <i>w&auml;hrend</i> des Konzerts... Haben wir dann auch glatt gemacht.
+
+<center><a aria-disabled="true" title="Datei nicht im lokalen Archiv erhalten"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-04-08-01" title="Bild nicht erhalten: grafik/aktuell/2008-04-08-01.jpg" style="">2008-04-08-01</span></a></center><br>
+<center><a aria-disabled="true" title="Datei nicht im lokalen Archiv erhalten"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-04-08-02" title="Bild nicht erhalten: grafik/aktuell/2008-04-08-02.jpg" style="">2008-04-08-02</span></a></center><br>
+<center><a aria-disabled="true" title="Datei nicht im lokalen Archiv erhalten"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-04-08-03" title="Bild nicht erhalten: grafik/aktuell/2008-04-08-03.jpg" style="">2008-04-08-03</span></a></center><br>
+<center><a aria-disabled="true" title="Datei nicht im lokalen Archiv erhalten"><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-04-08-04" title="Bild nicht erhalten: grafik/aktuell/2008-04-08-04.jpg" style="">2008-04-08-04</span></a></center><br>
+
+Nach einer Pause haben sie dann noch als &Uuml;berraschung das Violinkonzert von Tschaikowsky gespielt (inklusive Solist), das war n1. Wir haben uns dazu einfach mal umgesetzt neben die Harfenfrau, die sah nett aus, war nur wenig &auml;lter als wir und hatte dieses m&auml;chtige Instrument in ihrer Hand. Auf unsere Frage, ob wir ihr im Weg w&auml;ren, meinte sie mit so einem vielsagenden Blick, sie h&auml;tte schon immer gerne mal zwei Jungs auf dem Scho&szlig; gehabt... Wir sind dann einfach noch ein St&uuml;ck r&uuml;ber ger&uuml;ckt (in die andere Richtung).<br><br>
+
+Also mir hats Spa&szlig; gemacht -- ich denk ich bin n&auml;chstes Jahr wieder dabeidabeidabei.</p>[*vid.]</template>
+<template data-gossip="gossip-6ca9b3bdc2c61532b5fd" data-signature="204716344"><p style="margin-top:0px; margin-bottom:15px;">In Zeiten, in denen die gr&ouml;&szlig;te Innovation selbst klassischer Vordenker wie Bj&ouml;rk oder Madonna darin besteht, sich ein paar Beats von Timbaland basteln zu lassen, kann man es nicht hoch genug sch&auml;tzen Musik zu entdecken, die man so noch nicht geh&ouml;rt hat. Deshalb ein "Chapeau" von mir an Tracy Thorn und Ewan Pearson daf&uuml;r, dass sie diesen Moment mit <img src="assets/grafik/link.gif" alt=""><a href="http://www.traceythorn.com/traceythorn.html">Raise The Roof</a> (links unten Musik ausmachen mit Stopp-Punkt; dann rechts, "Video") bei mir heute morgen ausgel&ouml;st haben. Ich h&auml;tte auch nicht gedacht, dass ich einmal ein Lied von Tracy Thorn in Dur und mit lebensfrohen Texten h&ouml;ren werde, und dass es funktionieren wird... :)
+<br><br>
+Das Album ist gleich mal auf meinen <img src="assets/grafik/link.gif" alt=""><a href="http://www.amazon.de/gp/registry/registry.html/ref=em-si-html_viewall?id=IBLTJ5Y75SR9">Wunschzettel</a> gewandert...</p>[*vid.]</template>
+<template data-gossip="gossip-d1861b187200505c5db2" data-signature="3144644296"><p style="margin-top:0px; margin-bottom:15px;">Irgendwie zwar fast ein bisschen unheimlich, aber doch auch sehr sch&ouml;n ist, dass meine Vorhersage von vor zwei Wochen fast auf den Tag genau ingetroffen ist: Die Situation hat sich bei mir deutlich entspannt. Seit Montag hab ich mein zweites Pflicht-Vorrechnen hinter mir und in Theo ein &Uuml;bungsblatt mit 100% der Punkte zur&uuml;ckbekommen -- darauf kann man sich erst mal ausruhen. Zum Beispiel heute, weil die Vorlesung ausgefallen ist... Seit letzten Freitag l&auml;uft auch mein Computer wieder und &uuml;ber alles andere ist Gras gewachsen. Zeit sich zu resozialisieren... Und gleich noch schnell einige Gossips nachzuwerfen, die sich aufgestaut haben. :)</p>[*vid.]<br><br><br>
+		</div>
+
+		<br><br>
+
+	</td>
+	<td width="50%" valign="top" align="center" style="padding-left:20px;"></template>
+<template data-gossip="gossip-458a08986f9f080fcdbb" data-signature="1575024272"><p style="margin-top:0px; margin-bottom:15px;">Nachdem Frontal 21 vorhin berichtet hat, dass Pokern viel <img src="assets/grafik/link.gif" alt=""><a href="http://frontal21.zdf.de/ZDFde/inhalt/14/0,1872,7231342,00.html">illegaler</a> ist als man gemeinhin annimmt, habe ich mich auf eine andere Art des Zockens eingeschossen: CDs zu guten Preisen kaufen.<br><br>
+Verfolger meiner Wunschliste bei Amazon werden sich erinnern: L&auml;nger schon hatte ich ein Auge geworfen auf das Album <img src="assets/grafik/link.gif" alt=""><a href="http://www.amazon.de/Somersault-Chicane/dp/B000QGE784">Somersault</a> von Chicane. Wie &uuml;blich habe ich auch hier wieder auf die 10-Euro-Karte gesetzt... Nur blieb die CD dummerweise lange bei 16 Euro h&auml;ngen und wollte und wollte im Preis nicht fallen.<br><br>
+Ich hab also lange &uuml;berlegt, ob ich zocken m&ouml;chte und warten, ob sich da preislich noch was tut. Gleichzeitig war mir jedoch auch bewusst, dass es sich hier nicht um einen Artikel des Massenmarkts handelt (und einen Import-Artikel noch dazu), was ein gewisses Risiko birgt -- und deshalb hab ich vor einigen Tagen blutenden Herzens und Geldbeutels f&uuml;r 16 Euro zugegriffen.<br><br>
+Amazon hat mir daraufhin auch wie erwartet mitgeteilt, dass die Lieferung einige Tage in Anspruch nehmen wird. Als die CD dann nach einiger Zeit kam, hatte sie einen lustigen Import-Sticker eines Drittanbieters drauf, was, denke ich, darauf hinweist, dass die Beschaffung f&uuml;r Amazon wohl nicht ganz einfach gewesen sein muss. Weil ich grad so lustig drauf war, hab ich mal noch schnell auf die Artikelseite gekuckt und konnte mir ein Grinsen nicht verkneifen, als ich folgendes gesehen habe:
+
+<center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-05-06-01" title="Bild nicht erhalten: grafik/aktuell/2008-05-06-01.png" style="">2008-05-06-01</span></center><br>
+</p>[*vid.]</template>
+<template data-gossip="gossip-32c1e587f6dafd232046" data-signature="2791580830"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-05-06-02" title="Bild nicht erhalten: grafik/aktuell/2008-05-06-02.jpg" style="">2008-05-06-02</span></center><br>
+<center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-05-06-03" title="Bild nicht erhalten: grafik/aktuell/2008-05-06-03.jpg" style="">2008-05-06-03</span></center><br>
+
+Lasagnefreunde, aufgepasst.<br><br>
+
+Da ich vor kurzem zu H&ouml;herem im Lasagnebusiness berufen war, und daf&uuml;r eh mehrere Dosen St&uuml;cktomaten gleichzeitig aufmachen musste, habe ich diese Gelegenheit wahrgenommen, einen kleinen Tomatenvergleich zu machen -- 5 Hersteller konnte ich damals testen. Heute hat sich nun zuf&auml;llig die Gelegenheit ergeben, weitere 3 Konkurrenten antreten zu lassen und das Protokoll zu ver&ouml;ffentlichen.<br><br>
+
+<b>Hier meine (subjektiven) Top 3:</b><br><br>
+
+<b>1. Platz:</b> "Happy Harvest - Tomaten, fein gehackt" (ALDI). ++ s&uuml;&szlig;/fruchtig, + viele St&uuml;cke.<br><br>
+<b>2. Platz:</b> "Oro di Parma - Tomaten, st&uuml;ckig" (alle Vollsortimenter). ++ s&auml;uerlich (Zitrusgeschmack) / angenehm, - breiig, kaum St&uuml;cke.<br><br>
+<b>3. Platz:</b> "Bancetto - Original italienische Tomaten in St&uuml;cken" (Edeka/Marktkauf). + s&uuml;&szlig;-markig, ++ sehr viele St&uuml;cke.<br><br>
+
+<b>Mittelfeld:</b><br><br>
+
+- "Del Monte Tomaten in St&uuml;cken" (alle Vollsortimenter). - sauer / unangenehm, + viele St&uuml;cke.<br>
+- "Russo Bio gesch&auml;lte Tomaten gehackt" (Kaufland). + fruchtig, - leicht w&auml;ssrig, () mittelviele St&uuml;cke<br>
+- "Nostia gehackte Tomaten" (Kaufland). -- w&auml;ssrig, + viele St&uuml;cke<br><br>
+
+<b>Schlusslichter:</b><br><br>
+
+- "K Classic Pizza-Tomaten" (Kaufland). -- bitter, -- sehr w&auml;ssrig, () mittelviele St&uuml;cke<br>
+- "Il Nutrimento Dal Pomodoro Cubettato Crudo" (Edeka/Marktkauf). -- sehr w&auml;ssrig, -- mehlig, () mittelviele St&uuml;cke<br><br>
+
+Die gehackten Tomaten von Penny waren nicht Bestandteil des Tests, bewegen sich jedoch eigenen Erfahrungen zufolge auch eher im Schlusslicht-Bereich.<br><br>
+
+Merkt: Wenn ihr Lasagne machen wollt, geht f&uuml;r die Tomaten zu ALDI. Die einzigen Platten übrigens, die ich empfehlen kann, sind die von Barrilla, auch wenn sie nicht überall einfach zu bekommen sind. Dafür sind sie aber auch konkurrenzlos auf weiter Flur.</p>[*vid.]</template>
+<template data-gossip="gossip-98ab0796e46b5b705ce0" data-signature="3254937836"><p style="margin-top:0px; margin-bottom:15px;">Wow, so einfach kann ein toller Tag noch toller werden. Eben aus dem Bad in der Beatbox mit halbem Ohr die Frau in hr3 irgendwas erz&auml;hlen geh&ouml;rt von "neuer Single" und Kiii... Ki was - KEANE? Tatsache, von Keane. Endlich. Ich hab mich so drauf gefreut! Und besonders sch&ouml;n ist, dass es sich dabei um den Song handelt, von dem ich bereits einen Schnipsel in ihrem Studio-Tagebuch geh&ouml;rt hatte und der mich damals spontan angefixt hatte. Super auch: Sie haben tats&auml;chlich den ganzen Song so konsequent im 80er-Stil durchgezogen, wie ich mir das insgeheim erhofft hatte. Eben such ich dann noch im Internet nach Infos und finde die Nachricht... Den Song gibts seit heute mittag einige Tage lang kostenlos und legal auf <img src="assets/grafik/link.gif" alt=""><a href="http://www.keanemusic.com/">Keanes Webseite</a> zum Download. Also, mein Tag ist gemacht. Nicht zuletzt auch deshalb, weils jetzt gleich auch noch zum All You Can Eat bei Pizza Hut geht. :)</p>[*vid.]<br><br><br>
+		</div>
+
+		<br><br>
+
+	</td>
+	<td width="50%" valign="top" align="center" style="padding-left:20px;"></template>
+<template data-gossip="gossip-7f1ffb3f01a60a21bddc" data-signature="913520173"><p style="margin-top:0px; margin-bottom:15px;">Erstaunlich: F&uuml;r die Produktion von Keanes neuem Album (und wohl auch der ersten Single) zeichnete zu einem gro&szlig;en Teil anscheinend Stuart Price verantwortlich, liest man. Den Typ mag ich eigentlich gar nicht, musiktechnisch. Zugegeben, ich habe zwar keinen &Uuml;berblick &uuml;ber sein gesamtes Oevre, aber allein das schreckliche Madonna-Album, das er auf dem Kerbholz hat, reichte schon f&uuml;r eine Verurteilung mit anschlie&szlig;ender lebenslanger Vorverurteilung -- dachte ich.<br><br>
+Jetzt bin ich nat&uuml;rlich ein bisschen verwirrt, dass mir der Stil der Keane-Auskopplung so vollkommen &ouml;lig runtergeht. Aber man sollte ja jedem eine zweite Chance geben. Und eine Rehabilitation seines Ansehens bei mir hat er sich mit dieser geschmackvoll geschmacklosen Produktionsleistung auf jeden Fall verdient. Wobei man nat&uuml;rlich auch nicht vergessen darf, dass es klasse Ausgangsmaterial von einer f&auml;higen Gruppe war, das bearbeiten durfte..<br><br>
+Wenn "Spiralling" als Symptom f&uuml;r das neue Album genommen werden kann, scheinen Keane hier relativ m&uuml;helos geschafft zu haben, was sich andere verkrampft vorgenommen hatten, n&auml;mlich eine "Freshness" zu erreichen, die "fresher als der ranzige Rest" ist -- um es mal <img src="assets/grafik/link.gif" alt=""><a href="http://www.mldb.org/song-186847-music-monks-the-see-e-dy-monks.html">in den Worten Seeeds</a> auszudr&uuml;cken. Und der ranzige Rest w&auml;re in diesem Fall dann  wohl Coldplay, deren aktuelles Album "Viva La Vida" in meinen Ohren so unglaublich konzeptig und verkopft daherkommt, das man sich w&uuml;nscht, sie h&auml;tten Brian Eno dorthin geschickt, wo der Pfeffer w&auml;chst. (Die britischen Kolonien?)</p>[*vid.]</template>
+<template data-gossip="gossip-fefc12ecc4eb075295a9" data-signature="805725232"><p style="margin-top:0px; margin-bottom:15px;">N&auml;chsten Mittwoch wird dem Publikum des NDR in einer Wiederholung einmal mehr die Perle des nordwestlichen Nordwestbadens n&ouml;rdlich von Schwetzingen und westlich von Ladenburg vorgestellt: Mannheim. Die Doku entstammt der ARD-Reihe <img src="assets/grafik/link.gif" alt=""><a href="http://de.wikipedia.org/wiki/Bilderbuch_Deutschland">Bilderbuch Deutschland</a>. Die Mannheim-Folge wurde bereits 2002 produziert und erstausgestrahlt; leider wird sie allerdings eher selten wiederholt, weswegen mir die Ausstrahlung am n&auml;chsten Mittwoch doch glatt einen Gossip-Artikel wert ist. Ich hab das Mannheim-Bilderbuch noch nicht gesehen, aber die Heidelberg- und Raststatt-Bilderb&uuml;cher von der gleichen Autorin fand ich n1 - deshalb bin ich mal gespannt, was sie sich f&uuml;r Mannheim hat einfallen lassen. Mittwoch, 10.09.2008, 14:15-15:00, NDR.</p>[*vid.]</template>
+<template data-gossip="gossip-70417c93143bfefb9b3a" data-signature="2379727663"><p style="margin-top:0px; margin-bottom:15px;">Von 8.-15.9. f&uuml;hrt mein Anbieter Wartungsarbeiten am Webserver durch. In dieser Zeit kann es zu seltsamen Ph&auml;nomenen kommen, z.B. wie jetzt gerade, dass zeitweilig der AdW von letzter Woche angezeigt wird...</p>[*vid.]</template>
+<template data-gossip="gossip-572e86a08a4397cbe872" data-signature="3544330832"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-09-30-01" title="Bild nicht erhalten: grafik/aktuell/2008-09-30-01.jpg" style="">2008-09-30-01</span></center><br>
+Man soll marktbeherrsche Unternehmen verteufeln,
+wenn es dazu an der Zeit ist -- ein Wort des Lobes
+sollte man aber auch wohl verlieren, wenn es
+angebracht ist. So habe ich mich gestern aufraffen
+k&ouml;nnen, einige schon vor l&auml;ngerem aussortierte
+B&uuml;cher bei Amazon zum Verkauf anzubieten --
+darunter kuriose "Perlen" wie ein altes NOTA-
+Latein-Lehrbuch oder die Geek-Sartire "Cosmo
+Pollite". Erstaunlicherweise sind gerade diese
+beiden B&uuml;cher schon von zwei suchenden K&auml;ufern
+vorgemerkt gewesen. Da au&szlig;er mir kein Anbieter
+im Rennen war, bin ich heute morgen schon das
+erste von beiden los gewesen und habe damit einen
+B&uuml;chersucher gl&uuml;cklich und mein Konto etwas voller
+gemacht. Und ich habe einen Staubf&auml;nger weniger
+im Zimmer...</p>[*vid.]<br><br><br>
+		</div>
+
+		<br><br>
+
+	</td>
+	<td width="50%" valign="top" align="center" style="padding-left:20px;"></template>
+<template data-gossip="gossip-bc68326f96a947364679" data-signature="4199098473"><p style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2008-10-03-01" title="Bild nicht erhalten: grafik/aktuell/2008-10-03-01.png" style="">2008-10-03-01</span></center><br>
+Einige freie Zeit in den letzten Tagen habe ich dazu genutzt, mir mal wieder eine Testumgebung f&uuml;r
+meine Webseite zu installieren. Da ich das schon l&auml;nger nicht mehr gemacht hatte, war s&auml;mtliche
+Software, die ich das letzte Mal dazu benutzt hatte, inzwischen hoffnungslos veraltet (OmniHTTPd Webserver,
+PHP4).<br><br>
+Also hab ich mir einen Tritt in den Hintern gegeben und -- nach einigen frustrierenden, da
+unbefriedigenden Versuchen mit verschiedenen Servern (MyServer, Xitami) -- einfach den
+K&ouml;nigsweg beschritten: <img src="assets/grafik/link.gif" alt=""><a href="http://httpd.apache.org/">Apache</a>. Als stolzer (und leicht paranoider) <img src="assets/grafik/link.gif" alt=""><a href="http://en.wikipedia.org/wiki/White_Anglo-Saxon_Protestant">WASP</a>
+wollte ich mir aber nicht einfach ein vorkonfiguriertes <img src="assets/grafik/link.gif" alt=""><a href="http://en.wikipedia.org/wiki/WAMP">WAMP</a> installieren. Also musste ichs mir selbst basteln...<br><br>
+Erstaunlich: So schlimm, wie
+ich mir die Installation von Hand vorgestellt hatte, war sie letztendlich gar nicht. Die Installer von Apache und
+<img src="assets/grafik/link.gif" alt=""><a href="http://www.mysql.com/">mySQL</a> sind inzwischen richtig benutzerfreundlich geworden, und mit dem <img src="assets/grafik/link.gif" alt=""><a href="http://thecodecentral.com/wp-content/uploads/2007/03/apache-monitor.gif">Apache Monitor</a> und den
+<img src="assets/grafik/link.gif" alt=""><a href="http://dev.mysql.com/downloads/gui-tools/5.0.html">mySQL GUI Tools</a> kommen mittlerweile bei beiden Produkten von Haus
+aus relativ komfortable Verwaltungsm&ouml;glichkeiten mit. Auch <img src="assets/grafik/link.gif" alt=""><a href="http://www.php.net/downloads.php#v5">PHP5</a> ist gar nicht so übel wie ich das fälschlicherweise in Erinnerung hatte... Trotzdem gab es zwar insgesamt noch einige Stolpersteine bei der Konfiguration zu überwinden, aber nach einigen
+Stunden in diversen Webforen und in den untiefen einiger textbasierter Konfigurations- und Logdateien waren sie aus dem Weg ger&auml;umt -- und jetzt wei&szlig; ich f&uuml;r die
+Zukunft wenigstens bescheid. Und an das phallisch anmutende Icon von Apache, das sich in meinem Tray eingenistet hat, werde ich mich mit der Zeit schon auch noch gew&ouml;hnen... :)</p>[*vid.]</template>
+<template data-gossip="gossip-2234fee16fce8f1f99a4" data-signature="1980026790"><p style="margin-top:0px; margin-bottom:15px;">Ich freue mich, euch eine sch&ouml;ne Mitteilung machen
+zu k&ouml;nnen: Nach einiger Zeit, die ich in den Ferien
+im dichten Codedickicht verbracht habe, habe ich
+es endlich geschafft, den Fehler zu isolieren, der zu
+"zerbrochenen" Links im SMS gef&uuml;hrt hat, wenn
+man dort mit Safari oder Chrome geposten
+hat.<br><br>
+Es lag daran, dass die Links durch Regular
+Expressions ersetzt wurden -- und die RE, die ich
+benutzt hatte (ich hatte sie aus einem PHP-Forum
+kopiert), die war fehlerhaft. Ich habe die Link-
+Routine selbst komplett neu programmiert, und
+jetzt geht sie.<br><br>
+Vielleicht ist hier der Punkt mal danke zu sagen an
+alle, die diesen bl&ouml;den Fehler tapfer so lange
+ausgehalten haben, vor allem Arno. Seit dem
+Grundstudium ist es f&uuml;r mich leider nicht mehr so
+einfach, freie Zeit zu finden um an der Seite zu
+werkeln. Aber ich machs immer noch gerne, auch
+wenns leider nur noch in kleinen Schritten
+geht.<br><br>
+Die neue Version mit dem korrigierten SMS lade ich
+bis sp&auml;testens Ende des Wochenendes hoch (also
+bitte die Link-Funktion noch nicht aus
+Safari/Chrome ausprobieren) -- ich habe n&auml;mlich
+noch eine kleine weitere Verbesserung eingebaut,
+muss die aber nochmal testen.</p>[*vid.]</template>
+<template data-gossip="gossip-25c97de633fb439dc9c3" data-signature="4105677275"><div style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2009-03-16-01" title="Bild nicht erhalten: grafik/aktuell/2009-03-16-01.jpg" style="">2009-03-16-01</span></center><br>
+Wie einige von euch vielleicht noch wissen, habe ich vor einigen Jahren schon zweimal unter komplettem Datenverlust durch Head-Crashes von Festplatten gelitten. Die Situation hatte sich zuletzt allein schon dadurch stark verbessert, dass ich Festplatten von Western Digital gemieden habe und auf solche von Samsung umgestiegen bin. WD und ich waren irgendwie keine Freunde...<br><br>
+
+Nun hat es mich aber wieder ereilt. Allerdings trifft Samsung diesmal keine Schuld, die trage ich ganz alleine. Lasst euch auf jeden Fall gesagt sein: Man sollte dieses ungute Gef&uuml;hl nicht einfach achtlos beseite wischen, wenn man eine Festplatte ohne gr&ouml;&szlig;ere Polsterungsma&szlig;nahmen in den Koffer packt. (Zum Beispiel aus &Uuml;bermut, weil der Transport im Rucksack vorher gut funktioniert hatte.) Denn sp&auml;testens wenn man in Frankfurt am Bahnhof den Koffer wegen einer Schwelle aus der Hand verliert und er laut auf den Boden knallt, sage ich euch, dann kommt das b&ouml;se Erwachen!<br><br>
+
+Seit meinem letzten Crash vor einigen Jahren fertige ich allerdings einmal pro Woche brav ein inkrementelles Backup meiner wichtigen Daten an. Deshalb entlockt mir geschildertes Szenario dieses Mal zwar ein Fluchen, aber nur ein leises. Denn der Restore wird mich zwar ein paar Stunden Arbeit kosten, aber die Daten werden wieder alle da sein. Und das ganze ist auch ein gar nicht mal sooo unwillkommener Anlass, sich eine von diesen schniken TB-Festplatten unter den Nagel zu rei&szlig;en...<br><br>
+
+Man k&ouml;nnte also durchaus sagen, ich habe diesmal einen Daten-KAU erlitten -- den kleinsten anzunehmenden Unfall. :) Ich schreibe das hier um "Awareness" zu sch&uuml;ren. Auch wenn ihr keine waghalsigen Transportaktionen durchf&uuml;hrt: So eine Festplatte ist kein Safe. Eher vielleicht ein B&uuml;roschreibtisch: Meistens geht alles gut, aber manchmal kommt eben ein Windsto&szlig;, eine Katze, eine Kaffeetasse oder ein Stift, der durchdr&uuml;ckt... und dann ist P.o.<br><br>
+
+Deshalb: Macht ab und zu ein Backup, Leute.</div>[*vid.]<br><br><br>
+		</div>
+
+		<br><br>
+
+	</td>
+	<td width="50%" valign="top" align="center" style="padding-left:20px;"></template>
+<template data-gossip="gossip-a15fc58d712e4f0e1162" data-signature="1237833495"><div style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2009-06-04-01" title="Bild nicht erhalten: grafik/aktuell/2009-06-04-01.png" style="">2009-06-04-01</span></center><br>
+... finde ich die Idee, Powerpoint-Vortr&auml;ge mal etwas anders zu gestalten, wenn Zeit und Ort stimmen. Ein interessanter Ansatz dazu ist mir k&uuml;rzlich in Form der Lessig/Takahashi-Methode begegnet. Einige Details dazu finden sich bei <img src="assets/grafik/link.gif" alt=""><a href="http://presentationzen.blogs.com/presentationzen/2005/10/the_lessig_meth.html">Presentation Zen</a>, gute Beispiele in <img src="assets/grafik/link.gif" alt=""><a href="http://identity20.com/media/OSCON2005/">diesem</a> und <img src="assets/grafik/link.gif" alt=""><a href="http://randomfoo.net/oscon/2002/lessig/free.html">diesem</a> Vortrag -- letzterer von einem der "Meister" selbst.<br><br>
+Wie gesagt, Zeit und Ort m&uuml;ssen stimmen. K&uuml;rzlich hab ich einen &uuml;ber 1 Stunde langen Vortrag in diesem Stil geh&ouml;rt, da blieb bei mir letztendlich weniger h&auml;ngen als ich mir gew&uuml;nscht h&auml;tte.</div>[*vid.]</template>
+<template data-gossip="gossip-d117664bb7c7257d9b10" data-signature="1864038824"><div style="margin-top:0px; margin-bottom:15px;"><center><span class="missing-image" role="img" aria-label="Bild nicht erhalten: 2009-06-24-01" title="Bild nicht erhalten: grafik/aktuell/2009-06-24-01.jpg" style="">2009-06-24-01</span></center><br>
+Nur noch t-1d, dann wird rumgefingert was das Zeug h&auml;lt!!1</div>[*vid.]</template>
+<template data-gossip="gossip-eb15827d349f3b552e4e" data-signature="914197080"><div style="margin-top:0px; margin-bottom:15px;">Reaktion unseres Kultusministers auf den Vorwurf, G8 &uuml;berlaste viele Sch&uuml;ler: "Wir gehen auch davon aus, dass ein Abitur eine gewisse Anstrengung verlangt."<br><br>
+<img src="assets/grafik/link.gif" alt=""><a href="http://stuttgarter-zeitung.de/stz/page/2121178_0_9223_-g8-in-der-diskussion-der-kultusminister-bleibt-beim-turbo-abi.html">LINK</a><br><br>
+Zwee Wodde hab ich daf&uuml;r, und die kann man zusammensetzen, dann geben sie ein neues Wort, und es f&auml;ngt mit A an.</div>[*vid.]</template>
+<template data-gossip="gossip-634758f8ac7560dd3d38" data-signature="2447460505"><div style="margin-top:0px; margin-bottom:15px;">Irgendwie hatte ich das gar nicht richtig realisiert -- erst als ich auf dem Heimweg war, d&auml;mmerte mir: Heute war mein letzter Vorlesungstag an der Uni! Jetzt werde ich nur noch f&uuml;r Examen dort sein. Naja, hat sich eh schon alles strange angef&uuml;hlt vor ein paar Wochen: Das letzte Mal r&uuml;ckmelden, das letzte Mal das Semesterticket kaufen... Hachja, irgendwann is halt vorbei, ne?</div>[*vid.]</template>
+<template data-gossip="gossip-7ab1af807f6a279bab00" data-signature="3648508004"><div style="margin-top:0px; margin-bottom:15px;">Heute in den Spickert-Kinos in Mannheim, um 21:15 Uhr: Milk. Um 17:00, 18:15, 20:00, 20:30, 22:30, 22:45 Uhr: Br&uuml;no. Ich kann mir schon denken welchen Film mehr Leute sehen werden.</div>[*vid.]</template>
+<template data-gossip="gossip-a48785ad10d96e2c3347" data-signature="1754278752"><div style="margin-top:0px; margin-bottom:15px;">Hier mal zur Abwechslung mehr oder weniger unsortiert ein paar Sachen, die mir in den letzten Monaten echt gut gefallen haben:<br>
+<ul style="list-style-image:none;padding-left:18px">
+<li>Lily Allens <img src="assets/grafik/link.gif" alt=""><a href="http://www.youtube.com/watch?v=fUYaosyR4bE">"It's Not Fair"</a> - Musik :D, Text :DD, Video :DDD</li>
+<li>Das <img src="assets/grafik/link.gif" alt=""><a href="http://www.stonesfood.com/">Stones</a> in Frankfurt</li>
+<li>Thunfisch-Spaghetti im <img src="assets/grafik/link.gif" alt=""><a href="http://www.zimt-und-koriander.com/">Zimt & Koriander</a></li>
+<li>Die Genialität des Konzepts von <img src="assets/grafik/link.gif" alt=""><a href="http://recaptcha.net/learnmore.html">reCAPTCHA</a></li>
+<li><img src="assets/grafik/link.gif" alt=""><a href="http://www.staatstheater-kassel.de/stueck_detail.asp?nr=937">"Who's Afraid of Virginia Woolf?"</a> mit Mechthild Großmann in Kassel</li>
+<li><img src="assets/grafik/link.gif" alt=""><a href="http://www.cinemamusica.de/381/film-ab-open-air-filmmusikkonzert-des-staatstheaters-kassel">"Die große Städtische Werke Nacht der Filmmusik"</a> mit dem Staatstheater-Orchester in Kassel</li>
+<li>Das <img src="assets/grafik/link.gif" alt=""><a href="http://www.hama.de/portal/searchSelectedProduct*NO/articleId*106251/action*2563/">PC-TV-Verbindungskabel</a> von Hama mit integriertem zuschaltbarem <img src="assets/grafik/link.gif" alt=""><a href="http://www.comptech-info.de/component/content/article/47-technik-infos/163-fbas-was-ist-das?directory=105">FBAS</a>-Konverter - funzt so einfach und zuverlässig wie es eigentlich immer sein sollte</li>
+<li>Die gut gemachte <img src="assets/grafik/link.gif" alt=""><a href="http://home.arcor.de/weiss.ulrich/Bilder/railjet/L1030188.jpg">Positionsanzeige</a> im <img src="assets/grafik/link.gif" alt=""><a href="http://www.oebb.at/pv/de/Rund_ums_Reisen/Zugkategorien/OeBB_railjet/index.jsp">RailJet</a></li>
+</ul></div>[*vid.]</template>
+
 </body>
 </html>

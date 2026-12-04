@@ -1,0 +1,127 @@
+{
+	"date": "2026-12-02",
+	"status": "closest_tested_match_not_confirmed_identification",
+	"closest_candidate": {
+		"family": "04b",
+		"style": "24",
+		"designer": "Yuji Oshimoto",
+		"filename": "04B_24__.TTF",
+		"tested_size_px": 8,
+		"text_case": "lowercase",
+		"font_sha256": "9248a1e89c60bf2df36527fcb331b1a530ec8a7df383c1cebd8485bd974e8f30",
+		"sample_source": "https://www.wfonts.com/font/04b24"
+	},
+	"observed_labels": {
+		"image_height_px": 9,
+		"ink_height_px": 5,
+		"top_bottom_padding_px": 2,
+		"typical_glyph_width_px": 3,
+		"typical_gap_px": 1
+	},
+	"comparisons": [
+		{
+			"label": "ausdruck",
+			"ink_dimensions": [
+				31,
+				5
+			],
+			"different_pixels": 3,
+			"same_dimensions": true
+		},
+		{
+			"label": "einsender",
+			"ink_dimensions": [
+				33,
+				5
+			],
+			"different_pixels": 1,
+			"same_dimensions": true
+		},
+		{
+			"label": "woche",
+			"ink_dimensions": [
+				19,
+				5
+			],
+			"different_pixels": 2,
+			"same_dimensions": true
+		}
+	],
+	"other_candidates_tested": [
+		"Kroeger 05_53",
+		"Uni 05_53/54/63/64",
+		"04b03",
+		"04b21",
+		"04b25",
+		"04b11",
+		"Visitor TT1/TT2",
+		"BM Mini",
+		"Pixelzim 3x5",
+		"Silkscreen Normal (original download)"
+	],
+	"user_candidates": [
+		{
+			"name": "Monoeger 05_56",
+			"source": "user",
+			"date": "2026-12-02",
+			"assessment": "Liked by the user as another close, but not identical, candidate for replacing form-label images with webfont text. Retain for later consideration."
+		}
+	],
+	"notes": [
+		"04b24 is close but A, D and W differ in the surviving labels. Do not treat it as an exact identification.",
+		"Bracketed optional labels also differ in spacing.",
+		"An older variant or hand-adjusted artwork is possible but unproven.",
+		"Font samples were used only from temporary files; no font was installed or added to the site.",
+		"Webfont rights were not established; investigate original terms before embedding."
+	],
+	"comparison_image": "reports/form-label-font-comparison.png",
+	"historical_followup": {
+		"date": "2026-12-02",
+		"latest_possible_label_design_date": "2004-03-15",
+		"date_basis": "The actual surviving label GIFs were captured on this date; this establishes existence by then, not the original creation date.",
+		"earliest_label_source": "websites/scramlings.de/20040315040432/acrid/grafik/box-titles/ausdruck.gif",
+		"04b24_versions_tested": [
+			{
+				"filename": "04b 24.ttf",
+				"sha256": "fe1a7970125c5e360ca0c7c5039f9c4d21eb88b316f50b94bffd3363fa2b3060",
+				"embedded_version": "Macromedia Fontographer 4.1J 00.3.2",
+				"result": "At 8px, lowercase ausdruck/einsender/woche have the original ink dimensions and differ by 3/1/2 pixels respectively."
+			},
+			{
+				"filename": "04b24.ttf",
+				"sha256": "eada08ddd97a7866bd99fb31c9274dcd2b75b4e130c13fb214a710573d2523c2",
+				"embedded_version": "Macromedia Fontographer 4.1J 03.3.25",
+				"result": "At 8px, lowercase ausdruck/einsender/woche have the original ink dimensions and differ by 3/1/2 pixels respectively."
+			}
+		],
+		"silkscreen": {
+			"source": "https://kottke.org/plus/type/silkscreen/",
+			"download": "https://kottke.org/plus/type/silkscreen/download/silkscreen.zip",
+			"release_evidence": "https://kottke.org/99/08/",
+			"release_month": "1999-08",
+			"tested_filename": "slkscr.ttf",
+			"sha256": "cbbe84635144a9609e8a7537a42068faef910cf0028a1dac967d5a2962ea64c0",
+			"tested_size_px": 8,
+			"ink_dimensions": {
+				"ausdruck": [
+					46,
+					5
+				],
+				"einsender": [
+					48,
+					5
+				],
+				"woche": [
+					28,
+					5
+				]
+			},
+			"assessment": "Chronologically possible, but the unmodified normal font is substantially wider than the original labels (31/33/19px). Both text cases produce the same result."
+		},
+		"miniml_history": {
+			"source": "https://www.craigkroeger.com/craig-kroeger/cv",
+			"finding": "The designer dates the founding of Miniml to 2000 and lists font-related activity in 2001–2003. This establishes the foundry in the relevant period, not the release date of Monoeger 05_56 specifically."
+		},
+		"conclusion": "04b24 remains the closest tested candidate, not an exact identification. The 2000 and 2003 samples do not resolve the differing A, D and W shapes. Monoeger 05_56 remains a user-liked alternative without a local pixel comparison. Restrict further historical candidates to those available by 2004-03-15; do not assume that the original font had to be free."
+	}
+}

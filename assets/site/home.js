@@ -13,6 +13,7 @@ async function fetchJSON(path) {
 
 async function load(selector, file, render) {
 	const target = document.querySelector(selector);
+	if (!target) return;
 	target.setAttribute('aria-busy', 'true');
 	try {
 		const entries = await fetchJSON(`data/${file}.json`);
@@ -34,6 +35,8 @@ function paginate(target, name, entries, render) {
 	const pages = Math.ceil(entries.length / size);
 	const param = `${name}_page`;
 	const controls = element('div', 'pagination');
+	controls.setAttribute('role', 'group');
+	controls.setAttribute('aria-label', target.closest('section').querySelector('h2').textContent);
 	const prev = element('button', '', 'prev');
 	const next = element('button', '', 'next');
 	const status = element('span', 'page-status');
@@ -83,6 +86,27 @@ function image(src, alt = '') {
 	return img;
 }
 
+function gossipLink({ href, url }, label, files) {
+	if (!/^https?:\/\//i.test(url)) return label;
+	const link = element('a', '', label);
+	link.href = files.has(`assets/${href}`) ? `assets/${href}` : url;
+	if (href === '?page=fsr5') link.href = 'fsr5.html';
+	return link;
+}
+
+function gossipLine(block, entry, offset, end, files) {
+	// Link positions refer to the full, unmodified text, including newlines.
+	let cursor = offset;
+	for (const link of entry.links ?? []) {
+		const { start, length } = link;
+		if (!length || start < cursor || start + length > end) continue;
+		const label = entry.text.slice(start, start + length);
+		block.append(entry.text.slice(cursor, start), gossipLink(link, label, files));
+		cursor = start + length;
+	}
+	block.append(entry.text.slice(cursor, end));
+}
+
 function gossipPost(entry, files) {
 	const post = element('li');
 	post.dataset.id = entry.id;
@@ -97,6 +121,13 @@ function gossipPost(entry, files) {
 		else if (alt) post.append(element('p', '', alt));
 	}
 
+	// Two posts consisted of a linked image and a signature. Only the URL survived.
+	if (entry.text === entry.author && !post.querySelector('img')) {
+		const fallback = element('p', '', 'Bild nicht erhalten. ');
+		for (const link of entry.links ?? []) fallback.append(gossipLink(link, 'Link', files));
+		post.append(fallback);
+	}
+
 	// Only this post used a list in the archive. JSON retains its line breaks.
 	const list = entry.id === 'gossip-a48785ad10d96e2c3347' ? element('ul') : null;
 	let offset = 0;
@@ -106,19 +137,8 @@ function gossipPost(entry, files) {
 		if (inList && !list.parentNode) post.append(list);
 		(inList ? list : post).append(block);
 
-		// Link positions refer to the full, unmodified text, including newlines.
-		let cursor = offset;
 		const end = offset + line.length;
-		for (const { start, length, href, url } of entry.links ?? []) {
-			if (!length || start < cursor || start + length > end) continue;
-			if (!/^https?:\/\//i.test(url)) continue;
-			const link = element('a', '', entry.text.slice(start, start + length));
-			link.href = files.has(`assets/${href}`) ? `assets/${href}` : url;
-			if (href === '?page=fsr5') link.href = 'fsr5.html';
-			block.append(entry.text.slice(cursor, start), link);
-			cursor = start + length;
-		}
-		block.append(entry.text.slice(cursor, end));
+		gossipLine(block, entry, offset, end, files);
 		offset = end + 1;
 	}
 	return post;
@@ -150,7 +170,12 @@ load('.iluv .note', 'i_luv', async (target, entries) => {
 	const files = await catalog;
 	const media = document.querySelector('.iluv .centered');
 	// These four pictures were renamed in the later I LUV archive.
-	const renamed = { '001.gif': '0001.jpg', '002.jpg': '0002.jpg', '003.jpg': '0003.jpg', '004.jpg': '0004.jpg' };
+	const renamed = {
+		'001.gif': '0001.jpg',
+		'002.jpg': '0002.jpg',
+		'003.jpg': '0003.jpg',
+		'004.jpg': '0004.jpg'
+	};
 
 	paginate(target, 'luv', entries, ([entry]) => {
 		media.replaceChildren();

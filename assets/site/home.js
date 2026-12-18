@@ -130,3 +130,47 @@ load('.gossip .entries', 'gossip', async (target, entries) => {
 		target.replaceChildren(...posts.map(post => gossipPost(post, files)));
 	});
 });
+
+load('.current-adw', 'adw', (target, entries) => {
+	// Keep undated weeks after the known weeks of the same year.
+	entries.sort((a, b) => b.year - a.year || (b.week ?? 0) - (a.week ?? 0));
+	paginate(target, 'adw', entries, ([entry]) => {
+		target.querySelector('.phrase').textContent = `"${entry.text}"`;
+		target.querySelector('.description').textContent = entry.explanation ?? '—';
+		target.querySelector('.author').textContent = entry.submitted_by ?? '—';
+
+		const time = target.querySelector('time');
+		const week = String(entry.week).padStart(2, '0');
+		time.textContent = entry.week ? `${week}/${entry.year}` : entry.year;
+		time.dateTime = entry.week ? `${entry.year}-W${week}` : entry.year;
+	});
+});
+
+load('.iluv .note', 'i_luv', async (target, entries) => {
+	const files = await catalog;
+	const media = document.querySelector('.iluv .centered');
+	// These four pictures were renamed in the later I LUV archive.
+	const renamed = { '001.gif': '0001.jpg', '002.jpg': '0002.jpg', '003.jpg': '0003.jpg', '004.jpg': '0004.jpg' };
+
+	paginate(target, 'luv', entries, ([entry]) => {
+		media.replaceChildren();
+		for (const { src, alt } of entry.images) {
+			const path = `assets/grafik/luv/${renamed[src] ?? src}`;
+			if (files.has(path)) media.append(image(path, alt));
+		}
+		media.hidden = !media.childElementCount;
+
+		const title = `${entry.title}.`;
+		const body = entry.text.startsWith(title) ? entry.text.slice(title.length) : ` ${entry.text}`;
+		target.replaceChildren(element('strong', '', title), body);
+	});
+});
+
+load('.fsr .quote', 'fsr', (target, entries) => {
+	// The archive is ordered by run, then sequence.
+	const { text, author } = entries.at(-1);
+	const cut = text.lastIndexOf(' ', 135);
+	const excerpt = text.length > 135 && cut > 0 ? text.slice(0, cut) + ' […]' : text;
+	target.querySelector('blockquote p').textContent = excerpt;
+	target.querySelector('.author').textContent = author;
+});

@@ -583,7 +583,17 @@ body { padding: 0; }
 		padding: 1rem;
 
 		color: var(--page-color);
-		a { color: currentColor; }
+		a {
+			color: currentColor;
+
+			&::before {
+				content: url('../grafik/link_white.svg');
+				display: inline-block;
+				width: 5px;
+				height: 5px;
+				margin-inline-end: 3px;
+			}
+		}
 	}
 }
 

@@ -450,3 +450,9 @@ Original forms remain in place with disabled controls. JSON-driven pagination ha
 Form-label font findings are saved in [reports/form-label-font.json](reports/form-label-font.json). 04b24 is the closest tested match, but is not a confirmed identification. On 2026-12-02, the user also liked **Monoeger 05_56** as a close, non-identical candidate. Keep both in consideration for later replacement of the image labels with HTML/CSS webfont text; no final font choice has been made.
 
 Further font research establishes that the surviving form-label GIFs already existed by **2004-03-15**, a firmer cutoff than 2008. The 2000 and 2003 versions of 04b24 give the same near-match; Silkscreen (released in 1999) was tested and is substantially wider. Details and sources are retained in `reports/form-label-font.json`; the exact original font remains unidentified.
+
+## Hand-built homepage — 2026-12-18
+
+The hand-built [index2.html](index2.html) uses the classic design in semantic HTML and [style.css](assets/site/style.css). Edit it directly. The archive generator still owns `index.html` and the standalone archive pages. [home.js](assets/site/home.js) fetches plain JSON when the page loads and builds only the visible entries. The four independent pagers preserve their positions in the URL. FSR uses the final entry in run and sequence order.
+
+Gossip uses the stored UTF-16 link offsets. One entry has a list identified by its record ID because the JSON retains only the lines. Two missing image-only posts retain their links. The later I LUV archive confirms the four renamed images for Schokoplätzchen, Videoabend, Nachtfahrt and Ali G. Other unavailable images are omitted. SMS uses the archived default portrait when no local picture matches.

@@ -174,3 +174,53 @@ load('.fsr .quote', 'fsr', (target, entries) => {
 	target.querySelector('blockquote p').textContent = excerpt;
 	target.querySelector('.author').textContent = author;
 });
+
+const months = 'JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split(' ');
+
+function smsText(text) {
+	const span = element('span', 'text');
+	let cursor = 0;
+	for (const match of text.matchAll(/https?:\/\/[^\s/<>]+\.[^\s<>]+/gi)) {
+		const url = match[0].replace(/[.,;!?)\]]+$/, '');
+		const link = element('a', '', 'LINK');
+		link.href = link.title = url;
+		span.append(text.slice(cursor, match.index), link);
+		cursor = match.index + url.length;
+	}
+	span.append(text.slice(cursor));
+	return span;
+}
+
+function smsEntry(entry, person, files) {
+	const item = element('li');
+	item.dataset.id = entry.id;
+	const profile = element('div', 'profile-pic');
+	const avatar = `assets/grafik/sms/${person?.avatar_url}`;
+	profile.append(image(files.has(avatar) ? avatar : 'assets/grafik/sms/unknown.jpg'));
+
+	const message = element('div', 'message');
+	const author = element('span', 'author', entry.author);
+	if (person) author.title = person.aliases.join(', ');
+
+	// Keep the clock time printed on the site, regardless of the reader's timezone.
+	const date = entry.published;
+	const month = months[Number(date.slice(5, 7)) - 1];
+	const time = element('time', 'pubdate', `${month}${date.slice(8, 10)} ${date.slice(11, 16)}`);
+	time.dateTime = date;
+	time.title = date.slice(0, 10);
+
+	const body = element('div');
+	body.append(smsText(entry.text), ' ', time);
+	message.append(author, ' ', body);
+	item.append(profile, message);
+	return item;
+}
+
+const people = fetchJSON('data/people.json').catch(() => []);
+load('.sms ol', 'sms', async (target, entries) => {
+	const files = await catalog;
+	const byId = new Map((await people).map(person => [person.id, person]));
+	paginate(target, 'sms', entries.reverse(), messages => {
+		target.replaceChildren(...messages.map(entry => smsEntry(entry, byId.get(entry.person_id), files)));
+	});
+});

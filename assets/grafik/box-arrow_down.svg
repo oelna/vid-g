@@ -1,0 +1,13 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0" y="0" viewBox="0 0 9 9" xml:space="preserve">
+	<style type="text/css">
+		.bg { fill:#7a212a; }
+		.arrow { fill:#FFFFFF; }
+	</style>
+
+	<rect class="bg" width="9" height="9"/>
+
+	<g>
+		<rect x="2.586" y="2" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -2.2782 3.5)" class="arrow" width="1" height="5"/>
+		<rect x="3.414" y="4" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -1.4497 5.5)" class="arrow" width="5" height="1"/>
+	</g>
+</svg>

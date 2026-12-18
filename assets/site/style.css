@@ -254,7 +254,14 @@ body { padding: 0; }
 			margin-block: 0.25em;
 
 			&::before {
-				content: url('../grafik/subgroup.gif');
+				/* content: url('../grafik/subgroup.gif'); */
+				content: "";
+				display: inline-block;
+				width: 5px;
+				height: 5px;
+				background: currentColor;
+				vertical-align: 5%;
+				margin-inline-end: 3px;
 			}
 		}
 
